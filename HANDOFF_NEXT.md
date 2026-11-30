@@ -1,4 +1,4 @@
-# Handoff — C10 at 50%; C09 closed, C08 awaiting evidence
+# Handoff — C10 at 85%; C09 closed, C08 awaiting evidence
 
 Updated 30 November 2026. Owner authorised completing C09 then C10 and preparing C11. This is the sole executable charter.
 [MODEL](MODEL.md) owns results/contracts, [PLAN](PLAN.md) strategy, [README](README.md) commands, [AGENTS](AGENTS.md) workflow.
@@ -7,7 +7,7 @@ No app publication/import; owner 8766 stays running. C08 is independent and unfi
 
 ## C10 — full-history challenge to separate possession decisions
 
-**50% accepted.** Question: can a shared legal probability law over shooter/action and actorless events improve player scoring AND
+**85% accepted.** Question: can a shared legal probability law over shooter/action and actorless events improve player scoring AND
 joint team forecasts, against a strong newly trained separate-head comparator on the same full supported history?
 
 - Measured error: C01's realised-minute-and-attempt diagnostic removes 1.392 points of player scoring distribution error, but that
@@ -88,17 +88,21 @@ git --no-pager log --oneline -5
 
 Source/freeze accepted as `954c53c`: [source](analysis/experiments/20261130_c10_source_v1.json) and
 [independent audit](analysis/experiments/20261130_c10_source_audit_v1.json) agree on labels/features/phase; contract remains frozen.
-Six boundary tests and baseline smoke 118/118 pass. Unicode audit fault retained under `faults/source_audit_v1`; completed outputs
-resumed with verified hashes before model outcomes. All models converge; [matched scores](analysis/experiments/20261130_c10_events_v1.json)
+Six boundary tests and baseline smoke 118/118 pass; source faults remain retained. All models converge; [matched scores](analysis/experiments/20261130_c10_events_v1.json)
 and [independent audit](analysis/experiments/20261130_c10_score_audit_v1.json) agree. Best A improves −0.003772 nats/choice versus native,
 below the frozen −0.005 useful gain; no qualifier, so 20/200-game expansion is forbidden. MODEL owns uncertainty and comparisons.
-All three first-two adapters complete with verified artifact hashes, used event/who/what calls and 6,000 new legal worlds.
-Checkpoint 2 accepted at 50% deliverables; this is not forecast qualification. Next, after this checkpoint is committed/pushed:
-`analysis/c10_delivered.py` independently audits returned scalar/joint laws and the bounded stop. Then refresh/commit/push checkpoint 3
-before fresh selection/refit/probability/four-worker reproduction under `data/derived/experiments/c10_reproduction_v1`.
-Use README thread caps. Logs `/tmp/c10_fit.log`, `/tmp/c10_events.log`, `/tmp/c10_wiring.log`, `/tmp/c10_score_audit.log` are complete.
-Initial fitting 11,403.5 seconds; nonlinear 1k-world runs take 1,380–1,493 seconds versus separate 378–382 on these two games.
-Input inventory retains seven missing panel `fta_per_use` values; context/usage are complete. No 20/200-game expansion.
+Checkpoints 2–3 accepted at 85% deliverables: all three adapters work on both games, with 6,000 new legal worlds.
+The [independent stop audit](analysis/experiments/20261130_c10_decision_audit_v1.json) verifies 3,270 scalar/half and 30 joint scores,
+rejects a broken score identity, and reports returned player/team/critical distributions. No complete-game accuracy claim follows.
+Checkpoint 2 is committed/pushed as `2dd1d6b`. After checkpoint 3 is committed/pushed, use README thread caps and run:
+
+```sh
+.venv/bin/python -u analysis/c10_reproduce.py --output data/derived/experiments/c10_reproduction_v1 > /tmp/c10_reproduction.log 2>&1
+```
+
+Repeat all selections/refits, exact probabilities and four independent worker replays.
+Original fit/scoring/wiring/score-audit logs are `/tmp/c10_{fit,events,wiring,score_audit}.log`; stop audit `/tmp/c10_decision_audit.log`.
+Source inventory retains seven missing panel `fta_per_use` values; context/usage are complete. No 20/200-game expansion.
 
 C08 remains at 15%: seven registered source games, zero labels/certified forecasts. Preserve its contracts/cohort unchanged.
 Index: `data/derived/experiments/c08_prospective_index_v3/initial/index.json`. First outcome source check is permitted from

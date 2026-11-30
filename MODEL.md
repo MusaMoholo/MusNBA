@@ -190,11 +190,11 @@ expand beyond two-game wiring. Independent probability/decision accounting and 3
 origin-updated profiles differ from C09's frozen Dec-31 histories, limiting architecture attribution. [Fresh reproduction](analysis/experiments/20261130_c09_reproduction_v1.json)
 exactly matches six selections, three fits, all shot probabilities and four worker replays: 12,000 new worlds, 217.8 fitting seconds.
 [Closure](analysis/experiments/20261130_c09_completion_v1.json): reusable shooting capability, completed negative search, no major accuracy advance.
-C10 remains open at 50% deliverables; **no challenger qualifies for expansion**. [Matched scoring](analysis/experiments/20261130_c10_events_v1.json)
+C10 remains open at 85% deliverables; **no challenger qualifies for expansion**. [Matched scoring](analysis/experiments/20261130_c10_events_v1.json)
 and [independent accounting](analysis/experiments/20261130_c10_score_audit_v1.json) agree on 47,284 choices/200 exposed games.
 Three converged models use 893,079 common training choices. Best separate-head log loss is 3.190947 versus native 3.194719 nats/choice
 (lower better): change −0.003772, 95% game −0.005422 to −0.002118; eight-contrast game/week upper bounds −0.001483/−0.001472.
 This misses the frozen −0.005 point gate, although that true gain remains statistically possible. Shared nonlinear changes −0.001955 versus native and +0.001817 versus separate;
 its familywise separate-comparison interval includes zero. Coupled additive loses clearly. No 20/200-game expansion is permitted.
 [Fit costs/capacities](analysis/experiments/20261130_c10_fits_v1.json) differ; native retains its original broader package. All three two-game adapters pass legal/scoring boundaries (6,000 new worlds);
-independent returned-law audits and fresh reproduction remain required. Small observed-choice skill is neither complete-game benefit nor a release.
+independent 3,270 scalar/half and 30 joint scores agree, with a broken identity rejected. Fresh reproduction remains required. Small observed-choice skill is neither complete-game benefit nor a release.

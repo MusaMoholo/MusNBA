@@ -1,0 +1,1276 @@
+{
+  "decision_stage": "component_stop",
+  "component_shortlist": [],
+  "returned_world_accounting": {
+    "games": 2,
+    "new_worlds_checked": 6000,
+    "scalar_and_half_crps_checked": 3270,
+    "max_abs_crps_difference": 5.684341886080802e-14,
+    "score_identity_fault_rejected": true,
+    "world_invariants_passed": true
+  },
+  "returned_distributions": {
+    "scope": "Returned-law diagnostics; two-game wiring does not establish forecast benefit",
+    "models": {
+      "A": {
+        "game/margin/all": {
+          "rows": 2,
+          "games": 2,
+          "crps": 5.803006500000028,
+          "absolute_error": 8.645499999999998,
+          "bias": 3.219499999999999,
+          "covered50": 0.5,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 19.0,
+          "width80": 36.0,
+          "width95": 58.0
+        },
+        "game/total/all": {
+          "rows": 2,
+          "games": 2,
+          "crps": 7.568538500000037,
+          "absolute_error": 12.467499999999987,
+          "bias": 0.478500000000011,
+          "covered50": 0.0,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 23.5,
+          "width80": 44.0,
+          "width95": 69.0
+        },
+        "player/ast/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 0.7228919761904804,
+          "absolute_error": 1.1497857142857144,
+          "bias": 0.39330952380952455,
+          "covered50": 0.7619047619047619,
+          "covered80": 0.9761904761904762,
+          "covered95": 0.9761904761904762,
+          "width50": 2.0238095238095237,
+          "width80": 3.761904761904762,
+          "width95": 5.666666666666667
+        },
+        "player/ast/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.2869884000000058,
+          "absolute_error": 2.0604000000000013,
+          "bias": 1.7008000000000016,
+          "covered50": 0.6,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 3.2,
+          "width80": 6.4,
+          "width95": 10.0
+        },
+        "player/fg3m/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 0.6222411190476225,
+          "absolute_error": 0.9775952380952382,
+          "bias": 0.0050238095238098164,
+          "covered50": 0.6904761904761905,
+          "covered80": 0.9285714285714286,
+          "covered95": 1.0,
+          "width50": 1.2619047619047619,
+          "width80": 2.4523809523809526,
+          "width95": 3.761904761904762
+        },
+        "player/fg3m/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.392539400000005,
+          "absolute_error": 2.145,
+          "bias": -0.2917999999999994,
+          "covered50": 0.2,
+          "covered80": 0.8,
+          "covered95": 1.0,
+          "width50": 1.8,
+          "width80": 4.2,
+          "width95": 6.4
+        },
+        "player/min/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 3.185471605643574,
+          "absolute_error": 4.592286396145688,
+          "bias": 0.09880952380952394,
+          "covered50": 0.4523809523809524,
+          "covered80": 0.8571428571428571,
+          "covered95": 0.9523809523809523,
+          "width50": 7.537084678682515,
+          "width80": 14.18982643133467,
+          "width95": 21.04553294133375
+        },
+        "player/min/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.8590220125070427,
+          "absolute_error": 2.4007246863968703,
+          "bias": 0.825423638891732,
+          "covered50": 0.6,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 6.634000009372832,
+          "width80": 12.643419127028956,
+          "width95": 19.06300000508626
+        },
+        "player/pts/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 3.228582642857157,
+          "absolute_error": 4.787880952380952,
+          "bias": 0.02278571428571667,
+          "covered50": 0.5238095238095238,
+          "covered80": 0.8571428571428571,
+          "covered95": 0.9761904761904762,
+          "width50": 7.023809523809524,
+          "width80": 13.380952380952381,
+          "width95": 19.88095238095238
+        },
+        "player/pts/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 4.98669180000002,
+          "absolute_error": 7.263399999999999,
+          "bias": -3.8421999999999934,
+          "covered50": 0.4,
+          "covered80": 0.8,
+          "covered95": 1.0,
+          "width50": 11.6,
+          "width80": 22.0,
+          "width95": 33.4
+        },
+        "player/reb/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 1.3177967142857208,
+          "absolute_error": 2.0076666666666667,
+          "bias": -0.06071428571428491,
+          "covered50": 0.5952380952380952,
+          "covered80": 0.8809523809523809,
+          "covered95": 0.9761904761904762,
+          "width50": 2.9047619047619047,
+          "width80": 5.4523809523809526,
+          "width95": 8.285714285714286
+        },
+        "player/reb/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.2320572000000058,
+          "absolute_error": 1.8291999999999995,
+          "bias": -0.589999999999999,
+          "covered50": 0.8,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 3.6,
+          "width80": 6.6,
+          "width95": 9.6
+        },
+        "team/points/all": {
+          "rows": 4,
+          "games": 2,
+          "crps": 4.653456250000022,
+          "absolute_error": 6.233750000000004,
+          "bias": 0.23925000000000907,
+          "covered50": 0.5,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 15.5,
+          "width80": 28.75,
+          "width95": 43.0
+        }
+      },
+      "B": {
+        "game/margin/all": {
+          "rows": 2,
+          "games": 2,
+          "crps": 5.881978000000032,
+          "absolute_error": 8.916,
+          "bias": 3.95,
+          "covered50": 0.5,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 18.5,
+          "width80": 34.5,
+          "width95": 54.5
+        },
+        "game/total/all": {
+          "rows": 2,
+          "games": 2,
+          "crps": 6.441865000000044,
+          "absolute_error": 10.343000000000004,
+          "bias": 1.4390000000000072,
+          "covered50": 1.0,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 24.0,
+          "width80": 44.0,
+          "width95": 67.5
+        },
+        "player/ast/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 0.7325168571428614,
+          "absolute_error": 1.1581904761904762,
+          "bias": 0.459428571428572,
+          "covered50": 0.7380952380952381,
+          "covered80": 0.9761904761904762,
+          "covered95": 0.9761904761904762,
+          "width50": 2.0476190476190474,
+          "width80": 3.880952380952381,
+          "width95": 5.738095238095238
+        },
+        "player/ast/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.3520718000000063,
+          "absolute_error": 2.134600000000001,
+          "bias": 1.8486000000000018,
+          "covered50": 0.6,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 3.4,
+          "width80": 6.6,
+          "width95": 9.8
+        },
+        "player/fg3m/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 0.5986023571428604,
+          "absolute_error": 0.9348333333333333,
+          "bias": -0.01911904761904733,
+          "covered50": 0.7380952380952381,
+          "covered80": 0.9285714285714286,
+          "covered95": 1.0,
+          "width50": 1.3333333333333333,
+          "width80": 2.5476190476190474,
+          "width95": 3.8095238095238093
+        },
+        "player/fg3m/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.4803898000000046,
+          "absolute_error": 2.2474000000000003,
+          "bias": -0.16579999999999934,
+          "covered50": 0.2,
+          "covered80": 0.8,
+          "covered95": 1.0,
+          "width50": 2.2,
+          "width80": 4.4,
+          "width95": 6.8
+        },
+        "player/min/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 3.1855189006998095,
+          "absolute_error": 4.592958945266988,
+          "bias": 0.09404761904761945,
+          "covered50": 0.5,
+          "covered80": 0.8571428571428571,
+          "covered95": 0.9523809523809523,
+          "width50": 7.534934174780197,
+          "width80": 14.18667616470151,
+          "width95": 21.14601547949335
+        },
+        "player/min/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.8682515372268527,
+          "absolute_error": 2.4190097735329887,
+          "bias": 0.8317302249633315,
+          "covered50": 0.6,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 6.73733333190282,
+          "width80": 12.508666670719784,
+          "width95": 19.04200000166893
+        },
+        "player/pts/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 3.101879428571443,
+          "absolute_error": 4.614190476190475,
+          "bias": 0.06852380952381168,
+          "covered50": 0.5,
+          "covered80": 0.8333333333333334,
+          "covered95": 0.9523809523809523,
+          "width50": 7.119047619047619,
+          "width80": 13.333333333333334,
+          "width95": 20.285714285714285
+        },
+        "player/pts/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 4.794087600000023,
+          "absolute_error": 6.683199999999998,
+          "bias": -3.487199999999993,
+          "covered50": 0.4,
+          "covered80": 0.8,
+          "covered95": 1.0,
+          "width50": 12.2,
+          "width80": 22.2,
+          "width95": 34.4
+        },
+        "player/reb/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 1.3287017142857203,
+          "absolute_error": 2.0309999999999997,
+          "bias": -0.055238095238094316,
+          "covered50": 0.5714285714285714,
+          "covered80": 0.9047619047619048,
+          "covered95": 0.9761904761904762,
+          "width50": 2.880952380952381,
+          "width80": 5.5,
+          "width95": 8.285714285714286
+        },
+        "player/reb/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.2902102000000062,
+          "absolute_error": 1.9073999999999998,
+          "bias": -0.5701999999999986,
+          "covered50": 0.4,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 3.2,
+          "width80": 6.6,
+          "width95": 9.4
+        },
+        "team/points/all": {
+          "rows": 4,
+          "games": 2,
+          "crps": 4.246497000000022,
+          "absolute_error": 6.162000000000003,
+          "bias": 0.7195000000000071,
+          "covered50": 0.5,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 15.0,
+          "width80": 28.75,
+          "width95": 43.5
+        }
+      },
+      "C": {
+        "game/margin/all": {
+          "rows": 2,
+          "games": 2,
+          "crps": 5.624564000000026,
+          "absolute_error": 8.23,
+          "bias": 4.449000000000001,
+          "covered50": 0.5,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 18.0,
+          "width80": 35.5,
+          "width95": 54.5
+        },
+        "game/total/all": {
+          "rows": 2,
+          "games": 2,
+          "crps": 7.02155300000005,
+          "absolute_error": 11.586999999999989,
+          "bias": 1.2520000000000095,
+          "covered50": 0.5,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 22.5,
+          "width80": 43.5,
+          "width95": 66.5
+        },
+        "player/ast/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 0.7273980238095279,
+          "absolute_error": 1.1544047619047622,
+          "bias": 0.41202380952381,
+          "covered50": 0.7142857142857143,
+          "covered80": 0.9761904761904762,
+          "covered95": 0.9761904761904762,
+          "width50": 1.9523809523809523,
+          "width80": 3.738095238095238,
+          "width95": 5.619047619047619
+        },
+        "player/ast/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.281967000000006,
+          "absolute_error": 2.0666000000000007,
+          "bias": 1.7358000000000011,
+          "covered50": 0.6,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 3.4,
+          "width80": 6.4,
+          "width95": 9.6
+        },
+        "player/fg3m/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 0.6179314285714318,
+          "absolute_error": 0.9717619047619047,
+          "bias": -0.012238095238095017,
+          "covered50": 0.6904761904761905,
+          "covered80": 0.9285714285714286,
+          "covered95": 1.0,
+          "width50": 1.2380952380952381,
+          "width80": 2.4523809523809526,
+          "width95": 3.761904761904762
+        },
+        "player/fg3m/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.3601864000000048,
+          "absolute_error": 2.0692,
+          "bias": -0.34599999999999953,
+          "covered50": 0.2,
+          "covered80": 0.8,
+          "covered95": 1.0,
+          "width50": 2.0,
+          "width80": 4.2,
+          "width95": 6.4
+        },
+        "player/min/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 3.1822067524407,
+          "absolute_error": 4.58231161960144,
+          "bias": 0.07619047619047617,
+          "covered50": 0.47619047619047616,
+          "covered80": 0.8571428571428571,
+          "covered95": 0.9523809523809523,
+          "width50": 7.518228281003062,
+          "width80": 14.149890165864411,
+          "width95": 21.097384573672798
+        },
+        "player/min/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.8541303656673918,
+          "absolute_error": 2.412640586016626,
+          "bias": 0.7931297666176519,
+          "covered50": 0.6,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 6.715666685750089,
+          "width80": 12.563333328366285,
+          "width95": 18.898854552557975
+        },
+        "player/pts/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 3.2351701904762042,
+          "absolute_error": 4.753571428571429,
+          "bias": 0.05961904761904972,
+          "covered50": 0.5476190476190477,
+          "covered80": 0.8571428571428571,
+          "covered95": 0.9761904761904762,
+          "width50": 6.976190476190476,
+          "width80": 13.404761904761905,
+          "width95": 19.833333333333332
+        },
+        "player/pts/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 4.930090600000019,
+          "absolute_error": 6.9545999999999975,
+          "bias": -3.786199999999995,
+          "covered50": 0.4,
+          "covered80": 0.8,
+          "covered95": 1.0,
+          "width50": 11.4,
+          "width80": 22.2,
+          "width95": 33.4
+        },
+        "player/reb/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 1.3091885000000059,
+          "absolute_error": 2.0099285714285715,
+          "bias": -0.06397619047618971,
+          "covered50": 0.6428571428571429,
+          "covered80": 0.9047619047619048,
+          "covered95": 0.9761904761904762,
+          "width50": 2.9523809523809526,
+          "width80": 5.666666666666667,
+          "width95": 8.357142857142858
+        },
+        "player/reb/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.285482000000005,
+          "absolute_error": 1.9420000000000002,
+          "bias": -0.5471999999999989,
+          "covered50": 0.8,
+          "covered80": 0.8,
+          "covered95": 1.0,
+          "width50": 3.6,
+          "width80": 6.6,
+          "width95": 9.6
+        },
+        "team/points/all": {
+          "rows": 4,
+          "games": 2,
+          "crps": 4.426778500000024,
+          "absolute_error": 6.3795,
+          "bias": 0.6260000000000048,
+          "covered50": 0.5,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 14.75,
+          "width80": 27.75,
+          "width95": 42.75
+        }
+      },
+      "control": {
+        "game/margin/all": {
+          "rows": 2,
+          "games": 2,
+          "crps": 5.5541510000000285,
+          "absolute_error": 8.088000000000001,
+          "bias": 4.018000000000002,
+          "covered50": 0.5,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 18.0,
+          "width80": 36.5,
+          "width95": 58.5
+        },
+        "game/total/all": {
+          "rows": 2,
+          "games": 2,
+          "crps": 6.72414000000005,
+          "absolute_error": 11.060000000000002,
+          "bias": -0.8439999999999941,
+          "covered50": 1.0,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 23.0,
+          "width80": 44.5,
+          "width95": 66.5
+        },
+        "player/ast/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 0.7310434523809567,
+          "absolute_error": 1.1670714285714285,
+          "bias": 0.39088095238095294,
+          "covered50": 0.7619047619047619,
+          "covered80": 0.9761904761904762,
+          "covered95": 0.9761904761904762,
+          "width50": 2.0238095238095237,
+          "width80": 3.761904761904762,
+          "width95": 5.666666666666667
+        },
+        "player/ast/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.2520186000000062,
+          "absolute_error": 2.0374000000000008,
+          "bias": 1.6658000000000013,
+          "covered50": 0.6,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 3.4,
+          "width80": 6.4,
+          "width95": 9.6
+        },
+        "player/fg3m/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 0.6313503571428603,
+          "absolute_error": 0.989547619047619,
+          "bias": -0.0017380952380949516,
+          "covered50": 0.7142857142857143,
+          "covered80": 0.9285714285714286,
+          "covered95": 1.0,
+          "width50": 1.3095238095238095,
+          "width80": 2.5,
+          "width95": 3.761904761904762
+        },
+        "player/fg3m/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.4343260000000044,
+          "absolute_error": 2.1940000000000004,
+          "bias": -0.20879999999999926,
+          "covered50": 0.2,
+          "covered80": 0.8,
+          "covered95": 1.0,
+          "width50": 1.8,
+          "width80": 4.2,
+          "width95": 6.8
+        },
+        "player/min/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 3.177688086139579,
+          "absolute_error": 4.576159150678266,
+          "bias": 0.09523809523809566,
+          "covered50": 0.47619047619047616,
+          "covered80": 0.8571428571428571,
+          "covered95": 0.9523809523809523,
+          "width50": 7.5146589829164006,
+          "width80": 14.148888890782283,
+          "width95": 21.1240181838499
+        },
+        "player/min/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.851285807326451,
+          "absolute_error": 2.4007062662254213,
+          "bias": 0.8277707908323435,
+          "covered50": 0.6,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 6.624133548109635,
+          "width80": 12.676333336631457,
+          "width95": 19.264666658913097
+        },
+        "player/pts/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 3.275945857142871,
+          "absolute_error": 4.772904761904762,
+          "bias": -0.04019047619047371,
+          "covered50": 0.5238095238095238,
+          "covered80": 0.7857142857142857,
+          "covered95": 0.9285714285714286,
+          "width50": 7.0,
+          "width80": 13.071428571428571,
+          "width95": 19.785714285714285
+        },
+        "player/pts/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 4.714836600000018,
+          "absolute_error": 6.568999999999997,
+          "bias": -3.700199999999993,
+          "covered50": 0.6,
+          "covered80": 0.8,
+          "covered95": 1.0,
+          "width50": 11.2,
+          "width80": 21.8,
+          "width95": 33.8
+        },
+        "player/reb/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 1.3054305476190535,
+          "absolute_error": 2.0055,
+          "bias": -0.023785714285713452,
+          "covered50": 0.5952380952380952,
+          "covered80": 0.9047619047619048,
+          "covered95": 0.9761904761904762,
+          "width50": 3.0,
+          "width80": 5.523809523809524,
+          "width95": 8.30952380952381
+        },
+        "player/reb/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.2576976000000073,
+          "absolute_error": 1.8915999999999997,
+          "bias": -0.531599999999999,
+          "covered50": 0.8,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 3.4,
+          "width80": 6.4,
+          "width95": 9.8
+        },
+        "team/points/all": {
+          "rows": 4,
+          "games": 2,
+          "crps": 4.264766500000027,
+          "absolute_error": 5.580499999999997,
+          "bias": -0.4220000000000006,
+          "covered50": 0.75,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 15.0,
+          "width80": 28.25,
+          "width95": 44.75
+        }
+      },
+      "native": {
+        "game/margin/all": {
+          "rows": 2,
+          "games": 2,
+          "crps": 5.4933105000000255,
+          "absolute_error": 8.103499999999999,
+          "bias": 3.6225000000000005,
+          "covered50": 0.5,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 19.0,
+          "width80": 36.5,
+          "width95": 57.5
+        },
+        "game/total/all": {
+          "rows": 2,
+          "games": 2,
+          "crps": 7.393665500000039,
+          "absolute_error": 12.282499999999999,
+          "bias": -0.8574999999999875,
+          "covered50": 0.0,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 22.0,
+          "width80": 43.0,
+          "width95": 66.5
+        },
+        "player/ast/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 0.7180744047619088,
+          "absolute_error": 1.1506904761904764,
+          "bias": 0.38178571428571473,
+          "covered50": 0.7380952380952381,
+          "covered80": 0.9761904761904762,
+          "covered95": 0.9761904761904762,
+          "width50": 2.0238095238095237,
+          "width80": 3.761904761904762,
+          "width95": 5.619047619047619
+        },
+        "player/ast/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.2322466000000052,
+          "absolute_error": 1.9958000000000005,
+          "bias": 1.608600000000001,
+          "covered50": 0.6,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 3.4,
+          "width80": 6.4,
+          "width95": 9.6
+        },
+        "player/fg3m/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 0.6322125952380985,
+          "absolute_error": 0.9858333333333333,
+          "bias": 0.0027380952380954967,
+          "covered50": 0.7380952380952381,
+          "covered80": 0.9285714285714286,
+          "covered95": 1.0,
+          "width50": 1.3571428571428572,
+          "width80": 2.4761904761904763,
+          "width95": 3.7142857142857144
+        },
+        "player/fg3m/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.4265946000000045,
+          "absolute_error": 2.1974000000000005,
+          "bias": -0.1865999999999995,
+          "covered50": 0.2,
+          "covered80": 0.8,
+          "covered95": 1.0,
+          "width50": 2.0,
+          "width80": 4.4,
+          "width95": 6.6
+        },
+        "player/min/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 3.15504177947521,
+          "absolute_error": 4.560809666586716,
+          "bias": 0.08095238095238134,
+          "covered50": 0.47619047619047616,
+          "covered80": 0.8571428571428571,
+          "covered95": 0.9523809523809523,
+          "width50": 7.594246031967775,
+          "width80": 14.300904844143366,
+          "width95": 21.179796239458636
+        },
+        "player/min/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.8448936742223256,
+          "absolute_error": 2.334351449234609,
+          "bias": 0.6684766084265903,
+          "covered50": 0.6,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 6.787999996741616,
+          "width80": 12.688333343664807,
+          "width95": 19.229055089388467
+        },
+        "player/pts/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 3.2559211666666803,
+          "absolute_error": 4.752119047619049,
+          "bias": -0.04083333333333109,
+          "covered50": 0.5238095238095238,
+          "covered80": 0.7857142857142857,
+          "covered95": 0.9761904761904762,
+          "width50": 6.928571428571429,
+          "width80": 13.19047619047619,
+          "width95": 19.976190476190474
+        },
+        "player/pts/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 4.86443320000002,
+          "absolute_error": 6.743199999999999,
+          "bias": -3.8279999999999936,
+          "covered50": 0.6,
+          "covered80": 0.8,
+          "covered95": 1.0,
+          "width50": 11.6,
+          "width80": 22.8,
+          "width95": 34.0
+        },
+        "player/reb/all": {
+          "rows": 42,
+          "games": 2,
+          "crps": 1.3095930714285773,
+          "absolute_error": 2.0102619047619052,
+          "bias": -0.02607142857142774,
+          "covered50": 0.6190476190476191,
+          "covered80": 0.9047619047619048,
+          "covered95": 0.9761904761904762,
+          "width50": 2.9523809523809526,
+          "width80": 5.642857142857143,
+          "width95": 8.380952380952381
+        },
+        "player/reb/critical_usage_ge_025": {
+          "rows": 5,
+          "games": 2,
+          "crps": 1.219587000000006,
+          "absolute_error": 1.8341999999999998,
+          "bias": -0.5469999999999992,
+          "covered50": 0.8,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 3.6,
+          "width80": 6.6,
+          "width95": 9.4
+        },
+        "team/points/all": {
+          "rows": 4,
+          "games": 2,
+          "crps": 4.499266750000022,
+          "absolute_error": 6.141249999999999,
+          "bias": -0.42874999999999375,
+          "covered50": 0.5,
+          "covered80": 1.0,
+          "covered95": 1.0,
+          "width50": 15.0,
+          "width80": 29.0,
+          "width95": 42.75
+        }
+      }
+    }
+  },
+  "joint_accounting": {
+    "games": 2,
+    "joint_scores_checked": 30,
+    "max_abs_difference": 0.0,
+    "all_returned_finals_untied": true
+  },
+  "independent_game_decisions": {},
+  "choice_factor_diagnostics": {
+    "scope": "Observed-context log-score factorization, lower is better; no causal attribution, no new gate or fresh confirmation",
+    "choices": 47284,
+    "observed_actions": 43697,
+    "max_identity_error": 0.0,
+    "models": {
+      "native": {
+        "joint_nats_per_choice": 3.1947189571664776,
+        "contributions_nats_per_choice": {
+          "event": 0.2454220859857876,
+          "actor": 1.4237178514733042,
+          "action": 1.5255790197073857
+        },
+        "conditional_actor_nats_per_action": 1.5405880240992222,
+        "conditional_action_nats_per_action": 1.6508107734591397,
+        "event_calibration": {
+          "0": {
+            "observed_frequency": 0.9241392437188055,
+            "predicted_probability": 0.9247520868687944,
+            "probability_bias": 0.0006128431499888842
+          },
+          "1": {
+            "observed_frequency": 0.06437695626427545,
+            "predicted_probability": 0.06309326178315276,
+            "probability_bias": -0.0012836944811226852
+          },
+          "2": {
+            "observed_frequency": 0.00537179595634887,
+            "predicted_probability": 0.005546045964340959,
+            "probability_bias": 0.0001742500079920887
+          },
+          "3": {
+            "observed_frequency": 0.006112004060570172,
+            "predicted_probability": 0.006608605383711878,
+            "probability_bias": 0.0004966013231417063
+          }
+        }
+      },
+      "profile": {
+        "joint_nats_per_choice": 3.3776541984601094,
+        "contributions_nats_per_choice": {
+          "event": 0.30877110767740834,
+          "actor": 1.4506872047150148,
+          "action": 1.6181958860676864
+        },
+        "conditional_actor_nats_per_action": 1.5697712380196522,
+        "conditional_action_nats_per_action": 1.7510303745525886,
+        "event_calibration": {
+          "0": {
+            "observed_frequency": 0.9241392437188055,
+            "predicted_probability": 0.9261154902130728,
+            "probability_bias": 0.0019762464942673086
+          },
+          "1": {
+            "observed_frequency": 0.06437695626427545,
+            "predicted_probability": 0.06213868107335801,
+            "probability_bias": -0.0022382751909174395
+          },
+          "2": {
+            "observed_frequency": 0.00537179595634887,
+            "predicted_probability": 0.005545957065615682,
+            "probability_bias": 0.00017416110926681168
+          },
+          "3": {
+            "observed_frequency": 0.006112004060570172,
+            "predicted_probability": 0.006199871647953569,
+            "probability_bias": 8.786758738339728e-05
+          }
+        }
+      },
+      "A": {
+        "joint_nats_per_choice": 3.190947203698995,
+        "contributions_nats_per_choice": {
+          "event": 0.2450515269175776,
+          "actor": 1.4226576257806167,
+          "action": 1.5232380510008003
+        },
+        "conditional_actor_nats_per_action": 1.5394407665837626,
+        "conditional_action_nats_per_action": 1.648277639277796,
+        "event_calibration": {
+          "0": {
+            "observed_frequency": 0.9241392437188055,
+            "predicted_probability": 0.9268443010561938,
+            "probability_bias": 0.002705057337388239
+          },
+          "1": {
+            "observed_frequency": 0.06437695626427545,
+            "predicted_probability": 0.06162731194636151,
+            "probability_bias": -0.0027496443179139407
+          },
+          "2": {
+            "observed_frequency": 0.00537179595634887,
+            "predicted_probability": 0.005373132143597566,
+            "probability_bias": 1.3361872486959345e-06
+          },
+          "3": {
+            "observed_frequency": 0.006112004060570172,
+            "predicted_probability": 0.0061552548538472435,
+            "probability_bias": 4.325079327707152e-05
+          }
+        }
+      },
+      "B": {
+        "joint_nats_per_choice": 3.2947720875479223,
+        "contributions_nats_per_choice": {
+          "event": 0.280796964922085,
+          "actor": 1.4460809580656786,
+          "action": 1.5678941645601587
+        },
+        "conditional_actor_nats_per_action": 1.564786873725371,
+        "conditional_action_nats_per_action": 1.6965994845655894,
+        "event_calibration": {
+          "0": {
+            "observed_frequency": 0.9241392437188055,
+            "predicted_probability": 0.9266404356993992,
+            "probability_bias": 0.002501191980593731
+          },
+          "1": {
+            "observed_frequency": 0.06437695626427545,
+            "predicted_probability": 0.05977978947507364,
+            "probability_bias": -0.004597166789201808
+          },
+          "2": {
+            "observed_frequency": 0.00537179595634887,
+            "predicted_probability": 0.006316440286053145,
+            "probability_bias": 0.0009446443297042749
+          },
+          "3": {
+            "observed_frequency": 0.006112004060570172,
+            "predicted_probability": 0.007263334539473939,
+            "probability_bias": 0.0011513304789037672
+          }
+        }
+      },
+      "C": {
+        "joint_nats_per_choice": 3.1927640578837564,
+        "contributions_nats_per_choice": {
+          "event": 0.24682162734826124,
+          "actor": 1.4225703989654916,
+          "action": 1.5233720315700041
+        },
+        "conditional_actor_nats_per_action": 1.5393463794925122,
+        "conditional_action_nats_per_action": 1.6484226180460002,
+        "event_calibration": {
+          "0": {
+            "observed_frequency": 0.9241392437188055,
+            "predicted_probability": 0.9267176167263999,
+            "probability_bias": 0.0025783730075943367
+          },
+          "1": {
+            "observed_frequency": 0.06437695626427545,
+            "predicted_probability": 0.06140368106649058,
+            "probability_bias": -0.0029732751977848693
+          },
+          "2": {
+            "observed_frequency": 0.00537179595634887,
+            "predicted_probability": 0.0055256816109165805,
+            "probability_bias": 0.00015388565456771024
+          },
+          "3": {
+            "observed_frequency": 0.006112004060570172,
+            "predicted_probability": 0.006353020596193043,
+            "probability_bias": 0.00024101653562287086
+          }
+        }
+      }
+    },
+    "native_changes": {
+      "A": {
+        "event": {
+          "games": 200,
+          "rows": 47284,
+          "supported_for_overall_ranking": true,
+          "change": -0.000370559068209978,
+          "ci95_game": [
+            -0.000997625206450754,
+            0.00024381753669640361
+          ],
+          "ci95_calendar_week": [
+            -0.0007949982088719887,
+            2.41403718109573e-05
+          ],
+          "calendar_blocks": 16,
+          "familywise_game": [
+            -0.0012567804397224241,
+            0.0004844433692694555
+          ],
+          "familywise_week": [
+            -0.0010113256910733442,
+            0.00018788345889420957
+          ],
+          "families_counted": 8
+        },
+        "actor": {
+          "games": 200,
+          "rows": 47284,
+          "supported_for_overall_ranking": true,
+          "change": -0.0010602256926874692,
+          "ci95_game": [
+            -0.0019692731918449307,
+            -0.00016456825273214467
+          ],
+          "ci95_calendar_week": [
+            -0.002057489676491015,
+            -0.00011288475343590165
+          ],
+          "calendar_blocks": 16,
+          "familywise_game": [
+            -0.002337710992125505,
+            0.00017757029746294815
+          ],
+          "familywise_week": [
+            -0.0024596005748127752,
+            0.00021264951671592222
+          ],
+          "families_counted": 8
+        },
+        "action": {
+          "games": 200,
+          "rows": 47284,
+          "supported_for_overall_ranking": true,
+          "change": -0.002340968706585398,
+          "ci95_game": [
+            -0.0036921070146163797,
+            -0.0010145118193981817
+          ],
+          "ci95_calendar_week": [
+            -0.0040605919022016585,
+            -0.0007217718192406337
+          ],
+          "calendar_blocks": 16,
+          "familywise_game": [
+            -0.004127392197980199,
+            -0.0004085767624347582
+          ],
+          "familywise_week": [
+            -0.004725891276607288,
+            -0.0001378491664628185
+          ],
+          "families_counted": 8
+        }
+      },
+      "B": {
+        "event": {
+          "games": 200,
+          "rows": 47284,
+          "supported_for_overall_ranking": true,
+          "change": 0.0353748789362974,
+          "ci95_game": [
+            0.032976403084513564,
+            0.03783147759341797
+          ],
+          "ci95_calendar_week": [
+            0.03313551014401176,
+            0.03766951143733234
+          ],
+          "calendar_blocks": 16,
+          "familywise_game": [
+            0.03198589678476592,
+            0.03876234567444617
+          ],
+          "familywise_week": [
+            0.03227252715121007,
+            0.038695417299242085
+          ],
+          "families_counted": 8
+        },
+        "actor": {
+          "games": 200,
+          "rows": 47284,
+          "supported_for_overall_ranking": true,
+          "change": 0.022363106592374258,
+          "ci95_game": [
+            0.02022065788020838,
+            0.024569688621115315
+          ],
+          "ci95_calendar_week": [
+            0.0207002371879637,
+            0.02438439423519036
+          ],
+          "calendar_blocks": 16,
+          "familywise_game": [
+            0.0193730439930167,
+            0.025461765624259624
+          ],
+          "familywise_week": [
+            0.020202560120930513,
+            0.02525804321930857
+          ],
+          "families_counted": 8
+        },
+        "action": {
+          "games": 200,
+          "rows": 47284,
+          "supported_for_overall_ranking": true,
+          "change": 0.0423151448527732,
+          "ci95_game": [
+            0.03925573912095858,
+            0.04538544020848155
+          ],
+          "ci95_calendar_week": [
+            0.03880011143785237,
+            0.046170754703362835
+          ],
+          "calendar_blocks": 16,
+          "familywise_game": [
+            0.038076580194026974,
+            0.046816026808467734
+          ],
+          "familywise_week": [
+            0.037772776590981105,
+            0.04757921291479178
+          ],
+          "families_counted": 8
+        }
+      },
+      "C": {
+        "event": {
+          "games": 200,
+          "rows": 47284,
+          "supported_for_overall_ranking": true,
+          "change": 0.001399541362473622,
+          "ci95_game": [
+            0.0007076111980212128,
+            0.0020898392489332156
+          ],
+          "ci95_calendar_week": [
+            0.0008270888484965954,
+            0.0019202901595161215
+          ],
+          "calendar_blocks": 16,
+          "familywise_game": [
+            0.0004377534755782035,
+            0.00234998640292904
+          ],
+          "familywise_week": [
+            0.0005618436962804677,
+            0.0020889607037234484
+          ],
+          "families_counted": 8
+        },
+        "actor": {
+          "games": 200,
+          "rows": 47284,
+          "supported_for_overall_ranking": true,
+          "change": -0.0011474525078125487,
+          "ci95_game": [
+            -0.0020840262268643824,
+            -0.0002223762689718162
+          ],
+          "ci95_calendar_week": [
+            -0.002352434112011141,
+            0.00013970573608508335
+          ],
+          "calendar_blocks": 16,
+          "familywise_game": [
+            -0.0024285827959060558,
+            0.00015266988389193084
+          ],
+          "familywise_week": [
+            -0.0028317346649450264,
+            0.0006582314362088537
+          ],
+          "families_counted": 8
+        },
+        "action": {
+          "games": 200,
+          "rows": 47284,
+          "supported_for_overall_ranking": true,
+          "change": -0.002206988137381894,
+          "ci95_game": [
+            -0.003937221816689742,
+            -0.00046737673061994413
+          ],
+          "ci95_calendar_week": [
+            -0.004388170014256082,
+            -0.00048402668175814704
+          ],
+          "calendar_blocks": 16,
+          "familywise_game": [
+            -0.004649917105639295,
+            0.000154643019326439
+          ],
+          "familywise_week": [
+            -0.0053611978313068106,
+            5.3165465319007714e-05
+          ],
+          "families_counted": 8
+        }
+      }
+    }
+  },
+  "initial_fit_seconds": 11403.507318417,
+  "baseline_fit_wall_upper_seconds": 82.67119073867798,
+  "failed_world_attempt_ceiling": 0,
+  "no_qualified_joint_forecast_gain": true,
+  "production_changed": false
+}
