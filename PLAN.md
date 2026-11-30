@@ -15,20 +15,15 @@ only predictions from dated information can establish recoverable skill.
 
 ## Short term — prove predictable skill, then test the whole game
 
-C02/C03 delivered working possession learners without forecast gains. Their limited/mismatched training packages cannot establish
-an architecture or data ceiling. Stop treating plausible mechanisms and reusable infrastructure as sufficient reasons for another chunk.
-
-C04 recovers dated minute skill; C05 carries calibrated standalone minute skill into improved overall player points on 20 known
-games but fails the high-usage-player harm limit. Neither earns release. MODEL owns all numbers and limits.
-C06's three full-history conditional actor laws fail useful-gain requirements; two nonlinear fits remain budget-bound. The actor
-replacement hypothesis has not explained C05's high-usage harm. Further actor work needs convergence/information parity evidence,
-not another isolated head recipe. C07 coherent selection improves overall player points on 159 known games and clears critical-player harm limits, but no candidate
-clears all team/calibration safety requirements; learned selection lacks decisive benefit over a simple pool. Production stays fixed.
-C08 challenges the actual-participant boundary, but its source audit cannot support the promised fair whole-roster comparison.
-It remains unfinished at the source checkpoint; MODEL owns support counts. Resolve dated membership/label evidence before fitting.
-The owner authorised a prospective replacement cohort: freeze source timing/chronological roles, capture under approved providers,
-then wait for supported later outcomes. Historical protected outcomes stay excluded; source collection is not forecast improvement.
-C09/C10 remain conditional until C08 is resolved; the owner's request does not turn missing evidence into completed capability.
+C02/C03/C06 possession/actor challengers earn no useful gain; resource/package limits prevent architecture-ceiling claims.
+C04/C05/C07 find conditional player skill but fail player/team/calibration qualification. MODEL owns numerical results and unresolved
+confounds. Production stays fixed. New chunks need a measured defect and admissible signal, rather than another plausible mechanism
+or supporting tool. Revisit actor learning only with convergence/information-parity evidence.
+C08 remains unfinished while its authorised prospective cohort accumulates evidence; MODEL owns support counts. The owner has
+authorised C09 independently, away from lineups: challenge shot-conversion probabilities with retained historical data and fixed
+participant/minute/rotation policies. Measured zone-conversion error motivates a supervised comparison before complete-game tests;
+an aggregate bias does not prove recoverable skill. Improve player and team distributions together. C08's first December data check
+is separate from completing its study; it does not block C09. C10 remains conditional on the evidence.
 
 Follow [AGENTS](AGENTS.md): measured error → admissible signal → credible competing models → end-to-end benefit.
 MODEL owns results and limits; HANDOFF owns the executable contract. Research completion and production qualification remain separate.
@@ -59,11 +54,8 @@ may become hierarchical or hybrid: shared team/game context, player roles and ev
 Earn accuracy, calibration and robustness through genuinely later games and immutable prospective forecasts, rather than
 claiming operational skill from actual-participant backtests.
 
-The goal is repeatable skill over both the incumbent and strong baselines across chronological windows, with credible player/team
-uncertainty and prospective pre-tip evidence. No single favourable panel or seed establishes that goal.
-
-Then propagate improved game worlds into season paths. Season tuning and unrelated interface polish are maintenance priorities
-until the game engine earns more skill. Richer spatial/in-game prediction follows only when dated evidence and sources support it.
+Earn repeatable skill across chronological windows against incumbent/strong baselines, then propagate improved worlds into season
+paths. Season tuning/interface polish remain maintenance until game accuracy improves; spatial/in-game work needs dated evidence.
 
 ## How chunks make progress
 

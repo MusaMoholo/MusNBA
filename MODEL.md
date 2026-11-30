@@ -149,50 +149,41 @@ gains. C02/C03's capped/mismatched possession packages lose without establishing
 calibration; decoder tails/substitutions/fouls limit translation. [Reproduction](analysis/experiments/20261125_c04_reproduction_v1.json)
 matches fits/draws/worker replays. These historical conditional results earn no release or executable backlog.
 
-C05's [comparison](analysis/c05_contract_v1.json) evaluates 200 known games and 4,292 player-games. Learned-mixture regulation-minute
-CRPS falls from 3.522 to 3.202 (9.1%; lower is better), with 95% game interval for change −0.383 to −0.257 minutes. Coverage at
-50/80/95% is 46.7/76.5/92.5%; critical-player 80% coverage is 80.3%, within frozen limits. Other laws fail calibration.
-The [20-game integration](analysis/experiments/20261126_c05_short_v1.json), 427 player-games, improves player-points CRPS from 2.942
-to 2.853 (3.0%; change −0.089 points, 95% game interval −0.141 to −0.031). However, 34 critical player-games worsen 2.49% versus
-native and 2.09% versus decoder control, exceeding 2%. Expansion stops despite limited precision. Returned minute coverage differs
-from standalone calibration after substitutions/fouls/OT. [Independent accounting](analysis/experiments/20261126_c05_short_independent_v1.json)
-agrees; [fresh reproduction](analysis/experiments/20261126_c05_reproduction_v1.json) matches fits, minute draws and four world replays.
-C05 establishes conditional development skill with a qualification block; production unchanged.
+C05's [minute comparison](analysis/c05_contract_v1.json), 200 known games/4,292 player-games, reduces regulation-minute CRPS
+3.522→3.202 (9.1%; lower is better; 95% game change −0.383 to −0.257 minutes), with acceptable learned-mixture calibration.
+The [20-game integration](analysis/experiments/20261126_c05_short_v1.json), 427 player-games, reduces points CRPS 2.942→2.853
+(3.0%; 95% change −0.141 to −0.031 points), but 34 critical rows worsen 2.49% versus native/2.09% versus decoder, exceeding 2%.
+Expansion stops; returned minute coverage changes after fouls/substitutions/OT. Independent accounting and
+[fresh reproduction](analysis/experiments/20261126_c05_reproduction_v1.json) agree. Conditional skill earns no release.
 
-C06's [actor screen](analysis/experiments/20261126_c06_events_v1.json), 43,697 actions/200 known games, finds best negative-log-probability
-change −0.00038 nats/action (lower is better; 95% game interval −0.00123 to +0.00046), failing the −0.005 useful-gain threshold.
-Fits use 827,097 common actions; both trees hit the 1,500-round cap, leaving nonlinear convergence unresolved. The converged linear
-law loses. Package/actor-time differences prevent architecture-ceiling or C05-harm attribution. All three adapters generate legal
-worlds; [independent scoring](analysis/experiments/20261126_c06_decision_v1.json) agrees.
-[Reproduction](analysis/experiments/20261126_c06_reproduction_v1.json) matches fits, probabilities and three worker replays.
-C06 is a completed negative search without qualified gain or release.
+C06's [actor screen](analysis/experiments/20261126_c06_events_v1.json), 43,697 actions/200 games, finds best log-loss change
+−0.00038 nats/action (lower is better; 95% game interval −0.00123 to +0.00046), failing −0.005 useful gain. Fits use 827,097 common
+actions; trees reach their 1,500-round cap, leaving convergence unresolved. The converged linear law loses. Package/phase differences
+prevent architecture-ceiling or C05-harm attribution. [Reproduction](analysis/experiments/20261126_c06_reproduction_v1.json)
+matches fits/probabilities/three legal world replays. Completed negative search; no release.
 
-C07's [frozen comparison](analysis/c07_contract_v1.json) fits three coherent expert selectors on 41 earlier games. All converge;
-player selection fails the fixed 20-game screen. The [159-game comparison](analysis/experiments/20261126_c07_final_v1.json),
-3,416 player-games, reduces player-points CRPS from 3.207 native to 3.129 team selection (2.43%), 3.131 whole-game (2.37%) and 3.146
-fixed 50/50 pool (1.90%). Lower is better. Team-selector change −0.0779 points has 95% game interval −0.1035 to −0.0518; seven-comparison
-familywise game/week intervals also exclude zero. Both simulation halves improve. High-usage points improve 3.51% on 234 player-games
-across 131 games; the upper harm bound is +0.36%, below 2%. This broader panel does not reverse C05's stopped decision.
+C07's [159-game comparison](analysis/experiments/20261126_c07_final_v1.json), 3,416 player-games, reduces points CRPS 3.207→3.129
+with team selection (2.43%; 95% game change −0.1035 to −0.0518 points); both halves and familywise game/week intervals improve.
+High-usage points improve 3.51% on 234 rows/131 games, with upper harm +0.36% below 2%. Fixed pooling improves 1.90%; learned benefit
+beyond pooling lacks required support. These conditional results do not reverse C05's stopped decision.
 
-**No C07 candidate qualifies; production unchanged.** Team selection worsens team-points CRPS by 0.0464 points (95% game interval
-+0.0033 to +0.0891). Its familywise upper bound 0.1036 exceeds the 0.1 harm margin; game-total upper 0.2142 exceeds 0.15. Its 80% total
-coverage is 76.1% versus 76.7% native; the deterioration upper bound 3.77 percentage points exceeds 3. Whole-game selection also fails
-team/total/calibration safety. The fixed pool clears score safeguards but not margin-coverage precision: upper deterioration 5.16 points.
-These are failed safety demonstrations, not proof that every permitted harm is exceeded. Learned gains over the pool lack required
-familywise support. Known historical participants and explored games cannot establish fresh confirmation or pre-tip availability.
+**No C07 candidate qualifies; production unchanged.** Team-points CRPS worsens 0.0464 points (95% +0.0033 to +0.0891).
+Familywise upper bounds exceed team/total harm limits; 80% total-coverage deterioration is unresolved. Whole-game selection also
+fails safety; fixed pooling fails margin-coverage precision. These are failed safety demonstrations, not proof every permitted
+harm is exceeded. [Independent accounting](analysis/experiments/20261126_c07_final_audit_v1.json) and
+[fresh reproduction](analysis/experiments/20261126_c07_reproduction_v1.json) verify exact returned laws, fits and four worker replays.
+Total new event worlds: 604,000/806,000. Known participants/explored games establish neither fresh confirmation nor availability skill.
 
-[Independent accounting](analysis/experiments/20261126_c07_final_audit_v1.json) checks 656,000 returned world records, 219,402 scalar/half
-scores, exact mass/conservation and source mappings. Every returned law has 1,000 worlds. All 51 retained source files rehash exactly.
-[Fresh reproduction](analysis/experiments/20261126_c07_reproduction_v1.json) matches all three fits, 438 player-gate probabilities, all
-returned distributions and four single-worker world replays. Total new event worlds: 604,000 against the 806,000 ceiling. C07 delivers
-coherent expert selection and weighted validation, with conditional player skill but no qualified product-wide gain or release.
+C08 remains unfinished at 15%: [support accounting](analysis/experiments/20261130_c08_source_blocker_v1.json) finds 1,781/5,929 unknown
+roster labels (30.0%, maximum 5%) and 19 omitted positives on 159 games. No evaluation team-game has complete inferred-roster labels;
+only 182 historical team-games/2,560 rows support complete patterns versus 106,454 individual training labels. Reconstruction matches
+148,269 rows/missingness; no candidate fit, accuracy gain or release. Membership versus absence remains unresolved.
+The authorised [prospective capture](analysis/experiments/20261130_c08_prospective_capture_v2.json) retains 33 responses/30 rosters,
+seven games/249 player entries, 11.9–14.9 hours before tip. These are source observations with zero labels/certified forecasts.
+C08's contracts/decisions remain unchanged while C09 proceeds independently.
 
-C08 is unfinished at its source checkpoint: [independent support accounting](analysis/experiments/20261130_c08_source_blocker_v1.json)
-retains 1,781 unknown labels among 5,929 inferred-roster player-games (30.0%, frozen maximum 5%) and 19 omitted positive players
-on 159 exposed games. None of 318 evaluation team-games has a fully labelled inferred roster. Only 182 historical team-games
-(2,560 player rows) support complete joint patterns, versus 106,454 individually labelled training rows. All 27 retained collection
-manifests postdate development. Fresh reconstruction matches 148,269 cohort rows and missingness exactly. No candidate was fitted,
-no new event worlds generated, no accuracy gain established and no release earned. Unknown membership versus absence remains unresolved.
-The owner-authorised [prospective capture](analysis/experiments/20261130_c08_prospective_capture_v2.json) retains 33 responses/30
-rosters for seven future games and 249 player entries, 11.9–14.9 hours before tip. These are source observations, with zero labels
-or certified forecasts. They do not complete C08 or establish predictive skill.
+C09 is a planned shooting study at 0%. [C01 localisation](analysis/experiments/20261125_c01_localisation_v1.json), 200 games/10,373
+observed above-the-break threes, finds replay conversion overprediction of 1.705 percentage points (95% game interval +0.769 to
++2.626; week +0.664 to +2.845). This is a separate replay with generated shot mixtures, not original incumbent zone capture or proof
+that replacing conversion alone helps. Its recorded-context shot task has 35,175 supported events. Dated learnability and final
+player/team gains remain unproved. C09 changes only miss/make/and-one probabilities; participant/minute/rotation policies stay fixed.

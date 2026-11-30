@@ -86,17 +86,16 @@ Use the thread caps above and a fresh output directory. Source hashes guard reta
 resumption. C06 supports provenance-checked `--resume`; other stages need their recorded exclusive namespace. Reproduction does not
 make explored games fresh evidence or promote a model. C07 checks weighted player/team distributions, fresh gates and four world
 replays. Its source check is `.venv/bin/python -c "from analysis.c07_data import verify; verify()"`; independent final accounting is
-`analysis/c07_audit.py final` (completed evidence refuses overwrite). C08's executable first actions and boundaries live only in HANDOFF.
+`analysis/c07_audit.py final` (completed evidence refuses overwrite). C09's executable charter lives in HANDOFF; no C09 models exist yet.
 
-C08 is an unfinished source checkpoint, with no fitted candidate or new forecast bundle. Its read-only audit is
-`.venv/bin/python analysis/c08_support.py`. Add `--rebuild-output data/derived/experiments/<fresh-name>` for exact source-row
-reconstruction; completed output directories refuse overwrite. The source-timed adapter is
-`analysis/c08_capture.py --request PATH --root data/derived/experiments/<ledger>`;
-requests must include source roster observations, membership evidence and mapped participation probabilities alongside C01 provenance.
-Its temporary synthetic tests are separate from real certified forecasts, currently zero. No current/protected outcomes are read.
-The authorised source-only stream uses `analysis/c08_prospective.py collect --day YYYY-MM-DD` (current ET day only), then
-`analysis/c08_prospective.py audit --folder <private-capture-directory>`. It retains new raw responses separately from production;
-no outcomes or forecasts are created. HANDOFF owns the frozen source period, chronological roles and stopping rules.
+C08 remains unfinished; its read-only audit is `.venv/bin/python analysis/c08_support.py`. Add
+`--rebuild-output data/derived/experiments/<fresh-name>` for exact source reconstruction; completed outputs refuse overwrite.
+`analysis/c08_capture.py --request PATH --root data/derived/experiments/<ledger>` requires source roster observations, membership
+evidence, mapped participation probabilities and C01 provenance. Synthetic captures are separate from certified forecasts.
+The isolated source stream uses `analysis/c08_prospective.py collect --day YYYY-MM-DD` (current ET day only), then
+`analysis/c08_prospective.py audit --folder <private-capture-directory>`. Its
+[source](analysis/c08_prospective_contract_v2.json) and [truth](analysis/c08_truth_contract_v3.json) contracts retain exact periods,
+roles, budgets and protected-outcome boundaries. Source snapshots create no forecasts or labels.
 `analysis/c08_cohort.py index --output data/derived/experiments/c08_prospective_index_v3/<fresh-name> --previous <prior-index.json>` extends the immutable phase index
 (omit `--previous` initially). `collect-truth --index <index.json>` only requests registered finals at least eight hours after tip;
 it leaves missing/unlisted records unknown. Both run after `.venv/bin/python`; no background collection is scheduled.
