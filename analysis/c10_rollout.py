@@ -17,12 +17,15 @@ from basketball_common import sha256_file
 STATE={}
 
 def signature():
+    from analysis import c01_benchmark as bench
     paths=[ROOT/f'analysis/c10_{n}.py' for n in ('core','data','model','rollout','compare','evaluate','coverage')]+[ROOT/f'analysis/{name}.py' for name in ('c03_runtime','c03_model','c03_choices','c02_features','c04_rollout','c06_rollout')]+[data.CONTRACT,data.WORK/'data.json',data.WORK/'profile.json',data.WORK/'events.json']+[data.WORK/'models'/a/'fit.json' for a in 'ABC']
+    paths += [bench.WORK/name for name in ('box.parquet','on.parquet')]
     return {'sources':{str(p.relative_to(ROOT)):sha256_file(p) for p in paths},'fixed_engine':old.signature()}
 
 def init(root=None):
     # Reuse only the C02 engine/data initialization, not its unused candidate fit.
     from analysis import c01_benchmark as bench,c02_data as c02
+    bench.pinned()
     p=read(data.WORK/'data.json');ids=p['game_ids'];e,_=context.load_engine(ids)
     old.STATE.update(engine=e,refs={r['game_id']:r for r in p['references']},pre=read_panel(ROOT/FEATURES,ids),teams=read_panel(ROOT/TEAMS,ids),causal=read_panel(c02.PROFILE,ids),causal_teams=read_panel(c02.PROFILE.parent/'team_pregame.parquet',ids),box={g:f for g,f in pd.read_parquet(bench.WORK/'box.parquet').groupby('game_id')},on={g:f for g,f in pd.read_parquet(bench.WORK/'on.parquet').groupby('game_id')})
     STATE.update(models={a:model.Predictor(a,root) for a in ['A','B','C']})

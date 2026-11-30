@@ -15,6 +15,7 @@ def replay(task):
     gid,arm,root=task;root=Path(root);folder=root/'replays'/arm;folder.mkdir(parents=True,exist_ok=False);create_json(folder/'attempt.json',{'game_id':gid,'arm':arm,'new_world_ceiling':2000 if arm!='control' else 1000});rollout.init(root/'models');arrays,times,calls,error,new=rollout.generate(gid,[] if arm=='control' else [arm],force_control=arm=='control')
     for label in ('control',) if arm=='control' else (arm,'control'):
         with np.load(data.WORK/'games'/gid/f'{label}.npz',allow_pickle=False) as z:
+            if set(z.files)!=set(arrays[label]):raise ContractError('C10 replay array schema differs')
             for key in z.files:
                 same=np.array_equal(z[key],arrays[label][key]) if z[key].dtype.kind in 'US' else np.array_equal(z[key],arrays[label][key],equal_nan=True)
                 if not same:raise ContractError('C10 independent worker worlds differ')
@@ -24,6 +25,7 @@ def run(output,resume=False):
     start=time.monotonic();output=Path(output).resolve()
     if not output.is_relative_to(ROOT/'data'):raise ContractError('private C10 reproduction output required')
     output.mkdir(parents=True,exist_ok=resume);data.verify();signature={'generation':rollout.signature(),'driver':sha256_file(Path(__file__))};plan=output/'plan.json'
+    if read(data.WORK/'wiring.json')['signature']!=signature['generation']:raise ContractError('completed C10 generation sources changed before reproduction')
     if plan.exists():
         if read(plan)!=signature:raise ContractError('C10 reproduction resume provenance differs')
     else:create_json(plan,signature)

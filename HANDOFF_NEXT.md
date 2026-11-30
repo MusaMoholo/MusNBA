@@ -49,18 +49,15 @@ Use retained 2023–2026 history from 1 December 2022; train through September 2
 conditional full 200. These remain known-participant development, never fresh confirmation or availability validation.
 Audit source support, current-five mapping and elapsed-time feature phase before fitting; source missingness stays explicit.
 
-Freeze eight contrasts: each family versus native/profile baseline, plus B/C versus A. Retain all eight through selection;
-10,000 paired whole-game/fixed-calendar-week resamples and equal-game sensitivity. Expansion requires at least 0.005 nats/event
-lower joint log loss than both references, familywise upper changes below zero, credible convergence, event Brier harm at most .002,
-high-usage actor-mass Brier harm at most .005 and absolute calibration gap at most .03. Close/no-high-usage context NLL harm <=.01.
-Lower probability scores are better. Deliver all three two-game adapters even on a component loss; at most two qualifiers expand.
+The [frozen contract](analysis/c10_contract_v1.json) owns exact recipes, eight contrasts and numerical safety/support limits.
+Use 10,000 paired game/week resamples and equal-game sensitivity. Component expansion needs 0.005 nats/event lower joint log loss
+than native AND profile baseline, familywise upper changes below zero, credible convergence and all event/critical/context harms
+passing. Lower scores are better. Deliver all three two-game adapters regardless of component loss; at most two qualifiers expand.
 
-The 20-game screen requires 0.5% lower player AND team points CRPS, both 500-world halves improving, all point harms passing.
-Final 200 games require 1% gain on both with familywise game/week upper changes below zero and confidence harm bounds passing.
-CRPS is distribution error in points, lower better. Harms: player MIN/REB/AST +.05, 3PM +.02; total/margin and joint energy +.15;
-win Brier +.01; high-usage PTS/3PM +2%; 80% coverage-distance deterioration +3 percentage points for player MIN/PTS, team PTS,
-total/margin. High usage >=.25; final support >=100 games and >=200 critical player-games across >=30 games. Insufficient precision
-is unresolved. Report bias, 50/95% coverage and opportunity calibration without tuning. No automatic production promotion.
+The 20-game/200-game player AND team points CRPS gain requirements are 0.5%/1%, against native and compatible control. Both simulation
+halves must improve; all practical critical-player, joint and coverage harms must pass (point estimates at 20; confidence bounds and
+support at 200). CRPS is distribution error in points, lower better. Report bias, 50/80/95% coverage and opportunity calibration.
+Insufficient precision stays unresolved. No automatic production promotion.
 
 ### Four modular checkpoints
 
@@ -92,13 +89,13 @@ git --no-pager log --oneline -5
 Checkpoint 1 accepted: [source](analysis/experiments/20261130_c10_source_v1.json),
 [independent audit](analysis/experiments/20261130_c10_source_audit_v1.json) and `analysis/c10_contract_v1.json` freeze recipes and inputs.
 893,079 uncapped training choices; 47,284 panel choices/200 games. All 13,239,520 reconstructed feature values match tolerance;
-labels match. Five boundary/gradient/future/mapping tests pass. Baseline smoke 118/118 this session. A Unicode date-summary fault
+labels match. Six boundary/gradient/future/mapping/truth-corruption tests pass. Baseline smoke 118/118 this session. A Unicode date-summary fault
 was retained under `faults/source_audit_v1`; completed source/phase outputs were reused with verified hashes, no model outcomes.
 Checkpoint committed/pushed as `954c53c`. Profile baseline complete. Full model job is active in terminal session `73597`,
 log `/tmp/c10_fit.log`; A and B are fully fitted/converged; C selection is active. Do not relaunch into this
 exclusive namespace. Next: poll that log/session; after exit 0 run `analysis/c10_evaluate.py`, then
 `analysis/c10_rollout.py wiring --jobs 2` and `analysis/c10_audit.py scores` with README thread caps. Native baseline is already
-cached and reproduces C03 original-phase scores exactly. Input inventory retains missing training values; panel inputs are complete.
+cached and reproduces C03 original-phase scores exactly. Input inventory retains missing values: panel context/usage are complete, with seven missing `fta_per_use` player values.
 Source logs `/tmp/c10_source.log`, `/tmp/c10_source_audit_resumed.log`. No C10 evaluation/worlds yet.
 
 C08 remains at 15%: seven registered source games, zero labels/certified forecasts. Preserve its contracts/cohort unchanged.

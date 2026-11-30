@@ -1,5 +1,8 @@
 import unittest
 import numpy as np
+import json,tempfile
+from pathlib import Path
+from unittest.mock import patch
 from analysis.c10_core import compact_labels,compact_law,compact_gradient,additive_objective,additive_law
 from analysis.c03_choices import decode,validate_inputs,CONTEXT,PLAYER
 from analysis.c01_core import ContractError
@@ -29,5 +32,13 @@ class Boundary(unittest.TestCase):
         for labels in [[43],[-1]]:
             with self.assertRaises(ContractError):compact_labels(labels)
         raw=np.arange(48,dtype=float).reshape(1,6,8)/100;order=[2,0,4,1,3,5];a=compact_law(raw);b=compact_law(raw[:,order]);np.testing.assert_allclose(b[:,:40].reshape(1,5,8),a[:,:40].reshape(1,5,8)[:,order[:5]],atol=1e-15);np.testing.assert_allclose(a[:,40:],b[:,40:])
+    def test_generation_rejects_changed_truth_artifact(self):
+        from analysis import c01_benchmark as bench,c10_rollout as rollout
+        from basketball_common import sha256_file
+        with tempfile.TemporaryDirectory() as name:
+            folder=Path(name);truth=folder/'box.parquet';truth.write_bytes(b'synthetic pinned truth');plan={'sources':{},'artifacts':{'box.parquet':sha256_file(truth)}};(folder/'plan.json').write_text(json.dumps(plan))
+            with patch.object(bench,'WORK',folder),patch.object(bench,'sources',return_value={}):
+                self.assertEqual(bench.pinned(),plan);truth.write_bytes(b'synthetic corrupted truth')
+                with self.assertRaisesRegex(ContractError,'artifact changed'):rollout.init()
 
 if __name__=='__main__':unittest.main()
