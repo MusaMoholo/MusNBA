@@ -1,0 +1,62 @@
+{
+  "sources_verified": true,
+  "splits": {
+    "train": {
+      "rows": 582019,
+      "games": 3312,
+      "first": "2022-12-01",
+      "last": "2025-04-13"
+    },
+    "selection": {
+      "rows": 51740,
+      "games": 294,
+      "first": "2025-10-21",
+      "last": "2025-11-30"
+    },
+    "final": {
+      "rows": 668376,
+      "games": 3801,
+      "first": "2022-12-01",
+      "last": "2025-12-31"
+    },
+    "panel": {
+      "rows": 35168,
+      "games": 200,
+      "first": "2026-01-01",
+      "last": "2026-04-12"
+    }
+  },
+  "native_common_feature_mismatches": {
+    "zone": 0,
+    "distance": 0,
+    "lateral": 0,
+    "shot_time": 0,
+    "period": 0,
+    "start_clock": 0,
+    "margin": 0,
+    "fouls_off": 0,
+    "fouls_def": 0,
+    "off_home": 0,
+    "start_code": 0
+  },
+  "independent_native_labels_matched": 35168,
+  "runtime_phase_parity": [
+    {
+      "game_id": "401810330",
+      "rows": 167,
+      "exact_features": true
+    },
+    {
+      "game_id": "401810342",
+      "rows": 176,
+      "exact_features": true
+    }
+  ],
+  "deliberate_faults": {
+    "future_history": true,
+    "future_label": true,
+    "bad_zone": true
+  },
+  "protected_outcomes_opened": false,
+  "production_changed": false
+}

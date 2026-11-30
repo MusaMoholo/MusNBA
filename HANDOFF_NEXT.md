@@ -1,13 +1,13 @@
-# Handoff — C09 at 0%; C08 awaiting prospective evidence
+# Handoff — C09 at 15%; C08 awaiting prospective evidence
 
 Updated 30 November 2026. Owner requested a new chunk away from lineup work while C08 awaits later games. This is the only
-executable modelling charter. **Planning only this turn: no C09 data build, fits, scores or worlds.** [MODEL](MODEL.md) owns numerical
+executable modelling charter. Owner authorised completing C09 then evidence-led C10 in this session. [MODEL](MODEL.md) owns numerical
 evidence/limits, [PLAN](PLAN.md) strategy, [README](README.md) commands and [AGENTS](AGENTS.md) workflow.
 Production remains engine-v1.3-r3/report-bands-v1/team-pathway-v1. No release, app publication or import; owner 8766 stays running.
 
 ## C09 — learn shot conversion, improve coherent scoring
 
-**0% accepted.** Question: can better dated miss/make/and-one probabilities improve player scoring and joint team forecasts with
+**15% accepted.** Question: can better dated miss/make/and-one probabilities improve player scoring and joint team forecasts with
 participation, minute allocation and rotation policy held fixed? This can run now on retained historical data; C08 is not a dependency.
 
 ### Measured problem and intended product benefit
@@ -73,14 +73,11 @@ Component expansion requires at least 0.005 nats/shot lower three-class log loss
 upper bounds below zero, Brier harm at most 0.002 and credible training convergence. Lower probability scores are better. Deliver all
 three mechanically valid two-game adapters regardless of component loss. At most two component qualifiers enter 20 games.
 
-The 20-game screen requires at least 0.5% lower player-points AND team-points distribution error versus compatible native, both
-500-world halves improving and every practical point-harm limit passing. Final 200-game evidence requires at least 1% gain on both,
-familywise game/week upper changes below zero and confidence harm bounds within limits. CRPS measures distribution error in points;
-lower is better. Practical limits: player MIN/REB/AST +0.05, 3PM +0.02; game total/margin +0.15 points; win Brier +0.01, joint energy
-+0.15; critical-player PTS/3PM relative harm 2%; deterioration of 80% interval coverage distance at most 3 percentage points for
-player MIN/PTS, team PTS, total/margin. Critical means prior usage at least .25; final support at least 100 games and 200 critical
-player-games across 30 games. Insufficient support/precision is unresolved, not safety. Also report 50/95% coverage, bias and shot-zone
-calibration without tuning to them. No automatic production promotion; release needs separately frozen evidence and full online nightly.
+The 20-game screen requires 0.5% lower player AND team points CRPS, both simulation halves improving and all practical harms passing.
+Final 200-game evidence requires 1% gain on both, familywise game/week upper changes below zero and confidence harm bounds within
+limits. CRPS is distribution error in points; lower is better. The frozen [contract](analysis/c09_contract_v1.json) owns exact
+harm, coverage and critical-player support thresholds. Insufficient support/precision stays unresolved. Report 50/80/95% coverage,
+bias and zone calibration without tuning. No automatic promotion: release needs separate frozen evidence and full online nightly.
 
 |Checkpoint|Weight|Acceptance|
 |---|---:|---|
@@ -109,9 +106,11 @@ git --no-pager log --oneline -5
 .venv/bin/python scripts/check_docs.py
 ```
 
-Then read C01's localisation and C06 source/runtime APIs; inventory shot schemas, immutable caches and runtime feature parity.
-Write the C09 source/recipe contract and faults, audit admissible support and commit/push checkpoint 1 before any fitting or generation.
-Current baseline smoke 118/118; this charter earns no implementation credit.
+Executable recipes/splits/hashes: `analysis/c09_contract_v1.json`. Source build/audit completed; commit/push checkpoint 1 before fitting.
+Checkpoint 1 accepted: [source](analysis/experiments/20261130_c09_source_v1.json) and
+[independent audit](analysis/experiments/20261130_c09_source_audit_v1.json): 668,376 final training shots, 35,168 panel shots/200 games,
+exact runtime histories/common contexts and rejected future/mapping faults. Baseline smoke 118/118. No accuracy result yet.
+Next: `analysis/c09_model.py all` with the thread caps in README, then matched component scores and all two-game adapters.
 
 C08 remains unfinished at 15%, with seven registered training games and no labels/certified forecasts; its immutable v1–v3 contracts
 and readiness receipt remain evidence. Initial index: `data/derived/experiments/c08_prospective_index_v3/initial/index.json`.

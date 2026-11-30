@@ -182,8 +182,8 @@ The authorised [prospective capture](analysis/experiments/20261130_c08_prospecti
 seven games/249 player entries, 11.9–14.9 hours before tip. These are source observations with zero labels/certified forecasts.
 C08's contracts/decisions remain unchanged while C09 proceeds independently.
 
-C09 is a planned shooting study at 0%. [C01 localisation](analysis/experiments/20261125_c01_localisation_v1.json), 200 games/10,373
+C09 shooting study has accepted source/freeze at 15%; no fitted candidate or measured gain yet. [C01 localisation](analysis/experiments/20261125_c01_localisation_v1.json), 200 games/10,373
 observed above-the-break threes, finds replay conversion overprediction of 1.705 percentage points (95% game interval +0.769 to
 +2.626; week +0.664 to +2.845). This is a separate replay with generated shot mixtures, not original incumbent zone capture or proof
-that replacing conversion alone helps. Its recorded-context shot task has 35,175 supported events. Dated learnability and final
-player/team gains remain unproved. C09 changes only miss/make/and-one probabilities; participant/minute/rotation policies stay fixed.
+that replacing conversion alone helps. Its recorded-context shot task has 35,175 supported events. The [source audit](analysis/experiments/20261130_c09_source_audit_v1.json) reconciles 35,168 shots after seven identity exclusions;
+668,376 uncapped training shots use strictly prior-day histories. Dated learnability and player/team gains remain unproved. C09 changes only miss/make/and-one probabilities; participant/minute/rotation policies stay fixed.
