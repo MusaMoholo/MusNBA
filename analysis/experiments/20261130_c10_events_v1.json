@@ -1,0 +1,434 @@
+{
+  "models": {
+    "A": {
+      "events": 47284,
+      "games": 200,
+      "nll": 3.190947203698995,
+      "event_brier": 0.11738664528079998,
+      "joint_brier": 0.936291275881213,
+      "critical_actor_brier": 0.08880303191871891,
+      "critical_actor_bias": -0.004390761318951493,
+      "critical_supported_actions": 43697
+    },
+    "B": {
+      "events": 47284,
+      "games": 200,
+      "nll": 3.2947720875479223,
+      "event_brier": 0.1326084834486745,
+      "joint_brier": 0.9501972444906278,
+      "critical_actor_brier": 0.0904792089722205,
+      "critical_actor_bias": -0.002378174191495772,
+      "critical_supported_actions": 43697
+    },
+    "C": {
+      "events": 47284,
+      "games": 200,
+      "nll": 3.1927640578837564,
+      "event_brier": 0.1181224819815571,
+      "joint_brier": 0.9365356367197056,
+      "critical_actor_brier": 0.08884631406757931,
+      "critical_actor_bias": -0.004817181560692364,
+      "critical_supported_actions": 43697
+    },
+    "native": {
+      "events": 47284,
+      "games": 200,
+      "nll": 3.1947189571664776,
+      "event_brier": 0.11737101210388406,
+      "joint_brier": null,
+      "critical_actor_brier": 0.0888864104534548,
+      "critical_actor_bias": 0.00041929645018367006,
+      "critical_supported_actions": 43697,
+      "original_training_phase_nll": 3.1946954012455566
+    },
+    "profile": {
+      "events": 47284,
+      "games": 200,
+      "nll": 3.3776541984601094,
+      "event_brier": 0.14176500641348405,
+      "joint_brier": 0.9583848543897662,
+      "critical_actor_brier": 0.09126160470576877,
+      "critical_actor_bias": -0.0141132168916732,
+      "critical_supported_actions": 43697
+    }
+  },
+  "changes": {
+    "A": {
+      "native": {
+        "games": 200,
+        "rows": 47284,
+        "supported_for_overall_ranking": true,
+        "change": -0.003771753467482845,
+        "ci95_game": [
+          -0.005421610897317226,
+          -0.002118470377337729
+        ],
+        "ci95_calendar_week": [
+          -0.005359784051383825,
+          -0.0021044486989369618
+        ],
+        "calendar_blocks": 16,
+        "familywise_game": [
+          -0.006011943776890611,
+          -0.0014830365894437838
+        ],
+        "familywise_week": [
+          -0.006024645142014693,
+          -0.0014724731657581422
+        ],
+        "families_counted": 8,
+        "equal_game": {
+          "games": 200,
+          "rows": 47284,
+          "supported_for_overall_ranking": true,
+          "change": -0.003716698925530948,
+          "ci95_game": [
+            -0.005369808565521631,
+            -0.0020717169962832776
+          ],
+          "ci95_calendar_week": [
+            -0.005318438420753964,
+            -0.002041336333023207
+          ],
+          "calendar_blocks": 16
+        }
+      },
+      "profile": {
+        "games": 200,
+        "rows": 47284,
+        "supported_for_overall_ranking": true,
+        "change": -0.1867069947611144,
+        "ci95_game": [
+          -0.19276496546429348,
+          -0.18058508696433886
+        ],
+        "ci95_calendar_week": [
+          -0.19324523120558698,
+          -0.18057319091482715
+        ],
+        "calendar_blocks": 16,
+        "familywise_game": [
+          -0.19505075774486327,
+          -0.17812985174664608
+        ],
+        "familywise_week": [
+          -0.19561472721301612,
+          -0.1780762807871997
+        ],
+        "families_counted": 8,
+        "equal_game": {
+          "games": 200,
+          "rows": 47284,
+          "supported_for_overall_ranking": true,
+          "change": -0.1863618462762987,
+          "ci95_game": [
+            -0.19236884381839553,
+            -0.18029386489505778
+          ],
+          "ci95_calendar_week": [
+            -0.1928105411749106,
+            -0.18028193009992782
+          ],
+          "calendar_blocks": 16
+        }
+      }
+    },
+    "B": {
+      "native": {
+        "games": 200,
+        "rows": 47284,
+        "supported_for_overall_ranking": true,
+        "change": 0.10005313038144484,
+        "ci95_game": [
+          0.0956932422631517,
+          0.10448853906373609
+        ],
+        "ci95_calendar_week": [
+          0.09485788191593958,
+          0.10600880005507783
+        ],
+        "calendar_blocks": 16,
+        "familywise_game": [
+          0.09409545780580442,
+          0.10632417652979023
+        ],
+        "familywise_week": [
+          0.0932209351769789,
+          0.10835982151976195
+        ],
+        "families_counted": 8,
+        "equal_game": {
+          "games": 200,
+          "rows": 47284,
+          "supported_for_overall_ranking": true,
+          "change": 0.099849199246823,
+          "ci95_game": [
+            0.0955604864251878,
+            0.10424508925586358
+          ],
+          "ci95_calendar_week": [
+            0.0948917821066997,
+            0.10565593997003676
+          ],
+          "calendar_blocks": 16
+        }
+      },
+      "profile": {
+        "games": 200,
+        "rows": 47284,
+        "supported_for_overall_ranking": true,
+        "change": -0.0828821109121867,
+        "ci95_game": [
+          -0.08715482827322577,
+          -0.07858132795744763
+        ],
+        "ci95_calendar_week": [
+          -0.08747001508554274,
+          -0.07808880638030524
+        ],
+        "calendar_blocks": 16,
+        "familywise_game": [
+          -0.08892369752237941,
+          -0.07700056712129742
+        ],
+        "familywise_week": [
+          -0.08948265076708724,
+          -0.07623388208107724
+        ],
+        "families_counted": 8,
+        "equal_game": {
+          "games": 200,
+          "rows": 47284,
+          "supported_for_overall_ranking": true,
+          "change": -0.08279594810394475,
+          "ci95_game": [
+            -0.08703928920135524,
+            -0.07852767221531458
+          ],
+          "ci95_calendar_week": [
+            -0.08740741710080516,
+            -0.07797476293384724
+          ],
+          "calendar_blocks": 16
+        }
+      }
+    },
+    "C": {
+      "native": {
+        "games": 200,
+        "rows": 47284,
+        "supported_for_overall_ranking": true,
+        "change": -0.0019548992827208185,
+        "ci95_game": [
+          -0.003950923139178552,
+          3.024882398047604e-05
+        ],
+        "ci95_calendar_week": [
+          -0.004705559641969897,
+          0.00046332024104022714
+        ],
+        "calendar_blocks": 16,
+        "familywise_game": [
+          -0.004705546647447088,
+          0.0007448167487380181
+        ],
+        "familywise_week": [
+          -0.005919047595097899,
+          0.001283623809426722
+        ],
+        "families_counted": 8,
+        "equal_game": {
+          "games": 200,
+          "rows": 47284,
+          "supported_for_overall_ranking": true,
+          "change": -0.0018870170201401475,
+          "ci95_game": [
+            -0.0038872349008764336,
+            8.18456713327115e-05
+          ],
+          "ci95_calendar_week": [
+            -0.004617384872647376,
+            0.0005031839043387994
+          ],
+          "calendar_blocks": 16
+        }
+      },
+      "profile": {
+        "games": 200,
+        "rows": 47284,
+        "supported_for_overall_ranking": true,
+        "change": -0.1848901405763524,
+        "ci95_game": [
+          -0.19097199008575105,
+          -0.17883325194756222
+        ],
+        "ci95_calendar_week": [
+          -0.19124958190492805,
+          -0.17878924015827732
+        ],
+        "calendar_blocks": 16,
+        "familywise_game": [
+          -0.1935583520211347,
+          -0.17631548462786104
+        ],
+        "familywise_week": [
+          -0.19347981819850252,
+          -0.17630750047979943
+        ],
+        "families_counted": 8,
+        "equal_game": {
+          "games": 200,
+          "rows": 47284,
+          "supported_for_overall_ranking": true,
+          "change": -0.18453216437090791,
+          "ci95_game": [
+            -0.19060857726094546,
+            -0.17850002324719463
+          ],
+          "ci95_calendar_week": [
+            -0.19081595194039364,
+            -0.17837246763630815
+          ],
+          "calendar_blocks": 16
+        }
+      }
+    }
+  },
+  "eligible": {
+    "A": {
+      "eligible": false,
+      "checks": {
+        "native/benefit": false,
+        "native/support": true,
+        "profile/benefit": true,
+        "profile/support": true,
+        "event_brier": true,
+        "critical_brier": true,
+        "critical_calibration": true,
+        "close": true,
+        "no_high_usage": true,
+        "training_convergence": true,
+        "population": true
+      }
+    },
+    "B": {
+      "eligible": false,
+      "checks": {
+        "native/benefit": false,
+        "native/support": false,
+        "profile/benefit": true,
+        "profile/support": true,
+        "event_brier": false,
+        "critical_brier": true,
+        "critical_calibration": true,
+        "close": false,
+        "no_high_usage": false,
+        "training_convergence": true,
+        "population": true
+      }
+    },
+    "C": {
+      "eligible": false,
+      "checks": {
+        "native/benefit": false,
+        "native/support": false,
+        "profile/benefit": true,
+        "profile/support": true,
+        "event_brier": true,
+        "critical_brier": true,
+        "critical_calibration": true,
+        "close": true,
+        "no_high_usage": true,
+        "training_convergence": true,
+        "population": true
+      }
+    }
+  },
+  "architecture": {
+    "B/A": {
+      "games": 200,
+      "rows": 47284,
+      "supported_for_overall_ranking": true,
+      "change": 0.1038248838489277,
+      "ci95_game": [
+        0.09952107660789278,
+        0.10815207147248208
+      ],
+      "ci95_calendar_week": [
+        0.09875931749016728,
+        0.10981547950010663
+      ],
+      "calendar_blocks": 16,
+      "familywise_game": [
+        0.09795214277882176,
+        0.10989907846234877
+      ],
+      "familywise_week": [
+        0.0970967723088263,
+        0.11228584504630632
+      ],
+      "families_counted": 8
+    },
+    "C/A": {
+      "games": 200,
+      "rows": 47284,
+      "supported_for_overall_ranking": true,
+      "change": 0.001816854184762026,
+      "ci95_game": [
+        0.0002506815175246661,
+        0.003374063837650587
+      ],
+      "ci95_calendar_week": [
+        0.0002305882947449335,
+        0.0033170506192615264
+      ],
+      "calendar_blocks": 16,
+      "familywise_game": [
+        -0.00034666106967959153,
+        0.0040784295457131385
+      ],
+      "familywise_week": [
+        -0.0005224187968705335,
+        0.0038528727069796933
+      ],
+      "families_counted": 8
+    }
+  },
+  "shortlist": [],
+  "kind": "C10 matched known-participant development choice screen",
+  "critical_scope": "conditional actor mass on observed supported action rows; missing profiles excluded explicitly",
+  "training": {
+    "A": {
+      "sizes": {
+        "train": 775550,
+        "selection": 70875,
+        "final": 893079
+      },
+      "seconds": 1472.631389667,
+      "converged": true
+    },
+    "B": {
+      "sizes": {
+        "train": 775550,
+        "selection": 70875,
+        "final": 893079
+      },
+      "seconds": 320.88405629200133,
+      "converged": true
+    },
+    "C": {
+      "sizes": {
+        "train": 775550,
+        "selection": 70875,
+        "final": 893079
+      },
+      "seconds": 9609.991872457998,
+      "converged": true
+    }
+  },
+  "hashes": {
+    "events.parquet": "71a4c8663d1edbad35e10e664c5b4beb62e26cf763b4de470f2b04d787cba000",
+    "probabilities.npz": "0d5e168069351314f3ed48cc0188a65587cbc84cc688484596ad6ef123a8fc3f"
+  },
+  "production_changed": false
+}

@@ -1,0 +1,43 @@
+{
+  "verified_learning_evidence": {
+    "A": {
+      "event": {
+        "evaluated_rounds": 382,
+        "selected_round": 282,
+        "selected_minimum_matches": true,
+        "stopped_before_cap": true
+      },
+      "who": {
+        "evaluated_rounds": 3172,
+        "selected_round": 3072,
+        "selected_minimum_matches": true,
+        "stopped_before_cap": true
+      },
+      "what": {
+        "evaluated_rounds": 722,
+        "selected_round": 622,
+        "selected_minimum_matches": true,
+        "stopped_before_cap": true
+      }
+    },
+    "B": {
+      "selection": {
+        "gradient_inf": 8.433456068702049e-07,
+        "within_frozen_limit": true
+      },
+      "final": {
+        "gradient_inf": 8.705036259363478e-07,
+        "within_frozen_limit": true
+      }
+    }
+  },
+  "capped_curve_with_false_converged_header_rejected": true,
+  "mutated_real_artifact": false,
+  "audit_driver_sha256": "267c119549cfe4e966a482c00ee662302c60bd89382d1ca22aeb8c85ca675a7f",
+  "fit_receipt_sha256": {
+    "A": "bc10983d6a5f928762095cb0803d48c443c46a06d444441c857df2897d05d9eb",
+    "B": "311fef724a9e2dd2d7747f2f5bfdb427e3aa7a377357862f157ce1a5cfafbbba"
+  },
+  "candidate_comparisons_opened": false,
+  "production_changed": false
+}

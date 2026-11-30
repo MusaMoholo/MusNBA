@@ -24,6 +24,7 @@ def replay(task):
 def run(output,resume=False):
     start=time.monotonic();output=Path(output).resolve()
     if not output.is_relative_to(ROOT/'data'):raise ContractError('private C10 reproduction output required')
+    if (output/'reproduction.json').exists():raise FileExistsError('completed C10 reproduction refuses overwrite')
     output.mkdir(parents=True,exist_ok=resume);data.verify();signature={'generation':rollout.signature(),'driver':sha256_file(Path(__file__))};plan=output/'plan.json'
     if read(data.WORK/'wiring.json')['signature']!=signature['generation']:raise ContractError('completed C10 generation sources changed before reproduction')
     if plan.exists():

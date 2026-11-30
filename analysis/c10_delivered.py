@@ -14,6 +14,23 @@ from analysis.c01_metrics import paired_frame
 from analysis.c04_compare import interval
 from analysis.c10_coverage import coverage
 
+def factor_diagnostics():
+    """Log-probability identity on common rows; descriptive, never a new gate."""
+    from analysis.c03_choices import decode
+    a=data.load('panel');y=a['y'];n=len(y);action=y<40;ey=np.where(action,0,y-39);summaries={};parts={};maximum=0.
+    with np.load(data.WORK/'probabilities.npz',allow_pickle=False) as z:
+        for arm in ['native','profile','A','B','C']:
+            if arm=='native':chosen=z['native_runtime_chosen_probability'];event=z['native_event_probability'];who=z['native_actor_probability']
+            else:
+                p=z[arm];chosen=p[np.arange(n),y];event,who,_=decode(p)
+            joint=-np.log(chosen);ep=-np.log(event[np.arange(n),ey]);wp=np.zeros(n);wp[action]=-np.log(who[action][np.arange(action.sum()),y[action]//8]);ap=np.where(action,joint-ep-wp,0.);error=float(abs(joint-ep-wp-ap).max());maximum=max(maximum,error)
+            if error>1e-10 or ap.min() < -1e-10:raise ContractError('joint/conditional choice score identity differs')
+            parts[arm]={'event':ep,'actor':wp,'action':ap};summaries[arm]={'joint_nats_per_choice':float(joint.mean()),'contributions_nats_per_choice':{k:float(v.mean()) for k,v in parts[arm].items()},'conditional_actor_nats_per_action':float(wp[action].mean()),'conditional_action_nats_per_action':float(ap[action].mean()),'event_calibration':{str(k):{'observed_frequency':float((ey==k).mean()),'predicted_probability':float(event[:,k].mean()),'probability_bias':float(event[:,k].mean()-(ey==k).mean())} for k in range(4)}}
+    changes={}
+    for arm in 'ABC':
+        changes[arm]={k:interval(pd.DataFrame({'game_id':a['game_id'],'date_et':a['date_et'],'change':parts[arm][k]-parts['native'][k]}),8) for k in ('event','actor','action')}
+    return {'scope':'Observed-context log-score factorization, lower is better; no causal attribution, no new gate or fresh confirmation','choices':n,'observed_actions':int(action.sum()),'max_identity_error':maximum,'models':summaries,'native_changes':changes}
+
 def game_decisions(stage,ids):
     report=read(data.WORK/f'{stage}.json');rows=pd.concat([pd.read_parquet(data.WORK/'games'/g/'scores.parquet') for g in ids]);joints=pd.concat([pd.read_parquet(data.WORK/'games'/g/'joint.parquet') for g in ids]);full=stage=='final';limits=read(data.CONTRACT)['game_gate']['harm'];out={}
     for arm in report['arms']:
@@ -38,6 +55,16 @@ def game_decisions(stage,ids):
         out[arm]={'all_checks_match':True,'eligible':all(checks.values()),'failed_checks':[k for k,v in checks.items() if not v]}
     return out
 
+def returned_summaries(ids):
+    rows=pd.concat([pd.read_parquet(data.WORK/'games'/g/'scores.parquet') for g in ids],ignore_index=True);out={}
+    fields=['crps','absolute_error','bias','covered50','covered80','covered95','width50','width80','width95']
+    for arm,q in rows.groupby('model'):
+        out[arm]={}
+        for (entity,stat),f in q.groupby(['entity','stat']):
+            groups={'all':f,**({'critical_usage_ge_025':f[f.role.eq('star')]} if entity=='player' else {})}
+            for label,g in groups.items():out[arm][entity+'/'+stat+'/'+label]={'rows':len(g),'games':int(g.game_id.nunique()),**{k:float(g[k].mean()) if len(g) else None for k in fields}}
+    return {'scope':'Returned-law diagnostics; two-game wiring does not establish forecast benefit','models':out}
+
 def run():
     p=data.verify();events=read(data.WORK/'events.json');ids=p['game_ids'][:2];stage='component_stop';decisions={}
     if events['shortlist']:
@@ -47,6 +74,6 @@ def run():
     with patch.object(prior,'data',data):worlds=prior.world_audit(ids)
     refs={r['game_id']:r for r in p['references']};joint=joint_audit(data.WORK,[refs[g] for g in ids]);fit_seconds=sum(read(data.WORK/'models'/arm/'fit.json')['seconds'] for arm in 'ABC');baseline_upper=max(0.,(data.WORK/'profile.json').stat().st_mtime-(data.WORK/'source_audit.json').stat().st_mtime)
     failed_worlds=sum(read(path).get('new_world_ceiling',0) for path in (data.WORK/'faults').glob('**/attempt.json'))
-    result={'decision_stage':stage,'component_shortlist':events['shortlist'],'returned_world_accounting':worlds,'joint_accounting':joint,'independent_game_decisions':decisions,'initial_fit_seconds':fit_seconds,'baseline_fit_wall_upper_seconds':baseline_upper,'failed_world_attempt_ceiling':failed_worlds,'no_forecast_gain_established':stage=='component_stop','production_changed':False};create_json(data.WORK/'decision_audit.json',result);create_json(ROOT/'analysis/experiments/20261130_c10_decision_audit_v1.json',result);print(result,flush=True);return result
+    result={'decision_stage':stage,'component_shortlist':events['shortlist'],'returned_world_accounting':worlds,'returned_distributions':returned_summaries(ids),'joint_accounting':joint,'independent_game_decisions':decisions,'choice_factor_diagnostics':factor_diagnostics(),'initial_fit_seconds':fit_seconds,'baseline_fit_wall_upper_seconds':baseline_upper,'failed_world_attempt_ceiling':failed_worlds,'no_qualified_joint_forecast_gain':not (stage=='final' and any(v['eligible'] for v in decisions.values())),'production_changed':False};create_json(data.WORK/'decision_audit.json',result);create_json(ROOT/'analysis/experiments/20261130_c10_decision_audit_v1.json',result);print(result,flush=True);return result
 
 if __name__=='__main__':run()

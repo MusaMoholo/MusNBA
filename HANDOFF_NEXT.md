@@ -1,4 +1,4 @@
-# Handoff — C10 at 15%; C09 closed, C08 awaiting evidence
+# Handoff — C10 at 50%; C09 closed, C08 awaiting evidence
 
 Updated 30 November 2026. Owner authorised completing C09 then C10 and preparing C11. This is the sole executable charter.
 [MODEL](MODEL.md) owns results/contracts, [PLAN](PLAN.md) strategy, [README](README.md) commands, [AGENTS](AGENTS.md) workflow.
@@ -7,7 +7,7 @@ No app publication/import; owner 8766 stays running. C08 is independent and unfi
 
 ## C10 — full-history challenge to separate possession decisions
 
-**15% accepted.** Question: can a shared legal probability law over shooter/action and actorless events improve player scoring AND
+**50% accepted.** Question: can a shared legal probability law over shooter/action and actorless events improve player scoring AND
 joint team forecasts, against a strong newly trained separate-head comparator on the same full supported history?
 
 - Measured error: C01's realised-minute-and-attempt diagnostic removes 1.392 points of player scoring distribution error, but that
@@ -50,7 +50,7 @@ conditional full 200. These remain known-participant development, never fresh co
 Audit source support, current-five mapping and elapsed-time feature phase before fitting; source missingness stays explicit.
 
 The [frozen contract](analysis/c10_contract_v1.json) owns exact recipes, eight contrasts and numerical safety/support limits.
-Use 10,000 paired game/week resamples and equal-game sensitivity. Component expansion needs 0.005 nats/event lower joint log loss
+Use 10,000 paired game/week resamples and equal-game sensitivity. Component expansion needs 0.005 nats/choice lower joint log loss
 than native AND profile baseline, familywise upper changes below zero, credible convergence and all event/critical/context harms
 passing. Lower scores are better. Deliver all three two-game adapters regardless of component loss; at most two qualifiers expand.
 
@@ -86,17 +86,19 @@ git --no-pager log --oneline -5
 .venv/bin/python scripts/check_docs.py
 ```
 
-Checkpoint 1 accepted: [source](analysis/experiments/20261130_c10_source_v1.json),
-[independent audit](analysis/experiments/20261130_c10_source_audit_v1.json) and `analysis/c10_contract_v1.json` freeze recipes and inputs.
-893,079 uncapped training choices; 47,284 panel choices/200 games. All 13,239,520 reconstructed feature values match tolerance;
-labels match. Six boundary/gradient/future/mapping/truth-corruption tests pass. Baseline smoke 118/118 this session. A Unicode date-summary fault
-was retained under `faults/source_audit_v1`; completed source/phase outputs were reused with verified hashes, no model outcomes.
-Checkpoint committed/pushed as `954c53c`. Profile baseline complete. Full model job is active in terminal session `73597`,
-log `/tmp/c10_fit.log`; A and B are fully fitted/converged; C selection is active. Do not relaunch into this
-exclusive namespace. Next: poll that log/session; after exit 0 run `analysis/c10_evaluate.py`, then
-`analysis/c10_rollout.py wiring --jobs 2` and `analysis/c10_audit.py scores` with README thread caps. Native baseline is already
-cached and reproduces C03 original-phase scores exactly. Input inventory retains missing values: panel context/usage are complete, with seven missing `fta_per_use` player values.
-Source logs `/tmp/c10_source.log`, `/tmp/c10_source_audit_resumed.log`. No C10 evaluation/worlds yet.
+Source/freeze accepted as `954c53c`: [source](analysis/experiments/20261130_c10_source_v1.json) and
+[independent audit](analysis/experiments/20261130_c10_source_audit_v1.json) agree on labels/features/phase; contract remains frozen.
+Six boundary tests and baseline smoke 118/118 pass. Unicode audit fault retained under `faults/source_audit_v1`; completed outputs
+resumed with verified hashes before model outcomes. All models converge; [matched scores](analysis/experiments/20261130_c10_events_v1.json)
+and [independent audit](analysis/experiments/20261130_c10_score_audit_v1.json) agree. Best A improves −0.003772 nats/choice versus native,
+below the frozen −0.005 useful gain; no qualifier, so 20/200-game expansion is forbidden. MODEL owns uncertainty and comparisons.
+All three first-two adapters complete with verified artifact hashes, used event/who/what calls and 6,000 new legal worlds.
+Checkpoint 2 accepted at 50% deliverables; this is not forecast qualification. Next, after this checkpoint is committed/pushed:
+`analysis/c10_delivered.py` independently audits returned scalar/joint laws and the bounded stop. Then refresh/commit/push checkpoint 3
+before fresh selection/refit/probability/four-worker reproduction under `data/derived/experiments/c10_reproduction_v1`.
+Use README thread caps. Logs `/tmp/c10_fit.log`, `/tmp/c10_events.log`, `/tmp/c10_wiring.log`, `/tmp/c10_score_audit.log` are complete.
+Initial fitting 11,403.5 seconds; nonlinear 1k-world runs take 1,380–1,493 seconds versus separate 378–382 on these two games.
+Input inventory retains seven missing panel `fta_per_use` values; context/usage are complete. No 20/200-game expansion.
 
 C08 remains at 15%: seven registered source games, zero labels/certified forecasts. Preserve its contracts/cohort unchanged.
 Index: `data/derived/experiments/c08_prospective_index_v3/initial/index.json`. First outcome source check is permitted from

@@ -180,16 +180,21 @@ only 182 historical team-games/2,560 rows support complete patterns versus 106,4
 148,269 rows/missingness; no candidate fit, accuracy gain or release. Membership versus absence remains unresolved.
 The authorised [prospective capture](analysis/experiments/20261130_c08_prospective_capture_v2.json) retains 33 responses/30 rosters,
 seven games/249 player entries, 11.9–14.9 hours before tip. These are source observations with zero labels/certified forecasts.
-C08's contracts/decisions remain unchanged while C09 proceeds independently.
+C08's contracts/decisions remain unchanged during later research.
 
 C09 is complete at 100% deliverables; **none qualifies; production unchanged**. The [matched screen](analysis/experiments/20261130_c09_events_v1.json)
-scores 35,168 shots/200 exposed games after seven scoring-identity exclusions. Three families use 668,376 full-history training
-shots and converge. Best nonlinear log loss is 0.729534 versus native 0.729030 nats/shot (lower better): change +0.000503,
-95% game −0.000696 to +0.001720; six-contrast game/week upper bounds +0.002111/+0.002839. Required useful change is −0.005.
-It beats league-zone by 0.016794 nats/shot, but cannot expand beyond mandatory two-game wiring. Independent probability/decision
-accounting and 3,924 independent returned-world scores agree. C01's replay three-point bias motivated the search; reducing average bias alone did not earn useful probability
-skill. Native's broader, origin-updated profiles differ from C09's frozen Dec-31 histories, limiting architecture attribution. The [fresh reproduction](analysis/experiments/20261130_c09_reproduction_v1.json) exactly matches all six selection attempts,
-three fits, 35,168 probabilities and four worker replays. Total 12,000 new worlds; 217.8 fitting seconds.
-[Closure](analysis/experiments/20261130_c09_completion_v1.json): reusable shooting capability, completed negative search, no major
-accuracy advance. C10 tests full-history separate versus shared opportunity decisions; C10 source/freeze is accepted at 15%: 893,079 training choices and 47,284 exposed evaluation choices/200 games;
-13,239,520 independently reconstructed feature values and labels match. C10 fits are in progress; no accuracy result yet.
+scores 35,168 shots/200 exposed games after seven scoring-identity exclusions. Three families train on 668,376 shots and converge.
+Best nonlinear log loss is 0.729534 versus native 0.729030 nats/shot (lower better): change +0.000503, 95% game −0.000696 to +0.001720;
+six-contrast game/week upper bounds +0.002111/+0.002839. Required useful change: −0.005. It beats league-zone by 0.016794 but cannot
+expand beyond two-game wiring. Independent probability/decision accounting and 3,924 returned-world scores agree. Native's broader,
+origin-updated profiles differ from C09's frozen Dec-31 histories, limiting architecture attribution. [Fresh reproduction](analysis/experiments/20261130_c09_reproduction_v1.json)
+exactly matches six selections, three fits, all shot probabilities and four worker replays: 12,000 new worlds, 217.8 fitting seconds.
+[Closure](analysis/experiments/20261130_c09_completion_v1.json): reusable shooting capability, completed negative search, no major accuracy advance.
+C10 remains open at 50% deliverables; **no challenger qualifies for expansion**. [Matched scoring](analysis/experiments/20261130_c10_events_v1.json)
+and [independent accounting](analysis/experiments/20261130_c10_score_audit_v1.json) agree on 47,284 choices/200 exposed games.
+Three converged models use 893,079 common training choices. Best separate-head log loss is 3.190947 versus native 3.194719 nats/choice
+(lower better): change −0.003772, 95% game −0.005422 to −0.002118; eight-contrast game/week upper bounds −0.001483/−0.001472.
+This misses the frozen −0.005 point gate, although that true gain remains statistically possible. Shared nonlinear changes −0.001955 versus native and +0.001817 versus separate;
+its familywise separate-comparison interval includes zero. Coupled additive loses clearly. No 20/200-game expansion is permitted.
+[Fit costs/capacities](analysis/experiments/20261130_c10_fits_v1.json) differ; native retains its original broader package. All three two-game adapters pass legal/scoring boundaries (6,000 new worlds);
+independent returned-law audits and fresh reproduction remain required. Small observed-choice skill is neither complete-game benefit nor a release.

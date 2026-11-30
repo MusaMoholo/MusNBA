@@ -32,6 +32,20 @@ def inventory():
         a=data.load(name);summaries[name]={'events':len(a['y']),'actorless_events':int((a['y']>=40).sum()),'missing_context':{k:int(np.isnan(a['context'][:,i]).sum()) for i,k in enumerate(data.CONTEXT)},'missing_player_values':{k:int(np.isnan(a['players'][:,:,i]).sum()) for i,k in enumerate(data.PLAYER)},'player_value_denominator':len(a['y'])*5}
     result={'data_sha256':sha256_file(data.WORK/'data.json'),'input_support':summaries,'support_or_recipes_changed':False,'production_changed':False};create_json(data.WORK/'input_support.json',result);create_json(ROOT/'analysis/experiments/20261130_c10_input_support_v1.json',result);print(result,flush=True);return result
 
+def convergence(meta):
+    contract=read(data.CONTRACT);family=meta['family'];evidence={}
+    if family=='B':
+        limit=contract['recipes']['B']['gradient_acceptance']
+        for name in ('selection','final'):evidence[name]={'gradient_inf':meta['heads'][name]['gradient_inf'],'within_frozen_limit':meta['heads'][name]['gradient_inf']<=limit}
+        passed=all(v['within_frozen_limit'] for v in evidence.values())
+    else:
+        heads=meta['heads'] if family=='A' else {'shared':meta['heads']}
+        for name,head in heads.items():
+            selection=head['selection'];curve=next(iter(selection['curves']['valid_1'].values()));best=selection['rounds'];evidence[name]={'evaluated_rounds':len(curve),'selected_round':best,'selected_minimum_matches':best==int(np.argmin(curve))+1,'stopped_before_cap':len(curve)<contract['tree']['max_rounds']}
+        passed=all(v['selected_minimum_matches'] and v['stopped_before_cap'] for v in evidence.values())
+    if bool(passed)!=meta['converged']:raise ContractError('reported convergence differs from learning evidence')
+    return bool(passed),evidence
+
 def scores():
     a=data.load('panel');report=read(data.WORK/'events.json');rows=pd.read_parquet(data.WORK/'events.parquet');gate=read(data.CONTRACT)['component_gate'];y=a['y'];n=len(y);action=y<40;event_y=np.where(action,0,y-39);usage=a['players'][:,:,data.PLAYER.index('usage')];star=usage>=.25;known=np.isfinite(usage).all(1);support=known&action;truth=np.zeros(n);truth[action]=star[action][np.arange(action.sum()),y[action]//8];values={}
     if any(sha256_file(data.WORK/p)!=h for p,h in report['hashes'].items()):raise ContractError('C10 score artifacts changed')
@@ -49,14 +63,14 @@ def scores():
             if arm!='native' and not np.allclose(saved.joint_brier,np.square(p-np.eye(43)[y]).sum(1),rtol=0,atol=1e-12):raise ContractError('independent joint Brier differs')
             if arm=='native' and not np.allclose(saved.original_phase_loss,-np.log(z['native_original_chosen_probability']),rtol=0,atol=1e-12):raise ContractError('native original phase score differs')
             values[arm]={'loss':loss,'event_brier':float(eb.mean()),'critical_brier':float(cb.mean()),'critical_bias':float(gap.mean())}
-    decisions={};contexts={'close':abs(a['context'][:,data.CONTEXT.index('margin')])<=5,'no_high_usage':known&~star.any(1)};native=values['native']
+    decisions={};training={};contexts={'close':abs(a['context'][:,data.CONTEXT.index('margin')])<=5,'no_high_usage':known&~star.any(1)};native=values['native']
     for arm in 'ABC':
         q=values[arm];checks={};changes={}
         for ref in ('native','profile'):
             pair=pd.DataFrame({'game_id':a['game_id'],'date_et':a['date_et'],'change':q['loss']-values[ref]['loss']});ci=interval(pair,gate['contrasts']);changes[ref]=ci;checks[ref+'/benefit']=ci['change']<=-gate['nll_gain'];checks[ref+'/support']=max(ci['familywise_game'][1],ci['familywise_week'][1])<0
         checks.update(event_brier=q['event_brier']-native['event_brier']<=gate['event_brier_harm'],critical_brier=q['critical_brier']-native['critical_brier']<=gate['critical_brier_harm'],critical_calibration=abs(q['critical_bias'])<=gate['critical_abs_gap'])
         for label,mask in contexts.items():checks[label]=bool(mask.any()) and np.mean((q['loss']-native['loss'])[mask])<=gate['context_nll_harm']
-        checks['training_convergence']=read(data.WORK/'models'/arm/'fit.json')['converged'];checks['population']=len(np.unique(a['game_id']))>=gate['games'];checks={k:bool(v) for k,v in checks.items()}
+        checks['training_convergence'],training[arm]=convergence(read(data.WORK/'models'/arm/'fit.json'));checks['population']=len(np.unique(a['game_id']))>=gate['games'];checks={k:bool(v) for k,v in checks.items()}
         if checks!=report['eligible'][arm]['checks']:raise ContractError('independent C10 gate differs')
         decisions[arm]={'all_checks_match':True,'eligible':all(checks.values()),'failed_checks':[k for k,v in checks.items() if not v],'native_change':changes['native']}
     architecture={}
@@ -66,7 +80,7 @@ def scores():
         architecture[arm+'/A']=ci
     expected=sorted([arm for arm in 'ABC' if decisions[arm]['eligible']],key=lambda arm:values[arm]['loss'].mean())[:2]
     if expected!=report['shortlist']:raise ContractError('C10 frozen shortlist differs')
-    result={'games':len(np.unique(a['game_id'])),'events':n,'all_component_scores_and_decisions_match':True,'critical_supported_actions':int(support.sum()),'decisions':decisions,'architecture':architecture,'shortlist':expected,'production_changed':False};create_json(data.WORK/'score_audit.json',result);create_json(ROOT/'analysis/experiments/20261130_c10_score_audit_v1.json',result);print(result,flush=True);return result
+    result={'games':len(np.unique(a['game_id'])),'events':n,'all_component_scores_and_decisions_match':True,'critical_supported_actions':int(support.sum()),'training_evidence_independently_checked':training,'decisions':decisions,'architecture':architecture,'shortlist':expected,'production_changed':False};create_json(data.WORK/'score_audit.json',result);create_json(ROOT/'analysis/experiments/20261130_c10_score_audit_v1.json',result);print(result,flush=True);return result
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('stage',choices=['source','scores','inventory']);a=p.parse_args();{'source':source,'scores':scores,'inventory':inventory}[a.stage]()

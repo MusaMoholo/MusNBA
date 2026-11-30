@@ -20,9 +20,9 @@ C04/C05/C07 find conditional player skill but fail player/team/calibration quali
 confounds. Production stays fixed. New chunks need a measured defect and admissible signal, rather than another plausible mechanism
 or supporting tool. Revisit actor learning only with convergence/information-parity evidence.
 C08 remains unfinished while its authorised prospective cohort accumulates evidence. C09's full-history shooting laws converge
-but earn no useful probability gain; no accuracy improvement or release. C10 now challenges separate versus shared possession
-choices on uncapped common history, resolving earlier history/convergence confounds before expensive complete-game tests.
-Its intended benefit is better player opportunity allocation and joint team forecasts. C11 remains conditional on that evidence.
+but earn no useful probability gain; no accuracy improvement or release. C10 compares separate versus shared possession
+choices on uncapped common history with converged fits. Its small separate-head prediction gain misses the frozen useful threshold;
+shared models do not establish an advantage. Audits/reproduction remain open. C11 must target another measured bottleneck.
 
 Follow [AGENTS](AGENTS.md): measured error → admissible signal → credible competing models → end-to-end benefit.
 MODEL owns results and limits; HANDOFF owns the executable contract. Research completion and production qualification remain separate.
