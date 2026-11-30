@@ -1,0 +1,35 @@
+{
+  "chunk": "C09",
+  "accepted_deliverables_percent": 100,
+  "forecast_effect": "No useful gain demonstrated; no qualifier and no expansion beyond mandatory wiring. Completed negative search.",
+  "model_release": "engine-v1.3-r3/report-bands-v1/team-pathway-v1 unchanged; no release/publication/import",
+  "capability": [
+    "uncapped chronological conversion dataset",
+    "three full-history selected/refit shooting laws",
+    "all three plus league legal two-game adapters",
+    "returned player/team/critical scoring and frozen gates",
+    "independent probability/scalar/joint score audits and faults",
+    "fresh six-attempt selection/refits/probabilities and four worker replays"
+  ],
+  "skill_change": "Best challenger +0.000503 nats/shot versus native; no qualifying probability gain or end-to-end claim",
+  "total_new_worlds": 12000,
+  "total_fit_seconds": 217.813583414998,
+  "limitations": [
+    "200 exposed known-participant development games; no fresh or operational evidence",
+    "native broader original feature package limits architecture attribution",
+    "negative result rules out these recipes; generated mixtures and shared decisions remain unresolved"
+  ],
+  "next_discriminator": "C10 full-history separate versus shared actor/action laws, testing learnability before whole-game expansion",
+  "evidence": {
+    "20261130_c09_events_v1.json": "ed91531a27ec9f8aa08f4be277d25254fd983219f7887da9f88ef5c31b520a08",
+    "20261130_c09_decision_audit_v1.json": "af84fe83120ff4f3aa627ac41a59e2426596c5709e8ddf40151387c94ccfd840",
+    "20261130_c09_reproduction_v1.json": "f09af05cb86cec58b4e02e1b569e0bfcec3bee0e10700185a7bcc074d337f45b",
+    "20261130_c09_joint_audit_v1.json": "e8597b83ea7da82eb1111606cfe1d1eca66233f9efb4650abff5734032654bfa",
+    "20261130_c09_wiring_v1.json": "a4899e0e3c094d45ca5df410eafeeceaf779816f88800ee6f7be75f515b9cbf0",
+    "20261130_c09_score_audit_v1.json": "2a6415f447313d39f769e77b34b93c777508818e6b3ec8c56eb17fcaa2f4faf0",
+    "20261130_c09_source_v1.json": "2521a3bdd8b53c8963ef8bfdf79d51ad08c6040ef1cdb71fbb5526b0332d8a60",
+    "20261130_c09_fits_v1.json": "3fc98952155f5d957f8a4f029b4771621ccf5249b29858e3bd93951a81b26b33",
+    "20261130_c09_source_audit_v1.json": "e85b9a1ef3b100729fd85aec46599e4291ab0a5f617fa41c79b6ebc7ae6b0907"
+  },
+  "production_changed": false
+}

@@ -1,0 +1,67 @@
+{
+  "fresh_all_six_selection_attempts_and_three_refits": {
+    "A": {
+      "selection_exact": true,
+      "final_model_exact": true,
+      "seconds": 0.3798139580030693
+    },
+    "B": {
+      "selection_exact": true,
+      "final_model_exact": true,
+      "seconds": 30.454276249998657
+    },
+    "C": {
+      "selection_exact": true,
+      "final_model_exact": true,
+      "seconds": 77.56246854100027
+    }
+  },
+  "exact_probabilities": 35168,
+  "independent_worker_replays": [
+    {
+      "game_id": "401810330",
+      "arm": "A",
+      "exact_arrays": true,
+      "new_worlds": 1000,
+      "seconds": {
+        "control": null,
+        "A": 53.32171000000017
+      }
+    },
+    {
+      "game_id": "401810330",
+      "arm": "B",
+      "exact_arrays": true,
+      "new_worlds": 1000,
+      "seconds": {
+        "control": null,
+        "B": 54.17383541699746
+      }
+    },
+    {
+      "game_id": "401810330",
+      "arm": "C",
+      "exact_arrays": true,
+      "new_worlds": 1000,
+      "seconds": {
+        "control": null,
+        "C": 60.57480529099848
+      }
+    },
+    {
+      "game_id": "401810330",
+      "arm": "league",
+      "exact_arrays": true,
+      "new_worlds": 1000,
+      "seconds": {
+        "control": null,
+        "league": 54.328112416002114
+      }
+    }
+  ],
+  "total_new_worlds": 12000,
+  "total_fit_seconds": 217.813583414998,
+  "seconds": 227.64284124999904,
+  "decision_audit_sha256": "af84fe83120ff4f3aa627ac41a59e2426596c5709e8ddf40151387c94ccfd840",
+  "production_changed": false
+}

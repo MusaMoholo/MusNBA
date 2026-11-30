@@ -19,11 +19,10 @@ C02/C03/C06 possession/actor challengers earn no useful gain; resource/package l
 C04/C05/C07 find conditional player skill but fail player/team/calibration qualification. MODEL owns numerical results and unresolved
 confounds. Production stays fixed. New chunks need a measured defect and admissible signal, rather than another plausible mechanism
 or supporting tool. Revisit actor learning only with convergence/information-parity evidence.
-C08 remains unfinished while its authorised prospective cohort accumulates evidence; MODEL owns support counts. The owner has
-authorised C09 independently, away from lineups: challenge shot-conversion probabilities with retained historical data and fixed
-participant/minute/rotation policies. Measured zone-conversion error motivates a supervised comparison before complete-game tests;
-an aggregate bias does not prove recoverable skill. Improve player and team distributions together. C08's first December data check
-is separate from completing its study; it does not block C09. C10 remains conditional on the evidence.
+C08 remains unfinished while its authorised prospective cohort accumulates evidence. C09's full-history shooting laws converge
+but earn no useful probability gain; no accuracy improvement or release. C10 now challenges separate versus shared possession
+choices on uncapped common history, resolving earlier history/convergence confounds before expensive complete-game tests.
+Its intended benefit is better player opportunity allocation and joint team forecasts. C11 remains conditional on that evidence.
 
 Follow [AGENTS](AGENTS.md): measured error → admissible signal → credible competing models → end-to-end benefit.
 MODEL owns results and limits; HANDOFF owns the executable contract. Research completion and production qualification remain separate.
