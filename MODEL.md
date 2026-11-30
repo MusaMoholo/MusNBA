@@ -188,8 +188,8 @@ shots and converge. Best nonlinear log loss is 0.729534 versus native 0.729030 n
 95% game −0.000696 to +0.001720; six-contrast game/week upper bounds +0.002111/+0.002839. Required useful change is −0.005.
 It beats league-zone by 0.016794 nats/shot, but cannot expand beyond mandatory two-game wiring. Independent probability/decision
 accounting and 3,924 independent returned-world scores agree. C01's replay three-point bias motivated the search; reducing average bias alone did not earn useful probability
-skill. Native's original broader feature package limits architecture attribution. The [fresh reproduction](analysis/experiments/20261130_c09_reproduction_v1.json) exactly matches all six selection attempts,
+skill. Native's broader, origin-updated profiles differ from C09's frozen Dec-31 histories, limiting architecture attribution. The [fresh reproduction](analysis/experiments/20261130_c09_reproduction_v1.json) exactly matches all six selection attempts,
 three fits, 35,168 probabilities and four worker replays. Total 12,000 new worlds; 217.8 fitting seconds.
 [Closure](analysis/experiments/20261130_c09_completion_v1.json): reusable shooting capability, completed negative search, no major
 accuracy advance. C10 tests full-history separate versus shared opportunity decisions; C10 source/freeze is accepted at 15%: 893,079 training choices and 47,284 exposed evaluation choices/200 games;
-13,239,520 independently reconstructed feature values and labels match. No C10 fit or accuracy result yet.
+13,239,520 independently reconstructed feature values and labels match. C10 fits are in progress; no accuracy result yet.

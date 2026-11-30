@@ -94,8 +94,12 @@ Checkpoint 1 accepted: [source](analysis/experiments/20261130_c10_source_v1.json
 893,079 uncapped training choices; 47,284 panel choices/200 games. All 13,239,520 reconstructed feature values match tolerance;
 labels match. Five boundary/gradient/future/mapping tests pass. Baseline smoke 118/118 this session. A Unicode date-summary fault
 was retained under `faults/source_audit_v1`; completed source/phase outputs were reused with verified hashes, no model outcomes.
-Commit/push before fitting. Next: `analysis/c10_model.py all` and `analysis/c10_model.py profile` with README thread caps,
-then matched scores and all three two-game adapters. Logs `/tmp/c10_source.log`, `/tmp/c10_source_audit_resumed.log`.
+Checkpoint committed/pushed as `954c53c`. Profile baseline complete. Full model job is active in terminal session `73597`,
+log `/tmp/c10_fit.log`; A and B are fully fitted/converged; C selection is active. Do not relaunch into this
+exclusive namespace. Next: poll that log/session; after exit 0 run `analysis/c10_evaluate.py`, then
+`analysis/c10_rollout.py wiring --jobs 2` and `analysis/c10_audit.py scores` with README thread caps. Native baseline is already
+cached and reproduces C03 original-phase scores exactly. Input inventory retains missing training values; panel inputs are complete.
+Source logs `/tmp/c10_source.log`, `/tmp/c10_source_audit_resumed.log`. No C10 evaluation/worlds yet.
 
 C08 remains at 15%: seven registered source games, zero labels/certified forecasts. Preserve its contracts/cohort unchanged.
 Index: `data/derived/experiments/c08_prospective_index_v3/initial/index.json`. First outcome source check is permitted from
