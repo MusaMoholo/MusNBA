@@ -86,7 +86,8 @@ Use the thread caps above and a fresh output directory. Source hashes guard reta
 resumption. C06 supports provenance-checked `--resume`; other stages need their recorded exclusive namespace. Reproduction does not
 make explored games fresh evidence or promote a model. C07 checks weighted player/team distributions, fresh gates and four world
 replays. Its source check is `.venv/bin/python -c "from analysis.c07_data import verify; verify()"`; independent final accounting is
-`analysis/c07_audit.py final` (completed evidence refuses overwrite). C09's executable charter lives in HANDOFF; no C09 models exist yet.
+`analysis/c07_audit.py final` (completed evidence refuses overwrite). C09 shooting laws are research-only; `analysis/c09_data.py verify` checks source hashes,
+`analysis/c09_audit.py scores` independently verifies component scores (completed receipts refuse overwrite). HANDOFF owns next actions.
 
 C08 remains unfinished; its read-only audit is `.venv/bin/python analysis/c08_support.py`. Add
 `--rebuild-output data/derived/experiments/<fresh-name>` for exact source reconstruction; completed outputs refuse overwrite.

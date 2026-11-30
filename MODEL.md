@@ -182,8 +182,10 @@ The authorised [prospective capture](analysis/experiments/20261130_c08_prospecti
 seven games/249 player entries, 11.9–14.9 hours before tip. These are source observations with zero labels/certified forecasts.
 C08's contracts/decisions remain unchanged while C09 proceeds independently.
 
-C09 shooting study has accepted source/freeze at 15%; no fitted candidate or measured gain yet. [C01 localisation](analysis/experiments/20261125_c01_localisation_v1.json), 200 games/10,373
-observed above-the-break threes, finds replay conversion overprediction of 1.705 percentage points (95% game interval +0.769 to
-+2.626; week +0.664 to +2.845). This is a separate replay with generated shot mixtures, not original incumbent zone capture or proof
-that replacing conversion alone helps. Its recorded-context shot task has 35,175 supported events. The [source audit](analysis/experiments/20261130_c09_source_audit_v1.json) reconciles 35,168 shots after seven identity exclusions;
-668,376 uncapped training shots use strictly prior-day histories. Dated learnability and player/team gains remain unproved. C09 changes only miss/make/and-one probabilities; participant/minute/rotation policies stay fixed.
+C09 has working shooting laws at 50%; **none qualifies; production unchanged**. The [matched screen](analysis/experiments/20261130_c09_events_v1.json)
+scores 35,168 shots/200 exposed games after seven scoring-identity exclusions. Three families use 668,376 full-history training
+shots and converge. Best nonlinear log loss is 0.729534 versus native 0.729030 nats/shot (lower better): change +0.000503,
+95% game −0.000696 to +0.001720; six-contrast game/week upper bounds +0.002111/+0.002839. Required useful change is −0.005.
+It beats league-zone by 0.016794 nats/shot, but cannot expand beyond mandatory two-game wiring. Independent probability/decision
+accounting agrees. C01's replay three-point bias motivated the search; reducing average bias alone did not earn useful probability
+skill. Native's original broader feature package limits architecture attribution. Reproduction and closure remain outstanding.

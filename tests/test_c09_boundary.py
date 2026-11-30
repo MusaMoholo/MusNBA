@@ -1,6 +1,8 @@
 import unittest
 import numpy as np
 import pandas as pd
+from types import SimpleNamespace
+from analysis.c09_runtime import attached
 from analysis.c09_core import History,check,count_law,COLS
 from analysis.c09_data import supported
 from analysis.c01_core import ContractError
@@ -22,5 +24,11 @@ class Boundary(unittest.TestCase):
         row['points']=3;row['actor']='missing';self.assertTrue(supported(pd.DataFrame([row]))[0].empty)
     def test_count_prior(self):
         p=count_law(np.zeros((2,len(COLS))));check(p);np.testing.assert_allclose(p[0],[1/2.02,1/2.02,.02/2.02])
+    def test_adapter_probability_fault_and_restore(self):
+        original=lambda *args:'unchanged';e=SimpleNamespace(_five=original,_actor=original,m=SimpleNamespace(predict=original));g=SimpleNamespace(day='2026-01-01');view=SimpleNamespace(features=lambda c,n:np.zeros((n,len(COLS))));p=SimpleNamespace(meta={'training_through':'2025-12-31'},predict=lambda x:np.array([[1.,0.,0.]]))
+        with self.assertRaises(ContractError):
+            with attached(e,g,view,p):
+                self.assertEqual(e.m.predict('event',{},1),'unchanged');e.m.predict('shot_result',{},1)
+        self.assertIs(e.m.predict,original);self.assertIs(e._five,original)
 
 if __name__=='__main__':unittest.main()

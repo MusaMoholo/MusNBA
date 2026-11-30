@@ -1,7 +1,7 @@
 """Replace only shot_result; keep all remaining head calls and RNG semantics."""
 from contextlib import contextmanager
 import numpy as np
-from analysis.c09_core import History,CONTEXT,COLS
+from analysis.c09_core import History,CONTEXT,check
 from analysis.c01_core import ContractError
 
 class View:
@@ -25,7 +25,9 @@ def attached(e,g,view,predictor):
     def actor(f,slot):return {**old_actor(f,slot),'c09_shooter':f['c09_index'][np.arange(len(slot)),slot]}
     def predict(name,cols,n):
         if name!='shot_result':return old_predict(name,cols,n)
-        calls[name]+=n;return predictor.predict(view.features(cols,n))
+        law=check(predictor.predict(view.features(cols,n)))
+        if len(law)!=n:raise ContractError('runtime shooting probability rows')
+        calls[name]+=n;return law
     e._five,e._actor,e.m.predict=five,actor,predict
     try:yield calls
     finally:e._five,e._actor,e.m.predict=old_five,old_actor,old_predict

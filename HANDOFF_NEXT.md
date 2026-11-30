@@ -1,4 +1,4 @@
-# Handoff — C09 at 15%; C08 awaiting prospective evidence
+# Handoff — C09 at 50%; C08 awaiting prospective evidence
 
 Updated 30 November 2026. Owner requested a new chunk away from lineup work while C08 awaits later games. This is the only
 executable modelling charter. Owner authorised completing C09 then evidence-led C10 in this session. [MODEL](MODEL.md) owns numerical
@@ -7,7 +7,7 @@ Production remains engine-v1.3-r3/report-bands-v1/team-pathway-v1. No release, a
 
 ## C09 — learn shot conversion, improve coherent scoring
 
-**15% accepted.** Question: can better dated miss/make/and-one probabilities improve player scoring and joint team forecasts with
+**50% accepted.** Question: can better dated miss/make/and-one probabilities improve player scoring and joint team forecasts with
 participation, minute allocation and rotation policy held fixed? This can run now on retained historical data; C08 is not a dependency.
 
 ### Measured problem and intended product benefit
@@ -106,11 +106,12 @@ git --no-pager log --oneline -5
 .venv/bin/python scripts/check_docs.py
 ```
 
-Executable recipes/splits/hashes: `analysis/c09_contract_v1.json`. Source build/audit completed; commit/push checkpoint 1 before fitting.
-Checkpoint 1 accepted: [source](analysis/experiments/20261130_c09_source_v1.json) and
-[independent audit](analysis/experiments/20261130_c09_source_audit_v1.json): 668,376 final training shots, 35,168 panel shots/200 games,
-exact runtime histories/common contexts and rejected future/mapping faults. Baseline smoke 118/118. No accuracy result yet.
-Next: `analysis/c09_model.py all` with the thread caps in README, then matched component scores and all two-game adapters.
+Recipes/splits/hashes: `analysis/c09_contract_v1.json`. Checkpoints 1–2 accepted: audited source, all six training attempts,
+three converged refits, matched component scores and A/B/C/league adapters on both wiring games. Component shortlist is empty;
+no larger panel is permitted. Baseline smoke 118/118; five boundary tests pass. MODEL owns the negative score result.
+Next: independent returned-world/bounded-stop audit, checkpoint 3 commit/push, then
+`analysis/c09_reproduce.py --output data/derived/experiments/c09_reproduction_v1` with README's thread caps.
+Logs: `/tmp/c09_{source,source_audit,fit,events,score_audit,wiring}.log`; private completed state is under the namespace above.
 
 C08 remains unfinished at 15%, with seven registered training games and no labels/certified forecasts; its immutable v1–v3 contracts
 and readiness receipt remain evidence. Initial index: `data/derived/experiments/c08_prospective_index_v3/initial/index.json`.
