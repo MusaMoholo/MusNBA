@@ -1,4 +1,4 @@
-# Handoff — C09 at 50%; C08 awaiting prospective evidence
+# Handoff — C09 at 85%; C08 awaiting prospective evidence
 
 Updated 30 November 2026. Owner requested a new chunk away from lineup work while C08 awaits later games. This is the only
 executable modelling charter. Owner authorised completing C09 then evidence-led C10 in this session. [MODEL](MODEL.md) owns numerical
@@ -7,7 +7,7 @@ Production remains engine-v1.3-r3/report-bands-v1/team-pathway-v1. No release, a
 
 ## C09 — learn shot conversion, improve coherent scoring
 
-**50% accepted.** Question: can better dated miss/make/and-one probabilities improve player scoring and joint team forecasts with
+**85% accepted.** Question: can better dated miss/make/and-one probabilities improve player scoring and joint team forecasts with
 participation, minute allocation and rotation policy held fixed? This can run now on retained historical data; C08 is not a dependency.
 
 ### Measured problem and intended product benefit
@@ -106,10 +106,10 @@ git --no-pager log --oneline -5
 .venv/bin/python scripts/check_docs.py
 ```
 
-Recipes/splits/hashes: `analysis/c09_contract_v1.json`. Checkpoints 1–2 accepted: audited source, all six training attempts,
+Recipes/splits/hashes: `analysis/c09_contract_v1.json`. Checkpoints 1–3 accepted: audited source, all six training attempts,
 three converged refits, matched component scores and A/B/C/league adapters on both wiring games. Component shortlist is empty;
 no larger panel is permitted. Baseline smoke 118/118; five boundary tests pass. MODEL owns the negative score result.
-Next: independent returned-world/bounded-stop audit, checkpoint 3 commit/push, then
+Independent returned-world audit matches 3,924 full/half scores and rejects a scoring-identity fault. Next:
 `analysis/c09_reproduce.py --output data/derived/experiments/c09_reproduction_v1` with README's thread caps.
 Logs: `/tmp/c09_{source,source_audit,fit,events,score_audit,wiring}.log`; private completed state is under the namespace above.
 

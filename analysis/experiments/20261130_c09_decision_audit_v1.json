@@ -1,0 +1,376 @@
+{
+  "decision_stage": "component_stop",
+  "component_shortlist": [],
+  "accounting": {
+    "games": 2,
+    "new_worlds_checked": 8000,
+    "scalar_and_half_crps_checked": 3924,
+    "max_abs_crps_difference": 5.861977570020827e-14,
+    "score_identity_fault_rejected": true,
+    "world_invariants_passed": true
+  },
+  "returned_distributions": {
+    "A": {
+      "game/margin": {
+        "rows": 2,
+        "crps": 5.935385500000033,
+        "coverage80": 1.0
+      },
+      "game/total": {
+        "rows": 2,
+        "crps": 8.424634500000042,
+        "coverage80": 1.0
+      },
+      "player/ast": {
+        "rows": 42,
+        "crps": 0.728027928571433,
+        "coverage80": 0.9761904761904762
+      },
+      "player/fg3m": {
+        "rows": 42,
+        "crps": 0.6311433095238129,
+        "coverage80": 0.9047619047619048
+      },
+      "player/min": {
+        "rows": 42,
+        "crps": 3.1802754108195845,
+        "coverage80": 0.8571428571428571
+      },
+      "player/pts": {
+        "rows": 42,
+        "crps": 3.3242979761904907,
+        "coverage80": 0.7619047619047619
+      },
+      "player/reb": {
+        "rows": 42,
+        "crps": 1.301777619047625,
+        "coverage80": 0.9047619047619048
+      },
+      "team/points": {
+        "rows": 4,
+        "crps": 4.976692750000023,
+        "coverage80": 1.0
+      }
+    },
+    "B": {
+      "game/margin": {
+        "rows": 2,
+        "crps": 6.028539000000033,
+        "coverage80": 1.0
+      },
+      "game/total": {
+        "rows": 2,
+        "crps": 6.55671900000004,
+        "coverage80": 1.0
+      },
+      "player/ast": {
+        "rows": 42,
+        "crps": 0.7125591190476234,
+        "coverage80": 0.9761904761904762
+      },
+      "player/fg3m": {
+        "rows": 42,
+        "crps": 0.6404121428571461,
+        "coverage80": 0.8809523809523809
+      },
+      "player/min": {
+        "rows": 42,
+        "crps": 3.1886900992212786,
+        "coverage80": 0.8571428571428571
+      },
+      "player/pts": {
+        "rows": 42,
+        "crps": 3.2547364285714426,
+        "coverage80": 0.8095238095238095
+      },
+      "player/reb": {
+        "rows": 42,
+        "crps": 1.3253545000000058,
+        "coverage80": 0.8809523809523809
+      },
+      "team/points": {
+        "rows": 4,
+        "crps": 4.35220350000002,
+        "coverage80": 1.0
+      }
+    },
+    "C": {
+      "game/margin": {
+        "rows": 2,
+        "crps": 6.3599035000000255,
+        "coverage80": 1.0
+      },
+      "game/total": {
+        "rows": 2,
+        "crps": 7.225306500000038,
+        "coverage80": 1.0
+      },
+      "player/ast": {
+        "rows": 42,
+        "crps": 0.7029682142857189,
+        "coverage80": 0.9761904761904762
+      },
+      "player/fg3m": {
+        "rows": 42,
+        "crps": 0.6393028571428605,
+        "coverage80": 0.8809523809523809
+      },
+      "player/min": {
+        "rows": 42,
+        "crps": 3.1746098016832063,
+        "coverage80": 0.8571428571428571
+      },
+      "player/pts": {
+        "rows": 42,
+        "crps": 3.285663023809537,
+        "coverage80": 0.8095238095238095
+      },
+      "player/reb": {
+        "rows": 42,
+        "crps": 1.308384476190482,
+        "coverage80": 0.9047619047619048
+      },
+      "team/points": {
+        "rows": 4,
+        "crps": 4.7399867500000195,
+        "coverage80": 1.0
+      }
+    },
+    "control": {
+      "game/margin": {
+        "rows": 2,
+        "crps": 5.5541510000000285,
+        "coverage80": 1.0
+      },
+      "game/total": {
+        "rows": 2,
+        "crps": 6.72414000000005,
+        "coverage80": 1.0
+      },
+      "player/ast": {
+        "rows": 42,
+        "crps": 0.7310434523809567,
+        "coverage80": 0.9761904761904762
+      },
+      "player/fg3m": {
+        "rows": 42,
+        "crps": 0.6313503571428603,
+        "coverage80": 0.9285714285714286
+      },
+      "player/min": {
+        "rows": 42,
+        "crps": 3.177688086139579,
+        "coverage80": 0.8571428571428571
+      },
+      "player/pts": {
+        "rows": 42,
+        "crps": 3.275945857142871,
+        "coverage80": 0.7857142857142857
+      },
+      "player/reb": {
+        "rows": 42,
+        "crps": 1.3054305476190535,
+        "coverage80": 0.9047619047619048
+      },
+      "team/points": {
+        "rows": 4,
+        "crps": 4.264766500000027,
+        "coverage80": 1.0
+      }
+    },
+    "league": {
+      "game/margin": {
+        "rows": 2,
+        "crps": 6.660404000000029,
+        "coverage80": 1.0
+      },
+      "game/total": {
+        "rows": 2,
+        "crps": 7.314513000000047,
+        "coverage80": 1.0
+      },
+      "player/ast": {
+        "rows": 42,
+        "crps": 0.7118864761904804,
+        "coverage80": 0.9761904761904762
+      },
+      "player/fg3m": {
+        "rows": 42,
+        "crps": 0.6440942380952416,
+        "coverage80": 0.8809523809523809
+      },
+      "player/min": {
+        "rows": 42,
+        "crps": 3.181595435536371,
+        "coverage80": 0.8571428571428571
+      },
+      "player/pts": {
+        "rows": 42,
+        "crps": 3.2797180000000132,
+        "coverage80": 0.8095238095238095
+      },
+      "player/reb": {
+        "rows": 42,
+        "crps": 1.3155068095238154,
+        "coverage80": 0.8809523809523809
+      },
+      "team/points": {
+        "rows": 4,
+        "crps": 4.875702000000023,
+        "coverage80": 1.0
+      }
+    },
+    "native": {
+      "game/margin": {
+        "rows": 2,
+        "crps": 5.4933105000000255,
+        "coverage80": 1.0
+      },
+      "game/total": {
+        "rows": 2,
+        "crps": 7.393665500000039,
+        "coverage80": 1.0
+      },
+      "player/ast": {
+        "rows": 42,
+        "crps": 0.7180744047619088,
+        "coverage80": 0.9761904761904762
+      },
+      "player/fg3m": {
+        "rows": 42,
+        "crps": 0.6322125952380985,
+        "coverage80": 0.9285714285714286
+      },
+      "player/min": {
+        "rows": 42,
+        "crps": 3.15504177947521,
+        "coverage80": 0.8571428571428571
+      },
+      "player/pts": {
+        "rows": 42,
+        "crps": 3.2559211666666803,
+        "coverage80": 0.7857142857142857
+      },
+      "player/reb": {
+        "rows": 42,
+        "crps": 1.3095930714285773,
+        "coverage80": 0.9047619047619048
+      },
+      "team/points": {
+        "rows": 4,
+        "crps": 4.499266750000022,
+        "coverage80": 1.0
+      }
+    }
+  },
+  "equal_game_component_sensitivity": {
+    "A/native": {
+      "games": 200,
+      "rows": 35168,
+      "supported_for_overall_ranking": true,
+      "change": 0.014124036454219766,
+      "ci95_game": [
+        0.012283595181584334,
+        0.016006655425677033
+      ],
+      "ci95_calendar_week": [
+        0.01253130891875787,
+        0.01585369742210672
+      ],
+      "calendar_blocks": 16
+    },
+    "A/league": {
+      "games": 200,
+      "rows": 35168,
+      "supported_for_overall_ranking": true,
+      "change": -0.003160724438948163,
+      "ci95_game": [
+        -0.0041138252526752165,
+        -0.0022112224441761304
+      ],
+      "ci95_calendar_week": [
+        -0.003770404097313162,
+        -0.0026184731968208847
+      ],
+      "calendar_blocks": 16
+    },
+    "B/native": {
+      "games": 200,
+      "rows": 35168,
+      "supported_for_overall_ranking": true,
+      "change": 0.010054139029675835,
+      "ci95_game": [
+        0.00843344735972215,
+        0.011649953331870723
+      ],
+      "ci95_calendar_week": [
+        0.008522301671404954,
+        0.01168418160408898
+      ],
+      "calendar_blocks": 16
+    },
+    "B/league": {
+      "games": 200,
+      "rows": 35168,
+      "supported_for_overall_ranking": true,
+      "change": -0.007230621863492093,
+      "ci95_game": [
+        -0.008608474048624122,
+        -0.005864924795222013
+      ],
+      "ci95_calendar_week": [
+        -0.008431286086475384,
+        -0.006035980709122173
+      ],
+      "calendar_blocks": 16
+    },
+    "C/native": {
+      "games": 200,
+      "rows": 35168,
+      "supported_for_overall_ranking": true,
+      "change": 0.00044406437762872417,
+      "ci95_game": [
+        -0.0007402399927019108,
+        0.0016635284126534358
+      ],
+      "ci95_calendar_week": [
+        -0.0012813461553984975,
+        0.0021804563025374104
+      ],
+      "calendar_blocks": 16
+    },
+    "C/league": {
+      "games": 200,
+      "rows": 35168,
+      "supported_for_overall_ranking": true,
+      "change": -0.016840696515539207,
+      "ci95_game": [
+        -0.018952002854696053,
+        -0.014716701968681944
+      ],
+      "ci95_calendar_week": [
+        -0.018901497189877315,
+        -0.014783306620262393
+      ],
+      "calendar_blocks": 16
+    }
+  },
+  "mixture_evidence_reused": {
+    "path": "analysis/experiments/20261125_c01_localisation_v1.json",
+    "sha256": "c8a6026b89c32c7a1d8186f61da40fa25d6d727748c60afc9a2b75692c9ed38b",
+    "scope": "C01 generated versus observed zone mix/conversion; separate replay, no causal attribution"
+  },
+  "native_package_limit": "Native uses original broader shooter/lineup/opponent profiles; within-C09 slate shares one exact package. No architecture ceiling attribution.",
+  "fit_seconds_initial": 109.417024665996,
+  "budget": {
+    "fit_wall_seconds": 28800,
+    "new_event_worlds": 666000,
+    "heavy_threads": 10,
+    "BLAS_threads": 1,
+    "configurations_per_family": 2,
+    "independent_selection_refit_repeats": 1,
+    "worker_replays": 4
+  },
+  "no_forecast_gain_established": true,
+  "production_changed": false
+}
