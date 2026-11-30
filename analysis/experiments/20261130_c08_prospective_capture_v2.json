@@ -1,0 +1,31 @@
+{
+  "source_responses": 33,
+  "team_rosters": 30,
+  "registered_games": 7,
+  "registered_player_games": 249,
+  "unique_registered_players": 249,
+  "minimum_lead_hours": 11.886996299722222,
+  "maximum_lead_hours": 14.886996299722222,
+  "elapsed_seconds": 32.264543,
+  "all_registered_keys_and_pre_tip_times_reconciled": true,
+  "certified_forecasts": 0,
+  "outcomes": 0,
+  "source_only": true,
+  "forecast_effect": "not measured; future outcomes and promised models still absent",
+  "source_snapshot": "data/raw/espn/c08_prospective_v2/20261130T120614548778Z",
+  "source_manifest_sha256": "beed71bfc5b6291dd4c530b2d15c6455b304398d1081a50e5abad7563d68c016",
+  "contract_sha256": "bea6b7f6e59adf928653682e4ae344e8f32c71dfcd1aa06a36e563cc9020c8d4",
+  "registration_sha256": "123fb2657a707256d76121d10bad8ae033a7278a1ad5d602057addce2b57e2df",
+  "roles": {
+    "training": 7,
+    "selection": 0,
+    "evaluation": 0
+  },
+  "fault_checks": {
+    "changed_raw_bytes_rejected": true,
+    "late_source_time_rejected": true
+  },
+  "source_support_for_modelling": "not assessable until registered-game labels arrive",
+  "production_changed": false,
+  "status": "C08 remains15%: source capture delivered; no fitted challengers/adapters/forecast gains"
+}

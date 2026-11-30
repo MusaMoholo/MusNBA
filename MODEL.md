@@ -146,14 +146,11 @@ presumed accuracy advantage. A current-event label may condition a later head on
 The historical defence comparison (`20261120T120827Z_compare_defence_F4.json`) measured an opponent-rating association ratio
 of about 41%. It is not current r3 accuracy or a causal share of defence; forcing it to 100% is not a modelling goal.
 
-C01's [benchmark](analysis/experiments/20261125_c01_benchmark_v1.json) and [oracle diagnostics](analysis/experiments/20261125_c01_localisation_v1.json)
-show minute/opportunity headroom, not deployable gains; its ledger has no real certified entries. C02's
-[completion](analysis/experiments/20261125_c02_completion_v1.json) and C03's [completion](analysis/experiments/20261125_c03_completion_v1.json)
-record losing possession learners with capped/mismatched packages; neither establishes an architecture ceiling. C04's
-[minute screen](analysis/experiments/20261125_c04_minute_screen_v1.json) recovers predictable minute skill but fails calibration across
-all three models. [Reproduction](analysis/experiments/20261125_c04_reproduction_v1.json) matches all fits, minute draws and worker replays.
-Old decoder tail errors and later substitutions/fouls limit translation. These are historical conditional development results;
-production is unchanged and historical receipts are not a backlog.
+C01's [oracle diagnostics](analysis/experiments/20261125_c01_localisation_v1.json) show minute/opportunity headroom, not deployable
+gains. C02/C03's capped/mismatched possession packages lose without establishing an architecture ceiling. C04's
+[minute screen](analysis/experiments/20261125_c04_minute_screen_v1.json) recovers conditional minute skill but all models fail
+calibration; decoder tails/substitutions/fouls limit translation. [Reproduction](analysis/experiments/20261125_c04_reproduction_v1.json)
+matches fits/draws/worker replays. These historical conditional results earn no release or executable backlog.
 
 C05's [comparison](analysis/c05_contract_v1.json) evaluates 200 known games and 4,292 player-games. Learned-mixture regulation-minute
 CRPS falls from 3.522 to 3.202 (9.1%; lower is better), with 95% game interval for change −0.383 to −0.257 minutes. Coverage at
@@ -165,15 +162,13 @@ from standalone calibration after substitutions/fouls/OT. [Independent accountin
 agrees; [fresh reproduction](analysis/experiments/20261126_c05_reproduction_v1.json) matches fits, minute draws and four world replays.
 C05 establishes conditional development skill with a qualification block; production unchanged.
 
-C06's [actor screen](analysis/experiments/20261126_c06_events_v1.json) covers 43,697 actions in 200 known games. Actor negative log
-probability (nats/action; lower is better) is 1.54055 native, 1.54017 pointwise trees, 1.56350 conditional logit, 1.54062 grouped trees.
-Best change −0.00038 (95% game interval −0.00123 to +0.00046) fails the −0.005 useful-gain threshold and familywise support. All stop.
-Final fits use 827,097 common historical actions; both trees hit 1,500 selection rounds, leaving nonlinear convergence unresolved.
-The converged linear law loses. Incumbent/common features and actor-time phase differ; no architecture ceiling or explanation of
-C05's critical-player harm is established. [Source parity](analysis/experiments/20261126_c06_parity_v1.json) and
-[independent scoring](analysis/experiments/20261126_c06_decision_v1.json) agree. All three adapters generate legal wiring worlds.
-[Fresh reproduction](analysis/experiments/20261126_c06_reproduction_v1.json) matches fits, 655,455 probabilities and three world replays.
-Training-only selection recipes remain retained inputs. C06 is a completed negative search without qualified gain or release.
+C06's [actor screen](analysis/experiments/20261126_c06_events_v1.json), 43,697 actions/200 known games, finds best negative-log-probability
+change −0.00038 nats/action (lower is better; 95% game interval −0.00123 to +0.00046), failing the −0.005 useful-gain threshold.
+Fits use 827,097 common actions; both trees hit the 1,500-round cap, leaving nonlinear convergence unresolved. The converged linear
+law loses. Package/actor-time differences prevent architecture-ceiling or C05-harm attribution. All three adapters generate legal
+worlds; [independent scoring](analysis/experiments/20261126_c06_decision_v1.json) agrees.
+[Reproduction](analysis/experiments/20261126_c06_reproduction_v1.json) matches fits, probabilities and three worker replays.
+C06 is a completed negative search without qualified gain or release.
 
 C07's [frozen comparison](analysis/c07_contract_v1.json) fits three coherent expert selectors on 41 earlier games. All converge;
 player selection fails the fixed 20-game screen. The [159-game comparison](analysis/experiments/20261126_c07_final_v1.json),
@@ -204,3 +199,6 @@ on 159 exposed games. None of 318 evaluation team-games has a fully labelled inf
 (2,560 player rows) support complete joint patterns, versus 106,454 individually labelled training rows. All 27 retained collection
 manifests postdate development. Fresh reconstruction matches 148,269 cohort rows and missingness exactly. No candidate was fitted,
 no new event worlds generated, no accuracy gain established and no release earned. Unknown membership versus absence remains unresolved.
+The owner-authorised [prospective capture](analysis/experiments/20261130_c08_prospective_capture_v2.json) retains 33 responses/30
+rosters for seven future games and 249 player entries, 11.9–14.9 hours before tip. These are source observations, with zero labels
+or certified forecasts. They do not complete C08 or establish predictive skill.
