@@ -1,4 +1,4 @@
-# Handoff — C10 at 0%; C09 closed, C08 awaiting evidence
+# Handoff — C10 at 15%; C09 closed, C08 awaiting evidence
 
 Updated 30 November 2026. Owner authorised completing C09 then C10 and preparing C11. This is the sole executable charter.
 [MODEL](MODEL.md) owns results/contracts, [PLAN](PLAN.md) strategy, [README](README.md) commands, [AGENTS](AGENTS.md) workflow.
@@ -7,7 +7,7 @@ No app publication/import; owner 8766 stays running. C08 is independent and unfi
 
 ## C10 — full-history challenge to separate possession decisions
 
-**0% accepted.** Question: can a shared legal probability law over shooter/action and actorless events improve player scoring AND
+**15% accepted.** Question: can a shared legal probability law over shooter/action and actorless events improve player scoring AND
 joint team forecasts, against a strong newly trained separate-head comparator on the same full supported history?
 
 - Measured error: C01's realised-minute-and-attempt diagnostic removes 1.392 points of player scoring distribution error, but that
@@ -89,9 +89,13 @@ git --no-pager log --oneline -5
 .venv/bin/python scripts/check_docs.py
 ```
 
-Baseline smoke passed 118/118 this session; isolated research uses targeted boundaries/accounting. Inspect C03/C06 build/model/runtime
-APIs and C09 scoring/audits. Implement source/freeze/fault checks, build uncapped common rows, audit phase and commit/push checkpoint 1
-before fitting. No C10 fits, comparisons or worlds exist at this handover.
+Checkpoint 1 accepted: [source](analysis/experiments/20261130_c10_source_v1.json),
+[independent audit](analysis/experiments/20261130_c10_source_audit_v1.json) and `analysis/c10_contract_v1.json` freeze recipes and inputs.
+893,079 uncapped training choices; 47,284 panel choices/200 games. All 13,239,520 reconstructed feature values match tolerance;
+labels match. Five boundary/gradient/future/mapping tests pass. Baseline smoke 118/118 this session. A Unicode date-summary fault
+was retained under `faults/source_audit_v1`; completed source/phase outputs were reused with verified hashes, no model outcomes.
+Commit/push before fitting. Next: `analysis/c10_model.py all` and `analysis/c10_model.py profile` with README thread caps,
+then matched scores and all three two-game adapters. Logs `/tmp/c10_source.log`, `/tmp/c10_source_audit_resumed.log`.
 
 C08 remains at 15%: seven registered source games, zero labels/certified forecasts. Preserve its contracts/cohort unchanged.
 Index: `data/derived/experiments/c08_prospective_index_v3/initial/index.json`. First outcome source check is permitted from

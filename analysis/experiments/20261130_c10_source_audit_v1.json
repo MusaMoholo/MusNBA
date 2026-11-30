@@ -1,0 +1,41 @@
+{
+  "splits": {
+    "train": {
+      "rows": 775550,
+      "games": 3312,
+      "first": "2022-12-01",
+      "last": "2025-04-13"
+    },
+    "selection": {
+      "rows": 70875,
+      "games": 294,
+      "first": "2025-10-21",
+      "last": "2025-11-30"
+    },
+    "final": {
+      "rows": 893079,
+      "games": 3801,
+      "first": "2022-12-01",
+      "last": "2025-12-31"
+    },
+    "panel": {
+      "rows": 47284,
+      "games": 200,
+      "first": "2026-01-01",
+      "last": "2026-04-12"
+    }
+  },
+  "phase_and_label_reconstruction": {
+    "games": 200,
+    "events": 47284,
+    "feature_values_checked": 13239520,
+    "mismatches": 0,
+    "max_absolute_difference": 3.814697265625e-06,
+    "independent_history_and_label_checks": true
+  },
+  "reuse_audit_sha256": "44c24bd3f7058be7f093ad0d245a67892a8cb2552a2e6355a591dc3bbf6fb0b5",
+  "recipe_sha256": "c12d4337c4eb90315c34bd20b35421bfb9cf325e4e5abc72c180a809f347c7ca",
+  "data_sha256": "d2447f233f252a5d621884172ccaa1f0225dff28602bb95735a816ec2be72a2d",
+  "frozen_before_fits": true,
+  "production_changed": false
+}

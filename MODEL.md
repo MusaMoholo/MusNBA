@@ -191,4 +191,5 @@ accounting and 3,924 independent returned-world scores agree. C01's replay three
 skill. Native's original broader feature package limits architecture attribution. The [fresh reproduction](analysis/experiments/20261130_c09_reproduction_v1.json) exactly matches all six selection attempts,
 three fits, 35,168 probabilities and four worker replays. Total 12,000 new worlds; 217.8 fitting seconds.
 [Closure](analysis/experiments/20261130_c09_completion_v1.json): reusable shooting capability, completed negative search, no major
-accuracy advance. C10 tests full-history separate versus shared opportunity decisions; no C10 result yet.
+accuracy advance. C10 tests full-history separate versus shared opportunity decisions; C10 source/freeze is accepted at 15%: 893,079 training choices and 47,284 exposed evaluation choices/200 games;
+13,239,520 independently reconstructed feature values and labels match. No C10 fit or accuracy result yet.
