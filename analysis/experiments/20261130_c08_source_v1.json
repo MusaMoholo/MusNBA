@@ -1,0 +1,40 @@
+{
+  "games": 159,
+  "candidate_rows": 5929,
+  "known": 4148,
+  "unknown": 1781,
+  "unknown_fraction": 0.30038792376454715,
+  "omitted_positive": 19,
+  "omitted_positive_fraction": 0.005581668625146886,
+  "all_actual_team_points_reconciled": true,
+  "max_regulation_minute_discrepancy": 1.3149999999999977,
+  "constant_fit_prevalence": 0.8187198226464013,
+  "baselines_before_sampler": {
+    "constant": {
+      "brier": 0.15011574507319606,
+      "log_loss_nats": 0.47734548425065493,
+      "infinite_log_loss": false
+    },
+    "prior10": {
+      "brier": 0.12079895392621226,
+      "log_loss_nats": 0.3893199703790971,
+      "infinite_log_loss": false
+    },
+    "all_active": {
+      "brier": 0.1839440694310511,
+      "log_loss_nats": null,
+      "infinite_log_loss": true
+    }
+  },
+  "reused_apis": [
+    "a1_availability_cohort.participation",
+    "c01_ledger.capture",
+    "c04_core.legal",
+    "c05_core.seconds/schedule",
+    "c01_metrics"
+  ],
+  "source_support_passed": false,
+  "future_label_DNP_cohort_faults": "7 synthetic checks passed; no synthetic accuracy/capture claim",
+  "real_certified_capture_entries": 0,
+  "production_changed": false
+}

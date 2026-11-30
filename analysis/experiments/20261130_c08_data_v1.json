@@ -1,0 +1,46 @@
+{
+  "source_audit": [
+    {
+      "year": 2023,
+      "rows": 31551,
+      "games": 1230,
+      "conflicts": 97,
+      "point_identity_conflicts": 0,
+      "rows_without_identity": 0
+    },
+    {
+      "year": 2024,
+      "rows": 32500,
+      "games": 1230,
+      "conflicts": 12,
+      "point_identity_conflicts": 0,
+      "rows_without_identity": 0
+    },
+    {
+      "year": 2025,
+      "rows": 32582,
+      "games": 1230,
+      "conflicts": 29,
+      "point_identity_conflicts": 0,
+      "rows_without_identity": 0
+    },
+    {
+      "year": 2026,
+      "rows": 32158,
+      "games": 1230,
+      "conflicts": 26,
+      "point_identity_conflicts": 0,
+      "rows_without_identity": 33
+    }
+  ],
+  "eval_games": 159,
+  "candidate_player_games": 5929,
+  "known": 4148,
+  "unknown": 1781,
+  "played": 3385,
+  "dnp": 763,
+  "omitted_positive_players": 19,
+  "games_with_omitted_positive": 16,
+  "training_known": 106454,
+  "limitation": "Retrospective no-report prior-box diagnostic; no official timed roster/report or original forecast claim."
+}
