@@ -16,6 +16,7 @@ from basketball_common import sha256_file
 CONTRACT=ROOT/'analysis/c08_truth_contract_v3.json'
 TRUTH=ROOT/'data/raw/espn/c08_prospective_truth_v3'
 INITIAL=ROOT/'data/derived/experiments/c08_prospective_registration_v2/registration.json'
+INDEX_WORK=ROOT/'data/derived/experiments/c08_prospective_index_v3'
 
 
 def role(i):return 'training' if i<100 else 'selection' if i<150 else 'evaluation'
@@ -26,7 +27,9 @@ def prefix(previous,current):
 
 def freeze(output,previous=None):
     output=Path(output).resolve()
-    if not output.is_relative_to(ROOT/'data') or output.exists():raise ContractError('new private index namespace required')
+    if not output.is_relative_to(INDEX_WORK) or output.exists():raise ContractError('new private index namespace required')
+    versions=sorted(INDEX_WORK.glob('*/index.json'),key=lambda p:read(p)['sealed_at'])
+    if versions and (previous is None or Path(previous).resolve()!=versions[-1].resolve()):raise ContractError('latest immutable index is required as previous')
     records={};hashes={}
     for path in sorted(source.WORK.glob('*/manifest.json')):
         source.audit(path.parent);m=read(path);hashes[str(path.relative_to(ROOT))]=sha256_file(path)
@@ -36,7 +39,7 @@ def freeze(output,previous=None):
     entries=[dict(g,sequence=i+1,role=role(i)) for i,g in enumerate(ordered(records.values()))]
     if len(entries)>300:raise ContractError('prospective game budget')
     prefix(read(INITIAL)['entries'],entries)
-    if previous:prefix(read(previous)['entries'],entries)
+    if previous:prefix(verify(previous)['entries'],entries)
     result={'schema':'c08-cumulative-index-v3','contract_sha256':sha256_file(CONTRACT),
             'source_contract_sha256':sha256_file(source.CONTRACT),'source_manifests':hashes,
             'initial_registration_sha256':sha256_file(INITIAL),'sealed_at':source.now().isoformat(),'entries':entries,

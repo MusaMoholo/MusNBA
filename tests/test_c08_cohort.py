@@ -1,8 +1,12 @@
 """Synthetic exact-ID truth and missing-label faults; no real source rows."""
-import copy,unittest
+import copy,unittest,json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
 from datetime import datetime,timezone
 from analysis.c08_cohort import parse,requestable,prefix
 from analysis.c01_core import ContractError
+from analysis import c08_cohort as cohort
 
 class Truth(unittest.TestCase):
     def fixture(self):
@@ -59,5 +63,10 @@ class Truth(unittest.TestCase):
         a=[dict(game_id='123',role='training',roster={'1':['a']})]
         b=[dict(a[0],role='selection')]
         with self.assertRaises(ContractError):prefix(a,b)
+    def test_latest_index_cannot_be_omitted(self):
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp);(root/'initial').mkdir()
+            (root/'initial/index.json').write_text(json.dumps({'sealed_at':'2026-11-30T12:00:00+00:00','entries':[]}))
+            with patch.object(cohort,'INDEX_WORK',root),self.assertRaises(ContractError):cohort.freeze(root/'next')
 
 if __name__=='__main__':unittest.main()

@@ -1,0 +1,26 @@
+{
+  "kind": "C08 prospective input pipeline ready; later observations required",
+  "index_sha256": "2e8c7c6eff7a10a8d6b5617004ab476afa4748a04e98bb4340a2261e291a98d4",
+  "source_contract_sha256": "bea6b7f6e59adf928653682e4ae344e8f32c71dfcd1aa06a36e563cc9020c8d4",
+  "truth_contract_sha256": "b5ed55813c77a395b1d65eedcdb05f0bfe49152f7164dd4e834093f4609d6cc2",
+  "registered_games": 7,
+  "roles": {
+    "training": 7,
+    "selection": 0,
+    "evaluation": 0
+  },
+  "runtime_no_outcome_client_constructed": true,
+  "outcome_requests": 0,
+  "real_labels": 0,
+  "certified_forecasts": 0,
+  "all_initial_roles_and_source_hashes_verified": true,
+  "targeted_tests": 23,
+  "source_gate_historical_v1": "failed, unchanged",
+  "first_registered_truth_not_before_utc": "2026-12-01T08:00:00+00:00",
+  "all_registered_truth_not_before_uk": "2026-12-01T11:00:00+00:00",
+  "all_registered_truth_not_before_et": "2026-12-01T06:00:00-05:00",
+  "accepted_chunk_deliverables_percent": 15,
+  "forecast_gain": "none established",
+  "production_changed": false,
+  "remaining": "Later source/outcome support, three fair fitted laws, legal adapters, returned-distribution comparison, fresh fit/draw/world replay; C09/C10 not started"
+}

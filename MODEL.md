@@ -143,9 +143,6 @@ presumed accuracy advantage. A current-event label may condition a later head on
 
 ## Evidence worth knowing, not repeating by default
 
-The historical defence comparison (`20261120T120827Z_compare_defence_F4.json`) measured an opponent-rating association ratio
-of about 41%. It is not current r3 accuracy or a causal share of defence; forcing it to 100% is not a modelling goal.
-
 C01's [oracle diagnostics](analysis/experiments/20261125_c01_localisation_v1.json) show minute/opportunity headroom, not deployable
 gains. C02/C03's capped/mismatched possession packages lose without establishing an architecture ceiling. C04's
 [minute screen](analysis/experiments/20261125_c04_minute_screen_v1.json) recovers conditional minute skill but all models fail
@@ -189,9 +186,6 @@ scores, exact mass/conservation and source mappings. Every returned law has 1,00
 [Fresh reproduction](analysis/experiments/20261126_c07_reproduction_v1.json) matches all three fits, 438 player-gate probabilities, all
 returned distributions and four single-worker world replays. Total new event worlds: 604,000 against the 806,000 ceiling. C07 delivers
 coherent expert selection and weighted validation, with conditional player skill but no qualified product-wide gain or release.
-
-Older B1 role/shot/rotation diagnostics and B2 season comparisons remain immutable evidence under `analysis/experiments/`.
-They impose no executable work. The inherited app/runtime remains operational; selected replays illustrate mechanics, not probabilities.
 
 C08 is unfinished at its source checkpoint: [independent support accounting](analysis/experiments/20261130_c08_source_blocker_v1.json)
 retains 1,781 unknown labels among 5,929 inferred-roster player-games (30.0%, frozen maximum 5%) and 19 omitted positive players

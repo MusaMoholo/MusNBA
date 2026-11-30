@@ -42,6 +42,8 @@ training keys are sealed privately; subsequent registrations must audit the full
 The [v3 truth contract](analysis/c08_truth_contract_v3.json) freezes the cumulative index and exact-ID final-response reader before
 outcomes: wait eight hours after tip, require explicit final status, preserve unknown/DNP distinctions and reconcile reconstructed
 seconds/points. Maximum three truth attempts/game, 900 total. Synthetic tests pass; no real truth request has run.
+The [readiness receipt](analysis/experiments/20261130_c08_prospective_readiness_v3.json) verifies all seven initial training keys
+and proves the runtime constructs no outcome client before eligibility. The cumulative index is sealed; future observations remain necessary.
 
 ### Committed comparison if source support is resolved
 
@@ -91,7 +93,9 @@ git status --short --branch
 .venv/bin/python scripts/check_docs.py
 ```
 
-After v3 commit/push: freeze the first cumulative index, verify the truth reader makes zero pre-tip requests, and commit that
-aggregate readiness receipt. Later collect only registered final responses/current-day snapshots within limits. Preserve initial
-roles; freeze simultaneous-game/fit-completion guards before scoring. README owns commands; never rerun completed namespaces.
-Baseline smoke 118/118; C07 tests 8/8; C08 checks 23/23; C01 ledger checks 5/5.
+Next after 1 December 2026, 11:00 UK (06:00 ET):
+`.venv/bin/python analysis/c08_cohort.py collect-truth --index data/derived/experiments/c08_prospective_index_v3/initial/index.json`.
+This is the eight-hour eligibility gate for all seven games, not guaranteed final-source availability. Then capture the new current
+ET day and freeze a new index under `data/derived/experiments/c08_prospective_index_v3/`, passing this initial index as `--previous`.
+Preserve roles and unknowns; freeze simultaneous-game/fit-completion guards before scoring. Baseline smoke 118/118; C07 8/8;
+C08 24/24; C01 ledger 5/5. No further current-turn labels exist.
