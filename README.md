@@ -97,6 +97,9 @@ Its temporary synthetic tests are separate from real certified forecasts, curren
 The authorised source-only stream uses `analysis/c08_prospective.py collect --day YYYY-MM-DD` (current ET day only), then
 `analysis/c08_prospective.py audit --folder <private-capture-directory>`. It retains new raw responses separately from production;
 no outcomes or forecasts are created. HANDOFF owns the frozen source period, chronological roles and stopping rules.
+`analysis/c08_cohort.py index --output <fresh-private-directory> --previous <prior-index.json>` extends the immutable phase index
+(omit `--previous` initially). `collect-truth --index <index.json>` only requests registered finals at least eight hours after tip;
+it leaves missing/unlisted records unknown. Both run after `.venv/bin/python`; no background collection is scheduled.
 
 For a qualified production/input/generation release:
 

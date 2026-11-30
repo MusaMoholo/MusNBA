@@ -1,0 +1,14 @@
+{
+  "chunk": "C08",
+  "version": 3,
+  "scope": "Prospective cumulative index and registered-ID truth preparation only; v2 source population, models, gates, phase sizes and stopping remain unchanged",
+  "authorisation": "Owner's30November2026 prospective-cohort authorisation under existing approved providers",
+  "before_outcomes": true,
+  "index": "Verify every retained v2 source capture, retain earliest source registration/game, sort by original ET date/tip/gameID, assign first100training,next50selection,last150evaluation. New immutable index versions must preserve every prior ID/role as an ordered prefix. Additions that reorder a sealed prefix fail closed. Initial7training registrations and hashes are pinned as input, never reset. No late/outcome-based source membership additions.",
+  "truth_requests": "ESPN summary endpoint only, exact IDs from verified frozen index. No request until8hours after registered tip. Require explicit final/completed status before reading boxes/plays. A not-final response is retained but emits no labels; maximum3attempts/game and900total, at least1second/request. Keep first accepted final response immutable; no retrospective correction overwrite. No generic current/all-season reader or old protected ID.",
+  "labels": "Explicit didNotPlay=true establishes zero only without contradictory positive minutes/counts/reconstructed seconds. Missing stats, absent source box rows, didNotPlay=false with zero/missing minutes are never inferred DNP. Positive reconstructed seconds require complete legal team-clock reconstruction, source-minute agreement within1.01minute, and exact player-point/box identity reconciliation. Missing labels remain unknown. Source roster keys are the sealed forecast population; omitted actual positives remain separate output rows.",
+  "reconstruction": "Reuse plays.from_summary only for event normalisation, replacing its legacy player/DNP interpretation with explicit source records before pbp.parse_game. Reconcile reconstructed team seconds by period to5*(720regulation or300overtime) within1second and player point identities against source. Retain parser issues/checks and label conflicts; do not invent lineups/minutes or repair source totals. Report rounded source minutes separately from reconstructed regulation and full-game minutes.",
+  "future_exposure": "Source/label support must pass v2 thresholds before model fits. Freeze exact executable fit/date manifests before candidate outcomes; account for simultaneous games and fit completion before each origin. No forecast accuracy claim from labels/source preparation, and no automatic promotion.",
+  "current_action": "Validate with synthetic positive/DNP/missing/contradictory/late/unknown-ID faults, freeze initial cumulative7game index and report no eligible truth requests while all registered tips are future. Do not poll, schedule or run a background collector.",
+  "production_changed": false
+}

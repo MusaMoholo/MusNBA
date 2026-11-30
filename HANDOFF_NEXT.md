@@ -18,22 +18,20 @@ three-model whole-roster comparison; MODEL owns counts. Missing records cannot b
 forecast rosters. The frozen unknown-label limit fails before fitting. No candidate fits, event worlds, qualified forecast gains
 or real certified forecast captures exist.
 
-The accepted 15% delivers a reusable chronological source/cohort cache, source/baseline audit, frozen comparison and meaningful
-future-label/DNP/cohort faults. Exact legal-roster sampling and a source-timed capture adapter are supporting code, not the promised
-modelling capability. Fresh reconstruction matches source rows/missingness, not model/draw/world reproduction. All remaining
-models, adapters, returned-distribution evaluation and fit/draw/worker reproduction are missing; checkpoints 2–4 remain unaccepted.
+Accepted 15%: chronological source/cohort cache, baseline/support audit, frozen comparison and source faults. Source reconstruction,
+legal sampling and timed capture are supporting code; promised fitted models, event adapters, returned-distribution evaluation and
+fit/draw/worker reproduction remain missing. Checkpoints 2–4 are unaccepted.
 
 ### Authorised prospective source route
 
 Historical collection manifests were checked without opening protected outcomes; none belongs to development.
-Existing approved providers remain ESPN/sportsdataverse/NBA Stats. No new provider, historical backfill or eligibility inference
-from realised participants is authorised. Source date alone is not original publication/retrieval evidence.
+Providers remain ESPN/sportsdataverse/NBA Stats; no historical backfill, roster oracle or new provider. Source event dates do not
+prove original information timing.
 
-The owner authorised a new prospective cohort on 30 November. The
-[v2 source contract](analysis/c08_prospective_contract_v2.json) supersedes v1's unavailable population/dates prospectively;
-v1 stays a failed source search. V2 was committed/pushed as e8fa42d before collection. Collect current ET-day metadata, source rosters
-and injury bytes in an exclusive isolated namespace; no schedule/final/current-season loader or production pointer changes.
-Original report publication remains unknown, so injury features stay excluded. Source-only snapshots are not certified forecasts.
+The owner authorised a prospective cohort on 30 November. The [v2 source contract](analysis/c08_prospective_contract_v2.json),
+pushed as e8fa42d before collection, prospectively replaces v1's unavailable population/dates; v1 stays failed. Collect current
+ET-day metadata/rosters/injury bytes in isolated exclusive namespaces. Injury features remain excluded without original publication
+timing. Source snapshots are not certified forecasts; production pointers stay fixed.
 The first 300 registered games have fixed chronological roles: 100 training, 50 selection, 150 evaluation. Only later registered-game
 outcomes may be admitted under v2; prior protected outcomes remain closed. Source support and executable fit/date manifests must
 pass before fitting. Later games are required; this cannot complete C08/C09 today.
@@ -41,6 +39,9 @@ pass before fitting. Later games are required; this cannot complete C08/C09 toda
 The [first genuine source capture](analysis/experiments/20261130_c08_prospective_capture_v2.json) is complete and independently
 audited, including changed-byte/late-time faults. It is source evidence only, with zero outcomes/certified forecasts. Exact first
 training keys are sealed privately; subsequent registrations must audit the full immutable stream, never reset chronological roles.
+The [v3 truth contract](analysis/c08_truth_contract_v3.json) freezes the cumulative index and exact-ID final-response reader before
+outcomes: wait eight hours after tip, require explicit final status, preserve unknown/DNP distinctions and reconcile reconstructed
+seconds/points. Maximum three truth attempts/game, 900 total. Synthetic tests pass; no real truth request has run.
 
 ### Committed comparison if source support is resolved
 
@@ -53,12 +54,10 @@ independent fit/draw/world replay and source-timed C01 ledger capture. Two train
 candidate or evaluation repair. Baselines are training prevalence, shrunk prior10 and all-cohort-active fallback. All share dated
 conditional minutes/noise and fixed event heads. Actual-participant captures are not fair unconditional baselines.
 
-V1 used historical 2023–2026 sources and C07's 159 exposed B1 IDs; its source gate failed. V2 changes only the future evidence
-population/timing, preserving model families and useful-gain/harm limits. All models share supported prospective labelled examples;
-historical individual records may supply prior features, not unequal labelled fit sets. Explicit DNP establishes zero; positive minutes need source
-reconciliation; unknown/conflicting records stay unknown. Preserve omitted positives and unknown forecast mass. No historical
-injury-report features without original timing. Every returned world needs legal eligible fives, clocks/fouls, scoring and minutes.
-Conditioning on at least five players retains exact mass; no top-five repair or invented replacements.
+V2 preserves model families/useful-gain/harm limits. All models share supported prospective labelled examples; historical records
+supply prior features, not unequal labelled fit sets. Explicit DNP means zero; positive participation needs source reconciliation.
+Unknown/conflicting labels remain unknown; omitted positives and unknown forecast mass remain visible. Every returned world needs
+legal eligible fives, clocks/fouls, scoring/minutes and exact conditional probability mass; no invented replacements.
 
 |Checkpoint|Weight|Acceptance|
 |---|---:|---|
@@ -92,8 +91,7 @@ git status --short --branch
 .venv/bin/python scripts/check_docs.py
 ```
 
-Next: implement/test the registered-ID-only post-final truth adapter and cumulative immutable registration index before any
-outcome read. Once these registered games finish, fetch only their authorised final responses, reconcile explicit play/DNP and
-retain unknowns. Continue current-ET-day source captures within v2's limits; do not reset the initial seven training roles. Exact
-fit/date manifests must address simultaneous games and fit completion before each scored origin. Do not rerun completed stages.
-README owns reconstruction/capture commands. Baseline smoke 118/118; C07 tests 8/8; C08 checks 16/16; C01 ledger checks 5/5.
+After v3 commit/push: freeze the first cumulative index, verify the truth reader makes zero pre-tip requests, and commit that
+aggregate readiness receipt. Later collect only registered final responses/current-day snapshots within limits. Preserve initial
+roles; freeze simultaneous-game/fit-completion guards before scoring. README owns commands; never rerun completed namespaces.
+Baseline smoke 118/118; C07 tests 8/8; C08 checks 23/23; C01 ledger checks 5/5.
