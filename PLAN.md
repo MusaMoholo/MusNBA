@@ -18,14 +18,17 @@ only predictions from dated information can establish recoverable skill.
 C02/C03 delivered working possession learners without forecast gains. Their limited/mismatched training packages cannot establish
 an architecture or data ceiling. Stop treating plausible mechanisms and reusable infrastructure as sufficient reasons for another chunk.
 
-C04 recovers dated minute skill; C05 carries calibrated standalone minute skill into improved overall player points on20 known
+C04 recovers dated minute skill; C05 carries calibrated standalone minute skill into improved overall player points on 20 known
 games but fails the high-usage-player harm limit. Neither earns release. MODEL owns all numbers and limits.
 C06's three full-history conditional actor laws fail useful-gain requirements; two nonlinear fits remain budget-bound. The actor
 replacement hypothesis has not explained C05's high-usage harm. Further actor work needs convergence/information parity evidence,
 not another isolated head recipe. C07 coherent selection improves overall player points on 159 known games and clears critical-player harm limits, but no candidate
 clears all team/calibration safety requirements; learned selection lacks decisive benefit over a simple pool. Production stays fixed.
-C08 challenges the actual-participant input boundary through dated participation/full-roster forecasts. First measure supported
-absence/cohort error and supervised learnability; do not presume it explains C07 conditional calibration or rescues its decision.
+C08 challenges the actual-participant boundary, but its source audit cannot support the promised fair whole-roster comparison.
+It remains unfinished at the source checkpoint; MODEL owns support counts. Resolve dated membership/label evidence before fitting.
+The owner authorised a prospective replacement cohort: freeze source timing/chronological roles, capture under approved providers,
+then wait for supported later outcomes. Historical protected outcomes stay excluded; source collection is not forecast improvement.
+C09/C10 remain conditional until C08 is resolved; the owner's request does not turn missing evidence into completed capability.
 
 Follow [AGENTS](AGENTS.md): measured error → admissible signal → credible competing models → end-to-end benefit.
 MODEL owns results and limits; HANDOFF owns the executable contract. Research completion and production qualification remain separate.

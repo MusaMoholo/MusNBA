@@ -88,6 +88,16 @@ make explored games fresh evidence or promote a model. C07 checks weighted playe
 replays. Its source check is `.venv/bin/python -c "from analysis.c07_data import verify; verify()"`; independent final accounting is
 `analysis/c07_audit.py final` (completed evidence refuses overwrite). C08's executable first actions and boundaries live only in HANDOFF.
 
+C08 is an unfinished source checkpoint, with no fitted candidate or new forecast bundle. Its read-only audit is
+`.venv/bin/python analysis/c08_support.py`. Add `--rebuild-output data/derived/experiments/<fresh-name>` for exact source-row
+reconstruction; completed output directories refuse overwrite. The source-timed adapter is
+`analysis/c08_capture.py --request PATH --root data/derived/experiments/<ledger>`;
+requests must include source roster observations, membership evidence and mapped participation probabilities alongside C01 provenance.
+Its temporary synthetic tests are separate from real certified forecasts, currently zero. No current/protected outcomes are read.
+The authorised source-only stream uses `analysis/c08_prospective.py collect --day YYYY-MM-DD` (current ET day only), then
+`analysis/c08_prospective.py audit --folder <private-capture-directory>`. It retains new raw responses separately from production;
+no outcomes or forecasts are created. HANDOFF owns the frozen source period, chronological roles and stopping rules.
+
 For a qualified production/input/generation release:
 
 ```sh

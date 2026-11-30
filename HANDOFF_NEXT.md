@@ -1,81 +1,91 @@
-# Handoff — C08 checkpoint 1 accepted (15%)
+# Handoff — C08 unfinished at source checkpoint (15%)
 
 Updated 30 November 2026. [MODEL](MODEL.md) owns results/limits, [PLAN](PLAN.md) strategy,
-[README](README.md) commands and [AGENTS](AGENTS.md) workflow. User authorised completing C08, then an evidence-led C09,
-then preparing C10; later chunks have no executable recipes yet. Production remains engine-v1.3-r3/report-bands-v1/team-pathway-v1.
-No release, UI change or manual import. Owner port 8766 stays running; review on 8767.
+[README](README.md) commands and [AGENTS](AGENTS.md) workflow. User requested C08 completion, then C09 completion and a C10
+charter. Those later steps remain unfulfilled. Production remains engine-v1.3-r3/report-bands-v1/team-pathway-v1. No release,
+UI change, active job or manual import. Owner 8766 stays running; review on 8767.
 
-## C08 — dated participation and whole-roster minute forecasts
+## C08 — dated participation and whole-roster minutes
 
-Question: can dated participation forecasts improve unconditional player minutes/points and joint team forecasts without the
-realised participant list? Chain: absence/cohort error → prior participation/role signal → calibrated joint roster/minute laws →
-better returned player/team worlds. Plain supervised participation precedes expensive expansion. Oracle headroom is not skill.
+Question: can dated participation forecasts improve unconditional player minutes/points and joint team outcomes without the
+realised participant list? Intended chain: measured absence/cohort error → prior participation/role signal → calibrated joint
+roster/minute laws → better returned event-world forecasts. Neither source reconstruction nor oracle headroom proves improvement.
 
-Checkpoint 1 is accepted: reusable chronological cohort/truth data, independent source/baseline accounting, exact sampler and
-future-label/DNP/cohort faults; baseline smoke 118/118, C07 tests 8/8, C08 tests 7/7. The
-[frozen contract](analysis/c08_contract_v1.json) owns exact recipes, splits, numerical gates, multiplicity and budget.
-The [source audit](analysis/experiments/20261130_c08_source_v1.json) finds 1,781/5,929 unknown cohort labels (30.0%) and 19
-omitted positive players across 159 known games. Source support fails the frozen 5% unknown limit before candidates are fit.
-All team points reconcile; reconstructed regulation minute discrepancy reaches 1.315 minutes and is retained.
-This blocks expansion/release, but the promised three diagnostic laws, all mechanically supported two-game adapters,
-source-timed capture API and independent reproduction remain required. No operational roster or accuracy claim is earned.
+**Source blocker; do not mark C08 complete or advance to C09.** The
+[frozen contract](analysis/c08_contract_v1.json) owns exact recipes, splits, gates, multiplicity and compute.
+[Independent support accounting](analysis/experiments/20261130_c08_source_blocker_v1.json) finds no completely labelled inferred
+roster in the 318 evaluation team-games. Historical complete joint patterns cover only 2,560 player rows, versus 106,454 known
+individual labels. The three promised models cannot receive the agreed common full-history support. MODEL owns the remaining
+source counts. Missing records cannot become DNP labels; current boxes cannot select forecast rosters. The frozen 5% unknown-label
+limit fails before fitting. No candidate fits, event worlds, qualified forecast gains or real certified captures exist.
 
-### Committed capability and comparison
+The accepted 15% delivers a reusable chronological source/cohort cache, source/baseline audit, frozen comparison and meaningful
+future-label/DNP/cohort faults. Exact legal-roster sampling and a source-timed capture adapter are supporting code, not the promised
+modelling capability. Fresh reconstruction matches source rows/missingness, not model/draw/world reproduction. All remaining
+models, adapters, returned-distribution evaluation and fit/draw/worker reproduction are missing; checkpoints 2–4 remain unaccepted.
 
-Deliver a reusable dated cohort dataset with explicit source/label support; three full-history joint participation/minute laws;
-legal event adapters; returned MIN/PTS/player/team proper scoring; independent fit/draw/world reproduction; source-timed
-participation capture through the C01 ledger. Report genuine certified entries separately from synthetic tests (currently zero).
-Reuse A1 participation/cohort helpers, C04 legal minute projection, C05 exact decoder and existing C01/C07 scoring/accounting.
-No UI, new provider, event-head refit, score/shot budgets or unsupported variance change.
+### Authorised prospective source route
 
-- A: shrunk participation-state cells learned from prior explicit play/DNP, followed by common dated conditional minutes.
-- B: nonlinear LightGBM hurdle using the same history and examples, chronological training-only selection and learning curves.
-- C: whole-team analogue participation patterns mapped by forecast role; retains dependence among roster members.
+Inventory checked all 27 retained ESPN collection manifests without opening protected outcomes; none belongs to development.
+Existing approved providers remain ESPN/sportsdataverse/NBA Stats. No new provider, historical backfill or eligibility inference
+from realised participants is authorised. Source date alone is not original publication/retrieval evidence.
 
-All receive identical dated information. Two training-only configurations/family maximum; no replacements or evaluation repairs.
-Common conditional minute/noise law and event heads isolate participation package effects. Baselines: training prevalence,
-shrunk prior10 frequency and no-report all-cohort-active fallback. The actual-participant native capture is not a fair unconditional
-baseline. A/B condition Bernoulli masks exactly on at least five players; C conditions its finite joint law. Score after constraints,
-then distinguish roster inclusion from positive realised event minutes. Keep exact probability semantics and zero unavailable minutes.
+The owner authorised a new prospective cohort on 30 November. The
+[v2 source contract](analysis/c08_prospective_contract_v2.json) supersedes v1's unavailable population/dates prospectively;
+v1 stays a failed source search. Freeze/commit/push before the first new capture. Collect current ET-day metadata, source rosters
+and injury bytes in an exclusive isolated namespace; no schedule/final/current-season loader or production pointer changes.
+Original report publication remains unknown, so injury features stay excluded. Source-only snapshots are not certified forecasts.
+The first 300 registered games have fixed chronological roles: 100 training, 50 selection, 150 evaluation. Only later registered-game
+outcomes may be admitted under v2; prior protected outcomes remain closed. No outcome collector exists yet. Source support and
+executable fit/date manifests must pass before fitting. Later games are required; this cannot complete C08/C09 today.
 
-### Truth, exposure and acceptance
+### Committed comparison if source support is resolved
 
-Use only retained ESPN/sportsdataverse/NBA Stats historical 2023–2026 sources. No protected 2026–27 outcomes or generic current
-loader. Evaluation is C07's exact 159 exposed B1 IDs, with first two wiring and conditional 20-game/final panels. These are development
-hindcasts. Fits end 31 December 2025; selection uses October–November 2025, earlier fit through September. Features/membership
-precede every origin; non-panel post-fit rows may update strictly prior history but never become fitted/scored examples.
+- A: shrunk participation-state cells from prior explicit play/DNP and run/role history.
+- B: nonlinear LightGBM hurdle on identical supported examples, chronological training selection and convergence evidence.
+- C: joint team-pattern analogue law retaining roster dependence, mapped through forecast roles.
 
-Explicit DNP means zero; positive box minutes require reconstructed-second reconciliation. Unknown/unlisted/conflicting records
-stay unknown. Preserve additions, stale members, omitted positives and unknown forecast mass; no target-based exclusions. Prior-box
-membership is a diagnostic, not official eligibility. No historical report features: original publication/retrieval evidence is absent.
-Capture adapter rejects late/unknown evidence; synthetic timing tests do not create operational history.
+Deliver all three full-history laws, all mechanically supported first-two legal event adapters, final player/team proper scoring,
+independent fit/draw/world replay and source-timed C01 ledger capture. Two training-only configurations/family maximum; no replacement
+candidate or evaluation repair. Baselines are training prevalence, shrunk prior10 and all-cohort-active fallback. All share dated
+conditional minutes/noise and fixed event heads. Actual-participant captures are not fair unconditional baselines.
 
-Source support failure forbids expansion. Otherwise participation Brier/log-loss, unconditional minute CRPS, calibration and critical
-players qualify at most two paths before 20 games. Frozen player/team/win/coverage limits then govern final 159 games with six-comparison
-familywise game/week uncertainty; unknown support cannot count as safety. Every mechanically valid model still gets both wiring games.
-Every world needs five distinct eligible players, legal clocks/fouls, scoring identities and 240 team regulation minutes plus overtime.
-Returned laws, including omitted positive players' zero forecast, are scored on common known keys. No automatic production promotion.
+V1 used historical 2023–2026 sources and C07's 159 exposed B1 IDs; its source gate failed. V2 changes only the future evidence
+population/timing, preserving model families and useful-gain/harm limits. All models share supported prospective labelled examples;
+historical individual records may supply prior features, not unequal labelled fit sets. Explicit DNP establishes zero; positive minutes need source
+reconciliation; unknown/conflicting records stay unknown. Preserve omitted positives and unknown forecast mass. No historical
+injury-report features without original timing. Every returned world needs legal eligible fives, clocks/fouls, scoring and minutes.
+Conditioning on at least five players retains exact mass; no top-five repair or invented replacements.
 
 |Checkpoint|Weight|Acceptance|
 |---|---:|---|
-|1. Source population and freeze|15%|Accepted: source/baseline audit, exact contract, source faults; commit/push before fitting.|
-|2. Working participation laws|35%|All three full-history fits, training credibility, constrained participation/minute scoring, all first-two legal adapters and frozen shortlist.|
-|3. End-to-end decision|35%|Qualified paired expansion, otherwise independent bounded-stop accounting; real capture counts separate.|
-|4. Reproduce and deliver|15%|Fresh fits/probabilities/worker replays; independent source/decision audit; separate capability/skill/release conclusions; next concrete 0% charter.|
+|1. Source population and freeze|15%|Accepted and pushed as b348181; source blocker independently reproduced afterward.|
+|2. Working participation laws|35%|Three fairly supported fits, training credibility, constrained probability/minute scores and all two-game adapters; freeze shortlist.|
+|3. End-to-end decision|35%|Qualified 20-game/conditional final comparison, or independently audited bounded stop after promised models/adapters; real captures separate.|
+|4. Reproduce and deliver|15%|Fresh fits/probabilities/worker replay; independent decision; capability/skill/release conclusions; next concrete 0% charter.|
 
-At each checkpoint refresh affected live docs, inspect staged changes, commit/push before dependent work. Accepted progress is
-15/50/85/100%; missing promised deliverables leave C08 unfinished. A negative search remains negative, never major product progress.
-If source profiles cannot support five legitimate players for an adapter, checkpoint the blocker rather than inventing replacements.
-C09 must follow measured evidence; do not use it to rewrite C07/C08 thresholds or call explored games fresh.
+Source support precedes training. If it passes, frozen participation/minute/calibration gates qualify at most two paths for 20 games,
+then player/team/critical/coverage limits govern the frozen evaluation panel with six-comparison game/week uncertainty. No automatic promotion.
+At accepted checkpoints: tests/accounting, lean live docs, staged inspection, commit/push before dependent work. Progress measures
+deliverables; engineering/source audits alone are not major product progress. C09/C10 depend on resolving C08, not renaming it done.
 
-### Compute and exact next actions
+### Compute, retained state and exact next action
 
-Private namespace `data/derived/experiments/c08_dated_participation_v1`; aggregate evidence `analysis/experiments/20261130_c08_*`.
-No jobs active. Source-build log `/private/tmp/c08_data.log`. Ten heavy threads total, BLAS/Arrow 1. Maximum 606,000 new event worlds,
-including attempts, controls, finalists and replay; source failure makes a much smaller bounded run appropriate. One chronological
-build, frozen fits and one fresh final repeat. Completed evidence refuses overwrite. No production rebuild/nightly authorised.
+Private cache `data/derived/experiments/c08_dated_participation_v1`; fresh source reconstruction
+`data/derived/experiments/c08_source_reconstruction_v1`; aggregate receipts `analysis/experiments/20261130_c08_*`.
+Logs `/private/tmp/c08_data.log` and `/private/tmp/c08_source_reconstruction.log`; both complete, no running session.
+Ten heavy threads maximum, BLAS/Arrow 1; event-world ceiling 606,000 including attempts/replays, currently zero used.
+Prospective sources: `data/raw/espn/c08_prospective_v2/<unique-UTC-start>`; at most 150 invocations/300 registered games, ending
+31 March 2027. One initial collection is the next action, after this source-freeze commit/push. No production rebuild/nightly.
+Preserve completed evidence; no output overwrite.
 
-After checkpoint-1 commit/push: implement/freeze both configurations and fit all three laws, score constrained participation/minutes
-on the exact panel, generate all three first-two adapters even after source failure, then audit the bounded stop. Run targeted C08
-checks and docs checks. Reproduce fresh fits/draws and first-game worker replay for every family before closure. HANDOFF must then
-be replaced with a concrete C09 0% charter chosen from these findings before C09 work starts.
+```sh
+git status --short --branch
+.venv/bin/python analysis/c08_support.py
+.venv/bin/python -m unittest discover -s tests -p 'test_c08_*.py'
+.venv/bin/python scripts/check_docs.py
+```
+
+Next after commit/push: `.venv/bin/python analysis/c08_prospective.py collect --day 2026-11-30`, then independently audit retained
+bytes/times/roster mappings and commit its aggregate receipt. Do not rerun exclusive historical preparation/audit stages.
+README owns reconstruction/capture commands. Baseline smoke 118/118; C07 tests 8/8; current C08 checks 16/16.

@@ -2,6 +2,9 @@
 import argparse
 import json
 from pathlib import Path
+import sys
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT))
 from analysis import c01_ledger as ledger
 from analysis.c01_core import ContractError
 
@@ -14,12 +17,13 @@ def capture(root, request):
     forecast=json.loads(Path(request['forecast']['path']).read_bytes())
     roster=source.get('roster')
     if not roster or not source.get('membership_evidence'):raise ContractError('missing source-supported roster')
-    if any(ledger.timestamp(r.get('observed_at'))>=tip for r in roster):raise ContractError('late roster observation')
+    as_of=ledger.timestamp(request['inputs'].get('as_of'))
+    if any(not ledger.timestamp(r.get('observed_at'))<=as_of<tip for r in roster):raise ContractError('late roster observation')
     keys=[(r['team'],r['player']) for r in roster]
-    if len(set(keys))!=len(keys):raise ContractError('duplicate source roster')
+    if len(set(keys))!=len(keys) or len({p for _,p in keys})!=len(keys):raise ContractError('duplicate source roster')
     probabilities=forecast.get('participation')
     if not isinstance(probabilities,list) or {(r['team'],r['player']) for r in probabilities}!=set(keys):raise ContractError('forecast roster mapping')
-    if len(probabilities)!=len(keys) or any(not 0<=r['p_play']<=1 for r in probabilities):raise ContractError('invalid play probability')
+    if len(probabilities)!=len(keys) or any(not isinstance(r.get('p_play'),(int,float)) or not 0<=r['p_play']<=1 for r in probabilities):raise ContractError('invalid play probability')
     return ledger.capture(root,request)
 
 if __name__=='__main__':

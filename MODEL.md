@@ -197,3 +197,10 @@ coherent expert selection and weighted validation, with conditional player skill
 
 Older B1 role/shot/rotation diagnostics and B2 season comparisons remain immutable evidence under `analysis/experiments/`.
 They impose no executable work. The inherited app/runtime remains operational; selected replays illustrate mechanics, not probabilities.
+
+C08 is unfinished at its source checkpoint: [independent support accounting](analysis/experiments/20261130_c08_source_blocker_v1.json)
+retains 1,781 unknown labels among 5,929 inferred-roster player-games (30.0%, frozen maximum 5%) and 19 omitted positive players
+on 159 exposed games. None of 318 evaluation team-games has a fully labelled inferred roster. Only 182 historical team-games
+(2,560 player rows) support complete joint patterns, versus 106,454 individually labelled training rows. All 27 retained collection
+manifests postdate development. Fresh reconstruction matches 148,269 cohort rows and missingness exactly. No candidate was fitted,
+no new event worlds generated, no accuracy gain established and no release earned. Unknown membership versus absence remains unresolved.

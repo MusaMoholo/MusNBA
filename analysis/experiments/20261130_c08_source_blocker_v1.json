@@ -1,0 +1,248 @@
+{
+  "common_training_support": {
+    "fit_through_September": {
+      "candidate_team_games": 7290,
+      "complete_team_games": 142,
+      "complete_player_rows": 2000,
+      "known_individual_rows": 94091,
+      "all_candidate_rows": 126607
+    },
+    "selection_October_November": {
+      "candidate_team_games": 568,
+      "complete_team_games": 38,
+      "complete_player_rows": 530,
+      "known_individual_rows": 7303,
+      "all_candidate_rows": 8955
+    },
+    "final_fit_through_December": {
+      "candidate_team_games": 8252,
+      "complete_team_games": 182,
+      "complete_player_rows": 2560,
+      "known_individual_rows": 106454,
+      "all_candidate_rows": 142340
+    },
+    "evaluation_159": {
+      "candidate_team_games": 318,
+      "complete_team_games": 0,
+      "complete_player_rows": 0,
+      "known_individual_rows": 4148,
+      "all_candidate_rows": 5929
+    }
+  },
+  "collection_manifests": [
+    {
+      "path": "data/raw/espn/runs/20261119T145907Z/report.json",
+      "sha256": "0e4917904aa291d0f9e0a8faf731edb05270fda1f33e94583ef729f003cffea2",
+      "slate_date": "2026-11-19",
+      "started": "20261119T145907Z",
+      "finished": "20261119T150147Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261119T235714Z/report.json",
+      "sha256": "3020a4f1bd86c99f44849ae2047f870adf013bb2601135f63c17c351dd4090ca",
+      "slate_date": "2026-11-19",
+      "started": "20261119T235714Z",
+      "finished": "20261119T235737Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261120T092255Z/report.json",
+      "sha256": "5fbdaacb6b374c7d1abc087d48e8628896197618c477c044dde53b947834ad47",
+      "slate_date": "2026-11-20",
+      "started": "20261120T092255Z",
+      "finished": "20261120T092320Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261120T163017Z/report.json",
+      "sha256": "c7cc71f82b4a398d059def47a90e4959ef46979d8c69a23506937b00fab9c889",
+      "slate_date": "2026-11-20",
+      "started": "20261120T163017Z",
+      "finished": "20261120T163039Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261121T225637Z/report.json",
+      "sha256": "c7896b891dc0787c1397cd2832b295adcc19591a775dda50816053a80bf17945",
+      "slate_date": "2026-11-21",
+      "started": "20261121T225637Z",
+      "finished": "20261121T225704Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261122T115324Z/report.json",
+      "sha256": "274a0b7c5c8f96cb092436c834458206173c49b3c82dc3b6b10da9b055f944dc",
+      "slate_date": "2026-11-22",
+      "started": "20261122T115324Z",
+      "finished": "20261122T115350Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261122T164220Z/report.json",
+      "sha256": "726db00153884330fe5d890f15e8ce6901f2a158f488ece50df7e388e7f02a0d",
+      "slate_date": "2026-11-22",
+      "started": "20261122T164220Z",
+      "finished": "20261122T164242Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261123T013025Z/report.json",
+      "sha256": "bc44d7aba060dd96c5cb49b6aa84003fde02e409f61d483aa3423a10b5f6165f",
+      "slate_date": "2026-11-22",
+      "started": "20261123T013025Z",
+      "finished": "20261123T013048Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261123T060338Z/report.json",
+      "sha256": "0b0f1499c415869c9303c3e5fae065bb8ac2c8affe50432319cd6a19eea85d4d",
+      "slate_date": "2026-11-23",
+      "started": "20261123T060338Z",
+      "finished": "20261123T060403Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261123T133338Z/report.json",
+      "sha256": "c3d211367848197ed51f3026caedfd4717230335dc0c1fcb1c7ed21c5cfed2be",
+      "slate_date": "2026-11-23",
+      "started": "20261123T133338Z",
+      "finished": "20261123T133401Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261123T161604Z/report.json",
+      "sha256": "0659906cfdbddcd34f3361b7d3194e521f94a4d29969220a42f0c8d7a0516823",
+      "slate_date": "2026-11-23",
+      "started": "20261123T161604Z",
+      "finished": "20261123T161630Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261123T174212Z/report.json",
+      "sha256": "5a0692822bb9c8c65586bcc24a8b71034431cee67d53fcea8d0cc542e91e80fd",
+      "slate_date": "2026-11-23",
+      "started": "20261123T174212Z",
+      "finished": "20261123T174235Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261123T212859Z/report.json",
+      "sha256": "1d129d0eab93ea6c7463bea4fbe7372fc2389b940a01869cccaff75dceeab035",
+      "slate_date": "2026-11-23",
+      "started": "20261123T212859Z",
+      "finished": "20261123T212923Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261123T224442Z/report.json",
+      "sha256": "79a67bd446bf278aac4a6ef769e70a18f0a748cf33d01bd7ccfc0029b7ea8c10",
+      "slate_date": "2026-11-23",
+      "started": "20261123T224442Z",
+      "finished": "20261123T224505Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261123T235137Z/report.json",
+      "sha256": "c4833d983c60e8f464d54ba57aaddeb916d686116b3d7d8535d2dfda90e2b93e",
+      "slate_date": "2026-11-23",
+      "started": "20261123T235137Z",
+      "finished": "20261123T235200Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261124T001830Z/report.json",
+      "sha256": "70915ce5e76b11778de6c1c260868949f111d96c145b8f4c92a7dabc14d8c72a",
+      "slate_date": "2026-11-23",
+      "started": "20261124T001830Z",
+      "finished": "20261124T001858Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261124T063949Z/report.json",
+      "sha256": "0767523af1533fc047a4f26f45c1b97e98c0f5a9862a646c4b7895d13cfb27aa",
+      "slate_date": "2026-11-24",
+      "started": "20261124T063949Z",
+      "finished": "20261124T064015Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261124T064548Z/report.json",
+      "sha256": "2a033391949de2aa823873b2b66dccd0f53f37153aff6db793ef1b2cf16396c4",
+      "slate_date": "2026-11-24",
+      "started": "20261124T064548Z",
+      "finished": "20261124T064611Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261124T071004Z/report.json",
+      "sha256": "2fafe8a6dff71df673bc27ec9704590b217e507fbaefa0a21f5557d37df3f0f9",
+      "slate_date": "2026-11-24",
+      "started": "20261124T071004Z",
+      "finished": "20261124T071027Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261124T073232Z/report.json",
+      "sha256": "b6c17fb7ee6c5a388b7c2427eea201df9dac3a01188031ffd64b2749315f8ae7",
+      "slate_date": "2026-11-24",
+      "started": "20261124T073232Z",
+      "finished": "20261124T073255Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261124T105615Z/report.json",
+      "sha256": "ae28cb34b83bb3d7d5b3ed478a25667f8d4e2217a6f661ad60defa670add654e",
+      "slate_date": "2026-11-24",
+      "started": "20261124T105615Z",
+      "finished": "20261124T105649Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261124T110421Z/report.json",
+      "sha256": "165171d30d8badcef8c075f264eb6948bce9654b381f0f4dfedba201626a0c73",
+      "slate_date": "2026-11-24",
+      "started": "20261124T110421Z",
+      "finished": "20261124T110456Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261124T112530Z/report.json",
+      "sha256": "b4b8ec92256a80133720ab0490783fdd79c80b073dcdbbcacf9158708978ad74",
+      "slate_date": "2026-11-24",
+      "started": "20261124T112530Z",
+      "finished": "20261124T112552Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261124T152542Z/report.json",
+      "sha256": "95bedbc3baaa60620622fd4a60814c3ab31e7db92fc0e37148ba5807bb1ae088",
+      "slate_date": "2026-11-24",
+      "started": "20261124T152542Z",
+      "finished": "20261124T152609Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261124T161812Z/report.json",
+      "sha256": "1ad9cd9fbfe1fc8b200d092dd1ab0d364d8ce78de5a376787ba8eee48e91965f",
+      "slate_date": "2026-11-24",
+      "started": "20261124T161812Z",
+      "finished": "20261124T161841Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261125T130543Z/report.json",
+      "sha256": "967305a99840778aeb48d649d4d2cab60fe1c17f044d9d1a5d94e45bce0341aa",
+      "slate_date": "2026-11-25",
+      "started": "20261125T130543Z",
+      "finished": "20261125T130607Z"
+    },
+    {
+      "path": "data/raw/espn/runs/20261125T131515Z/report.json",
+      "sha256": "99db680941f09a6c07e1a5eec35f62a333bb74d3740ccc79fd97ddc18f3c71d5",
+      "slate_date": "2026-11-25",
+      "started": "20261125T131515Z",
+      "finished": "20261125T131541Z"
+    }
+  ],
+  "development_collection_manifests": [],
+  "protected_outcomes_opened": false,
+  "omitted_keys_independently_reconciled": 2526,
+  "unknown_labels_independently_retained": 1781,
+  "evaluation_unknown_fraction": 0.30038792376454715,
+  "source_gate_passed": false,
+  "source_gate_limit": 0.05,
+  "candidate_fits": 0,
+  "new_event_worlds": 0,
+  "certified_real_forecasts": 0,
+  "status": "C08 unfinished at source checkpoint: no claim of promised model/adapter capability or forecast gain",
+  "missing_deliverables": [
+    "three fairly supported fitted participation/minute laws",
+    "two-game legal event adapters for all families",
+    "returned-distribution evaluation",
+    "fresh fit/draw/worker reproduction"
+  ],
+  "contract_sha256": "5b1ddb30dfadfffdeee15cdef9070131f7d7c3d4e05bdd2e9bf521dfa8ad3b7c",
+  "data_manifest_sha256": "fcdfc5f97a2fb602bb7789af46279d7644f4fb70fb7923155cca34a9722b20d5",
+  "fresh_source_reconstruction": {
+    "rows": 148269,
+    "omitted_rows": 2526,
+    "all_values_and_missingness_exact": true,
+    "scope": "source rows only; no fit/draw/world reproduction claim"
+  }
+}
