@@ -94,7 +94,8 @@ below the frozen −0.005 useful gain; no qualifier, so 20/200-game expansion is
 Checkpoints 2–3 accepted at 85% deliverables: all three adapters work on both games, with 6,000 new legal worlds.
 The [independent stop audit](analysis/experiments/20261130_c10_decision_audit_v1.json) verifies 3,270 scalar/half and 30 joint scores,
 rejects a broken score identity, and reports returned player/team/critical distributions. No complete-game accuracy claim follows.
-Checkpoint 2 is committed/pushed as `2dd1d6b`. After checkpoint 3 is committed/pushed, use README thread caps and run:
+Checkpoints 2/3 committed/pushed as `2dd1d6b`/`faa3954`. Reproduction is active in terminal session `33767`,
+log `/tmp/c10_reproduction.log`; do not relaunch. Invocation, with README thread caps:
 
 ```sh
 .venv/bin/python -u analysis/c10_reproduce.py --output data/derived/experiments/c10_reproduction_v1 > /tmp/c10_reproduction.log 2>&1
