@@ -21,10 +21,23 @@ def replay(task):
                 if not same:raise ContractError('C10 independent worker worlds differ')
     result={'game_id':gid,'arm':arm,'all_arrays_exact':True,'new_worlds':new,'seconds':times};create_json(folder/'receipt.json',result);return result
 
-def run(output,resume=False):
+def receipt_path(receipt):
+    if receipt is None:return None
+    receipt=Path(receipt).resolve()
+    if not receipt.is_relative_to(ROOT/'analysis/experiments') or receipt.suffix!='.json':raise ContractError('aggregate receipt requires a new JSON under analysis/experiments')
+    if receipt.exists():raise FileExistsError(receipt)
+    return receipt
+
+def save_result(output,result,receipt=None):
+    receipt=receipt_path(receipt)
+    create_json(Path(output)/'reproduction.json',result)
+    if receipt is not None:create_json(receipt,result)
+
+def run(output,resume=False,receipt=None):
     start=time.monotonic();output=Path(output).resolve()
     if not output.is_relative_to(ROOT/'data'):raise ContractError('private C10 reproduction output required')
     if (output/'reproduction.json').exists():raise FileExistsError('completed C10 reproduction refuses overwrite')
+    receipt=receipt_path(receipt)
     output.mkdir(parents=True,exist_ok=resume);data.verify();signature={'generation':rollout.signature(),'driver':sha256_file(Path(__file__))};plan=output/'plan.json'
     if read(data.WORK/'wiring.json')['signature']!=signature['generation']:raise ContractError('completed C10 generation sources changed before reproduction')
     if plan.exists():
@@ -63,7 +76,7 @@ def run(output,resume=False):
             r=future.result();replays.append(r);print('C10 worker replay exact',r['arm'],len(replays),'/4',flush=True)
     audit=read(data.WORK/'decision_audit.json');new=audit['returned_world_accounting']['new_worlds_checked']+audit['failed_world_attempt_ceiling']+sum(r['new_worlds'] for r in replays);fit_seconds=audit['initial_fit_seconds']+audit['baseline_fit_wall_upper_seconds']+baseline_seconds+sum(v['seconds'] for v in fits.values());budget=read(data.CONTRACT)['budget']
     if new>budget['new_event_worlds'] or fit_seconds>budget['fit_wall_seconds']:raise ContractError('C10 compute budget exceeded')
-    result={'fresh_selection_refits':fits,'baseline_independent_count_refit_exact':True,'baseline_refit_seconds':baseline_seconds,'probability_vectors_exact':probability_rows,'independent_worker_replays':sorted(replays,key=lambda r:r['arm']),'total_new_worlds':new,'total_fit_wall_upper_seconds':fit_seconds,'seconds_this_invocation':time.monotonic()-start,'production_changed':False};create_json(output/'reproduction.json',result);create_json(ROOT/'analysis/experiments/20261130_c10_reproduction_v1.json',result);print(result,flush=True);return result
+    result={'fresh_selection_refits':fits,'baseline_independent_count_refit_exact':True,'baseline_refit_seconds':baseline_seconds,'probability_vectors_exact':probability_rows,'independent_worker_replays':sorted(replays,key=lambda r:r['arm']),'total_new_worlds':new,'total_fit_wall_upper_seconds':fit_seconds,'seconds_this_invocation':time.monotonic()-start,'production_changed':False};save_result(output,result,receipt);print(result,flush=True);return result
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--output',type=Path,required=True);p.add_argument('--resume',action='store_true');a=p.parse_args();run(a.output,a.resume)
+    p=argparse.ArgumentParser();p.add_argument('--output',type=Path,required=True);p.add_argument('--resume',action='store_true');p.add_argument('--receipt',type=Path,help='optional new aggregate JSON; default private output only');a=p.parse_args();run(a.output,a.resume,a.receipt)

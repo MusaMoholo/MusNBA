@@ -1,0 +1,67 @@
+{
+  "fresh_selection_refits": {
+    "A": {
+      "selection_and_learning_curves_exact": true,
+      "model_files_exact": true,
+      "seconds": 1469.201655207995
+    },
+    "B": {
+      "selection_and_learning_curves_exact": true,
+      "model_files_exact": true,
+      "seconds": 318.6105874999994
+    },
+    "C": {
+      "selection_and_learning_curves_exact": true,
+      "model_files_exact": true,
+      "seconds": 9674.894300959
+    }
+  },
+  "baseline_independent_count_refit_exact": true,
+  "baseline_refit_seconds": 1.437529666996852,
+  "probability_vectors_exact": 189136,
+  "independent_worker_replays": [
+    {
+      "game_id": "401810330",
+      "arm": "A",
+      "all_arrays_exact": true,
+      "new_worlds": 1000,
+      "seconds": {
+        "control": null,
+        "A": 383.2393789169946
+      }
+    },
+    {
+      "game_id": "401810330",
+      "arm": "B",
+      "all_arrays_exact": true,
+      "new_worlds": 1000,
+      "seconds": {
+        "control": null,
+        "B": 31.83711595799832
+      }
+    },
+    {
+      "game_id": "401810330",
+      "arm": "C",
+      "all_arrays_exact": true,
+      "new_worlds": 1000,
+      "seconds": {
+        "control": null,
+        "C": 1101.9058952499981
+      }
+    },
+    {
+      "game_id": "401810330",
+      "arm": "control",
+      "all_arrays_exact": true,
+      "new_worlds": 1000,
+      "seconds": {
+        "control": 57.27159033300268
+      }
+    }
+  ],
+  "total_new_worlds": 10000,
+  "total_fit_wall_upper_seconds": 22950.32258248967,
+  "seconds_this_invocation": 12908.488586625004,
+  "production_changed": false
+}

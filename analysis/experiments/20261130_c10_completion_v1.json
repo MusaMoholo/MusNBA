@@ -1,0 +1,90 @@
+{
+  "chunk": "C10",
+  "completed_at_utc": "2026-12-01T00:04:45.880023+00:00",
+  "accepted_deliverables_percent": 100,
+  "checkpoints": [
+    {
+      "id": 1,
+      "weight": 15,
+      "commit": "954c53c"
+    },
+    {
+      "id": 2,
+      "weight": 35,
+      "commit": "2dd1d6b"
+    },
+    {
+      "id": 3,
+      "weight": 35,
+      "commit": "faa3954"
+    },
+    {
+      "id": 4,
+      "weight": 15,
+      "accepted": true
+    }
+  ],
+  "forecast_effect": "Small separate-head observed-choice gain misses the frozen useful threshold; no expanded complete-game experiment, qualifying joint forecast gain or release. Completed bounded search.",
+  "model_release": "engine-v1.3-r3/report-bands-v1/team-pathway-v1 unchanged; no publication or manual import",
+  "capability": [
+    "uncapped chronological common-history 43-choice dataset",
+    "three converged full-history separate/coupled models and trained profile baseline",
+    "all three legal event/who/what adapters on two games",
+    "returned player/team/critical/joint scoring and frozen expansion gates",
+    "independent source/probability/convergence/scalar/joint accounting and deliberate faults",
+    "fresh selections/refits, complete curves/files, 189136 probability vectors and four independent worker replays"
+  ],
+  "skill_change": {
+    "best_family": "A",
+    "native_nll_nats_per_choice": 3.1947189571664776,
+    "best_nll_nats_per_choice": 3.190947203698995,
+    "native_change_nats_per_choice": -0.003771753467482845,
+    "ci95_game": [
+      -0.005421610897317226,
+      -0.002118470377337729
+    ],
+    "ci95_calendar_week": [
+      -0.005359784051383825,
+      -0.0021044486989369618
+    ],
+    "required_point_change": -0.005,
+    "qualifying_complete_game_gain": false
+  },
+  "total_new_worlds": 10000,
+  "total_fit_wall_upper_seconds": 22950.32258248967,
+  "independent_closure_checks": {
+    "fit_sources_curves_files_and_counts_match": true,
+    "all_replay_receipts_checked": true,
+    "all_original_world_hashes_match": true,
+    "budget_recomputed": true,
+    "forbidden_expansion_absent": true
+  },
+  "limitations": [
+    "200 exposed known-participant development games; neither fresh confirmation nor availability/operational skill",
+    "A true useful gain remains statistically possible, but the frozen point gate fails",
+    "Common within-slate information/history; unequal capacities and compute; original native package is broader",
+    "Two-game wiring verifies integration and arithmetic, not complete-game accuracy"
+  ],
+  "next_discriminator": "C11 legal rotation processes versus the learned-minute/exact-decoder comparator, testing retained minute/player skill and joint team benefit",
+  "evidence": {
+    "20261130_c10_convergence_fault_v1.json": "dd33bc709c3c07be904ebe699bf86e586f20b0c64f70fb8f5e5a7d858cb6db4e",
+    "20261130_c10_decision_audit_v1.json": "ac203afb1918bd542012511068fe4c8eb80ac2a0ef0909fb1ba0b9b11cf51ebb",
+    "20261130_c10_events_v1.json": "a76640a5424e7bf838feebd4291372fc7b30443a2a9bb571079c586094661fbd",
+    "20261130_c10_fits_v1.json": "4b7d354eb5fb936cc7e15a336b1095ae844db2ac78004da8d4a260625976e0e0",
+    "20261130_c10_input_support_v1.json": "c9ffbe141dd9e503a083b383da7664b98086b9cac37aab332f0977552c28d4f8",
+    "20261130_c10_native_phase_v1.json": "88ad9f88b0513ab8ad3d00cc43aa360cfefd5e6ce10e2e198d6194e745986c5a",
+    "20261130_c10_reproduction_v1.json": "8d5c5dc2cbd140b3d47e673c488dea13a3555a048e4e7f9fc56721ecb120b9c2",
+    "20261130_c10_score_audit_v1.json": "7c9a67461891f126829fad024e3ee499860edbb09c9762f2514fdd09d2a0f8a3",
+    "20261130_c10_source_audit_v1.json": "cd37dbbdac5dfe76fcec305bbf987e27e31e4b61e43f92bc617f25b6d303ad8d",
+    "20261130_c10_source_v1.json": "a8c57d7fb47655ac44513ef392415e7fa2b0a06ebfa20505eda344bff0c94fb2",
+    "20261130_c10_wiring_v1.json": "3ef28a66216f399741a4bf3512abb5cac1a127ca82641333653020cd02ddd59d"
+  },
+  "contract_sha256": "c12d4337c4eb90315c34bd20b35421bfb9cf325e4e5abc72c180a809f347c7ca",
+  "audit_code_sha256": {
+    "c10_audit.py": "267c119549cfe4e966a482c00ee662302c60bd89382d1ca22aeb8c85ca675a7f",
+    "c10_delivered.py": "ddac4148c144e64ca94bf7d8363c1f8dea9885db7451f4b30f4a8bd3a9f34b47",
+    "c10_reproduce.py": "f7c18dc0e9d06fd0fd3d050253a5c816f34105a4457cd8d02d03096cbf9c3d93"
+  },
+  "production_changed": false,
+  "manual_import_required": false
+}

@@ -1,110 +1,93 @@
-# Handoff — C10 at 85%; C09 closed, C08 awaiting evidence
+# Handoff — C11 at 0%; C09/C10 closed, C08 unfinished
 
-Updated 30 November 2026. Owner authorised completing C09 then C10 and preparing C11. This is the sole executable charter.
-[MODEL](MODEL.md) owns results/contracts, [PLAN](PLAN.md) strategy, [README](README.md) commands, [AGENTS](AGENTS.md) workflow.
-C09 is a completed negative search: no forecast gain or release. Production remains engine-v1.3-r3/report-bands-v1/team-pathway-v1.
-No app publication/import; owner 8766 stays running. C08 is independent and unfinished.
+This is the sole executable charter.
+[MODEL](MODEL.md) owns evidence/results, [PLAN](PLAN.md) strategy, [README](README.md) commands, [AGENTS](AGENTS.md) workflow.
+C09 earns no useful shooting gain; C10 earns small observed-choice skill but misses its expansion gate. Neither earns a release.
+Production remains engine-v1.3-r3/report-bands-v1/team-pathway-v1. No app publication/import; owner 8766 stays running.
 
-## C10 — full-history challenge to separate possession decisions
+## C11 — learn the legal rotation process
 
-**85% accepted.** Question: can a shared legal probability law over shooter/action and actorless events improve player scoring AND
-joint team forecasts, against a strong newly trained separate-head comparator on the same full supported history?
+**0% accepted.** Can learned substitution/stint processes retain predictable minute skill while improving player AND team scoring
+distributions after legal game generation?
 
-- Measured error: C01's realised-minute-and-attempt diagnostic removes 1.392 points of player scoring distribution error, but that
-  oracle is not deployable skill. C06 actor-only and C09 conversion-only studies do not earn useful gains. C03's joint search lost
-  with capped history and training; it does not settle shared versus separate learning. Test this architecture confound directly.
-- Admissible signal: dated usage/shot/turnover/foul profiles, teammate/opponent team style, current five and pre-choice game state.
-  Existing signals may already be exhausted by native; establish incremental chronological choice skill before large rollouts.
-- Intended benefit: improve who gets which opportunities while keeping legal play-by-play, player sums and team scores coherent.
-  Capability delivery alone is not major product progress. No improvement is guaranteed.
+- **Measured error:** C05 learns materially better minute distributions; C07 translates some skill into player points but fails team/calibration
+  qualification. MODEL owns sizes, changes and uncertainty. C05's decoder does not model realistic substitution timing; that omission alone proves no accuracy defect.
+  C10 gives no useful sharing advantage; further local head tuning stays provisional.
+- **Admissible signal:** prior player/team rotation histories, roles, current five/bench, elapsed stint/rest, period/clock, margin and accumulated
+  fouls, read strictly before the substitution decision. These exist in retained plays and generated state; no tracking or future stint length.
+- **Intended benefit:** learn when players enter/leave so minutes and shared scoring opportunities develop together. Existing minute skill is
+  recoverable evidence, not proof this mechanism will retain it. No major accuracy gain is promised without returned-law results.
 
-### Committed capability and frozen slate
+### Committed capability and competing MVPs
 
-Deliver an uncapped chronological 43-choice dataset, three trained working MVPs, legal event/who/what adapters, returned player/team
-and critical-player distribution scoring, and fresh selection/refit/probability/worker reproduction. Reuse C03's supported labels,
-causal feature reader and decoder, C06's uncapped history and convergence work, C09's paired scoring/audits where appropriate.
-All forty player/action alternatives and three actorless outcomes exist before sampling. No truth-conditioned input or mask.
+Deliver an audited chronological transition/timing dataset, three working full-history rotation laws, legal adapters, final minute/player/team/
+critical-player distribution scoring, and fresh fit/probability/worker reproduction. Reuse the existing source, scoring and Rule3 infrastructure.
 
-- **A — strong factorised trees:** independent 4-event, conditional 5-actor and conditional 8-action models; their product is the
-  comparator joint law. Conditional actor loss respects the five-player denominator.
-- **B — coupled additive law:** one globally normalised 43-choice model with shared player/action parameters, context/action and
-  usage/context interactions, and explicit actorless scores. Regularised converged multinomial likelihood.
-- **C — coupled nonlinear law:** one shared boosted scorer over five player rows plus an actorless row, with eight output channels;
-  the 43 admissible scores share global normalisation and training gradients. Structural padding never becomes an outcome.
+1. **Hierarchical semi-Markov hazards:** shrunk stay/leave/enter probabilities using stint/rest and prior roles; an explicit legal-set normalisation.
+2. **Boosted competing risks:** learned state-dependent exit and replacement choices with a proper legal transition/timing law.
+3. **Team-template mixture:** prior-game joint rotation patterns with learned stochastic phase/stint variation and a supported backoff for roster changes.
 
-One fixed capacity/regularisation configuration per family; chronological early stopping is allowed. Freeze exact transforms,
-capacities, labels, hashes and baseline formulas before fits. Trees get up to 4,000 rounds/patience 100 and full learning curves;
-linear gets up to 600 iterations and gradient evidence. A capped fit remains unresolved. No smaller-history speed advantage.
-Native remains the unchanged original-package control; within-slate architectural comparisons use identical supported inputs.
-Include a trained shrunk event/profile-action baseline. B/C versus A determines shared-learning attribution, separate from native gains.
+Include a trained profile-hazard baseline, the C05 learned-minute/exact-decoder comparator and native/compatible controls. All new families use the same supported
+history/information, including a strong newly fitted comparator; record unequal capacities and compute. At most two training-only configurations
+per family, then at most two finalists. Freeze exact labels, features, recipes, convergence/selection rules and multiplicity before candidate outcomes.
+The decisive mechanism contrast is new rotations versus learned-minute decoding. Do not invent incumbent transition probabilities.
 
-Only event/who/what may change. Keep participation, minute/rotation policy, clock, location, conversion, FT and remaining heads fixed.
-Legal altered events can change realised fouls, substitutions, rebounds and overtime. Validate the final returned distribution.
-No C08 outcomes, current-season loader, new provider, tracking, market fitting, aggregate targets or score offsets/clamps.
+Only the rotation process changes. Precommit each comparator’s opening-five treatment and audit its contribution; keep event/actor/conversion/clock heads and profiles fixed. Substitutions occur
+at explicitly supported legal windows; mandatory foul/Rule3 handling remains authoritative. Score the final returned law after all constraints/OT.
+No scoring/shot quotas, final-score corrections, market fitting, variance inflation or production changes.
 
-### Evidence and gates
+### Evidence, acceptance and failure route
 
-Use retained 2023–2026 history from 1 December 2022; train through September 2025, select October–November, final refit through
-31 December. Use the same 200 exposed B1 development games sorted by ET date/game ID: first two wiring, conditional first 20 short,
-conditional full 200. These remain known-participant development, never fresh confirmation or availability validation.
-Audit source support, current-five mapping and elapsed-time feature phase before fitting; source missingness stays explicit.
+Use retained history from December 2022 through December 2025: train through September, select October–November, refit through December 31.
+Audit simultaneous-clock ordering, pre-window state, censoring, inferred fives and source seconds independently. Freeze source-only exclusions
+and common support before predictions. Missingness stays explicit; actual participants define conditional diagnosis, never availability skill.
 
-The [frozen contract](analysis/c10_contract_v1.json) owns exact recipes, eight contrasts and numerical safety/support limits.
-Use 10,000 paired game/week resamples and equal-game sensitivity. Component expansion needs 0.005 nats/choice lower joint log loss
-than native AND profile baseline, familywise upper changes below zero, credible convergence and all event/critical/context harms
-passing. Lower scores are better. Deliver all three two-game adapters regardless of component loss; at most two qualifiers expand.
+Use only the same exposed B1 development population, ordered ET date/game ID: first two mandatory wiring, conditional first 20, conditional
+full eligible panel. No C08/current-season/protected outcomes; old games never become fresh confirmation. Freeze exact IDs at checkpoint 1.
 
-The 20-game/200-game player AND team points CRPS gain requirements are 0.5%/1%, against native and compatible control. Both simulation
-halves must improve; all practical critical-player, joint and coverage harms must pass (point estimates at 20; confidence bounds and
-support at 200). CRPS is distribution error in points, lower better. Report bias, 50/80/95% coverage and opportunity calibration.
-Insufficient precision stays unresolved. No automatic production promotion.
+The supervised expansion screen needs at least 0.005 nats/window lower transition log loss and 1% lower timing CRPS than the profile baseline,
+with familywise game/week bounds below zero. A capped fit stays unresolved; freeze numerical convergence/calibration limits before fitting. Timing CRPS is distribution error in seconds; lower is better.
+Use 10,000 paired game/week resamples, twelve-contrast simultaneous limits and equal-game sensitivity; retain all attempts/comparisons.
+Deliver every two-game adapter even after a screen loss. Never infer a rotation defect from oracle headroom alone.
 
-### Four modular checkpoints
+Against native AND compatible control, 20/full-panel qualification requires player AND team points CRPS gains of 0.5%/1%, both halves improving; full-panel minute CRPS
+must improve 3%. Full-panel benefit bounds must exclude zero. Practical harm limits: player REB/AST +0.05, 3PM +0.02; total/margin/energy +0.15;
+win Brier +0.01; critical-player MIN/PTS/3PM +2% (dated usage ≥0.25); 80% coverage-distance +3 percentage points for MIN/PTS/team points/total/margin. Use point limits at
+20 and simultaneous upper limits at full support: at least 100 games, 200 critical rows across 30 games. Against learned-minute decoding, require team points CRPS improvement of 0.5% and player points harm ≤0.05; full-panel bounds must support both. Report bias and 50/80/95% coverage.
+Freeze implementation/precision/support details in a versioned contract before outcomes; no retrospective C05/C07/C10 rescue.
+
+If source timing/support is inadequate, stop before fits and record the blocker; promised missing models leave the chunk unfinished.
+If candidates lose, complete mandatory wiring, independent stop accounting and reproduction. Distinguish weak transition signal from
+training/runtime phase or legality distortion using paired recorded-state versus returned-state audits. A negative search is not major product progress.
+No automatic promotion: independent release evidence/runtime/full-nightly requirements remain separate.
+
+### Four checkpoints
 
 |Checkpoint|Weight|Acceptance|
 |---|---:|---|
-|1. Source and freeze|15%|Full-history common support/phase inventory, exact source/recipes/baselines/gates/budget; future-label, structural-mask and mapping faults; commit/push before fits.|
-|2. Working architectures|35%|All three full-history models, convergence/learning evidence, matched component scores and all first-two legal adapters; frozen shortlist.|
-|3. End-to-end decision|35%|Qualified 20/conditional 200-game comparison or independent bounded-stop accounting; player/team/critical/joint returned-law audits.|
-|4. Reproduce and deliver|15%|Fresh selection/refits/probabilities and four worker replays, independent decision/accounting; honest skill/capability/release conclusions and next 0% C11 charter.|
+|1. Source/freeze|15%|Retained minute/lineup error localisation; independent timing/five/cutoff support; exact slate/baselines/gates/budget; future-state, illegal-five and ordering faults; commit/push.|
+|2. Working laws|35%|All three fitted MVPs, training-only learning/convergence evidence, component comparison and all two-game adapters; frozen shortlist.|
+|3. Returned-law decision|35%|Qualified 20/conditional full-panel experiment or audited bounded stop; independent player/team/critical/joint/calibration accounting.|
+|4. Reproduce/close|15%|Fresh selections/refits/probabilities/five worker replays; honest forecast/release conclusions and next concrete 0% charter.|
 
-Tests/accounting, lean docs, staged inspection, commit/push at every accepted checkpoint before dependent work. Progress measures
-accepted deliverables, never accuracy gains or launched jobs. Missing promised working models/adapters/reproduction leaves C10 open.
-If shared models lose, distinguish information/phase, convergence and factorisation before choosing C11; no architecture-ceiling
-claim from a capped or unequal package. If component gains fail to transfer, examine opportunity dynamics/decoding next.
+Tests/accounting, lean canonical docs, staged inspection, commit and push precede dependent work at each accepted checkpoint.
 
 ### Compute and exact first actions
 
-Private `data/derived/experiments/c10_possession_architecture_v1`; aggregate `analysis/experiments/20261130_c10_*`.
-Ten heavy threads total, BLAS/Arrow 1; fits then at most 10 one-thread workers. No nested pools. Eight hours total fitting wall time,
-including one fresh selection/refit repeat; 666,000 new worlds including controls/attempts/four replays. No time promises before logs.
-Exclusive immutable outputs; retain faults before technical resumption. No production generation or unchanged-production export.
+Private `data/derived/experiments/c11_rotation_process_v1`; public aggregates `analysis/experiments/`. Eight hours for all fitting, including baseline/selection/refits and fresh reproduction; 886,000 new worlds including controls/attempts/replays. Ten heavy threads total, BLAS/Arrow 1; benchmark before runtime estimates.
+Exclusive immutable outputs; preserve faults before technical resumption. No collectors, production refresh or unchanged-production export.
 
 ```sh
 git status --short --branch
 git --no-pager log --oneline -5
+.venv/bin/python scripts/smoke.py
 .venv/bin/python scripts/check_docs.py
+rg -n 'def walk|period_starters|lineup_tables|before_segment' scripts/rotations.py scripts/lineup_forecast.py scripts/engine.py
 ```
 
-Source/freeze accepted as `954c53c`: [source](analysis/experiments/20261130_c10_source_v1.json) and
-[independent audit](analysis/experiments/20261130_c10_source_audit_v1.json) agree on labels/features/phase; contract remains frozen.
-Six boundary tests and baseline smoke 118/118 pass; source faults remain retained. All models converge; [matched scores](analysis/experiments/20261130_c10_events_v1.json)
-and [independent audit](analysis/experiments/20261130_c10_score_audit_v1.json) agree. Best A improves −0.003772 nats/choice versus native,
-below the frozen −0.005 useful gain; no qualifier, so 20/200-game expansion is forbidden. MODEL owns uncertainty and comparisons.
-Checkpoints 2–3 accepted at 85% deliverables: all three adapters work on both games, with 6,000 new legal worlds.
-The [independent stop audit](analysis/experiments/20261130_c10_decision_audit_v1.json) verifies 3,270 scalar/half and 30 joint scores,
-rejects a broken score identity, and reports returned player/team/critical distributions. No complete-game accuracy claim follows.
-Checkpoints 2/3 committed/pushed as `2dd1d6b`/`faa3954`. Reproduction is active in terminal session `33767`,
-log `/tmp/c10_reproduction.log`; do not relaunch. Invocation, with README thread caps:
+Then quantify retained planned-versus-returned minute/calibration error and inventory decoder/state-policy evidence. Implement the independent
+source/phase audit and freeze the C11 contract before fitting. Prior state-policy losses remain evidence; old decisions stand.
 
-```sh
-.venv/bin/python -u analysis/c10_reproduce.py --output data/derived/experiments/c10_reproduction_v1 > /tmp/c10_reproduction.log 2>&1
-```
-
-Repeat all selections/refits, exact probabilities and four independent worker replays.
-Original fit/scoring/wiring/score-audit logs are `/tmp/c10_{fit,events,wiring,score_audit}.log`; stop audit `/tmp/c10_decision_audit.log`.
-Source inventory retains seven missing panel `fta_per_use` values; context/usage are complete. No 20/200-game expansion.
-
-C08 remains at 15%: seven registered source games, zero labels/certified forecasts. Preserve its contracts/cohort unchanged.
-Index: `data/derived/experiments/c08_prospective_index_v3/initial/index.json`. First outcome source check is permitted from
-1 December, 11:00 UK/06:00 ET using README's guarded reader; this does not complete the 300-game study. No collection is scheduled.
+C08 remains unfinished at 15%: seven registered source games, zero labels/certified forecasts. Preserve its contracts/cohort.
+Index `data/derived/experiments/c08_prospective_index_v3/initial/index.json`; first permitted truth check 1 December 11:00 UK/06:00 ET.
+No collection is scheduled; source observations do not complete the 300-game study.

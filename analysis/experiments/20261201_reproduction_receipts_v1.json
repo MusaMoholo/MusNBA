@@ -1,0 +1,49 @@
+{
+  "kind": "Reproduction receipt reuse repair; no modelling recipe or generation change",
+  "original_completed_evidence_hashes_unchanged": {
+    "analysis/experiments/20261130_c09_completion_v1.json": "0a42d44bd63731fa4d0a78b809f4159ceca5602b7615d8c1e0d1b6a0b180800c",
+    "analysis/experiments/20261130_c09_decision_audit_v1.json": "af84fe83120ff4f3aa627ac41a59e2426596c5709e8ddf40151387c94ccfd840",
+    "analysis/experiments/20261130_c09_events_v1.json": "ed91531a27ec9f8aa08f4be277d25254fd983219f7887da9f88ef5c31b520a08",
+    "analysis/experiments/20261130_c09_fits_v1.json": "3fc98952155f5d957f8a4f029b4771621ccf5249b29858e3bd93951a81b26b33",
+    "analysis/experiments/20261130_c09_joint_audit_v1.json": "e8597b83ea7da82eb1111606cfe1d1eca66233f9efb4650abff5734032654bfa",
+    "analysis/experiments/20261130_c09_reproduction_v1.json": "f09af05cb86cec58b4e02e1b569e0bfcec3bee0e10700185a7bcc074d337f45b",
+    "analysis/experiments/20261130_c09_score_audit_v1.json": "2a6415f447313d39f769e77b34b93c777508818e6b3ec8c56eb17fcaa2f4faf0",
+    "analysis/experiments/20261130_c09_source_audit_v1.json": "e85b9a1ef3b100729fd85aec46599e4291ab0a5f617fa41c79b6ebc7ae6b0907",
+    "analysis/experiments/20261130_c09_source_v1.json": "2521a3bdd8b53c8963ef8bfdf79d51ad08c6040ef1cdb71fbb5526b0332d8a60",
+    "analysis/experiments/20261130_c09_wiring_v1.json": "a4899e0e3c094d45ca5df410eafeeceaf779816f88800ee6f7be75f515b9cbf0",
+    "analysis/experiments/20261130_c10_completion_v1.json": "de6fabf8c369c0b63da4eb6fef5cdcfd02d3e28c55e5355d5718b5416739d7f6",
+    "analysis/experiments/20261130_c10_convergence_fault_v1.json": "dd33bc709c3c07be904ebe699bf86e586f20b0c64f70fb8f5e5a7d858cb6db4e",
+    "analysis/experiments/20261130_c10_decision_audit_v1.json": "ac203afb1918bd542012511068fe4c8eb80ac2a0ef0909fb1ba0b9b11cf51ebb",
+    "analysis/experiments/20261130_c10_events_v1.json": "a76640a5424e7bf838feebd4291372fc7b30443a2a9bb571079c586094661fbd",
+    "analysis/experiments/20261130_c10_fits_v1.json": "4b7d354eb5fb936cc7e15a336b1095ae844db2ac78004da8d4a260625976e0e0",
+    "analysis/experiments/20261130_c10_input_support_v1.json": "c9ffbe141dd9e503a083b383da7664b98086b9cac37aab332f0977552c28d4f8",
+    "analysis/experiments/20261130_c10_native_phase_v1.json": "88ad9f88b0513ab8ad3d00cc43aa360cfefd5e6ce10e2e198d6194e745986c5a",
+    "analysis/experiments/20261130_c10_reproduction_v1.json": "8d5c5dc2cbd140b3d47e673c488dea13a3555a048e4e7f9fc56721ecb120b9c2",
+    "analysis/experiments/20261130_c10_score_audit_v1.json": "7c9a67461891f126829fad024e3ee499860edbb09c9762f2514fdd09d2a0f8a3",
+    "analysis/experiments/20261130_c10_source_audit_v1.json": "cd37dbbdac5dfe76fcec305bbf987e27e31e4b61e43f92bc617f25b6d303ad8d",
+    "analysis/experiments/20261130_c10_source_v1.json": "a8c57d7fb47655ac44513ef392415e7fa2b0a06ebfa20505eda344bff0c94fb2",
+    "analysis/experiments/20261130_c10_wiring_v1.json": "3ef28a66216f399741a4bf3512abb5cac1a127ca82641333653020cd02ddd59d"
+  },
+  "executed_reproduction_drivers_preserved_at_git_revision": "0500976",
+  "executed_driver_sha256": {
+    "c09": "015e7d0c48e9bfb88b9f095a937df25a35c3cf0a272ac12dcc8675710f52cc90",
+    "c10": "f7c18dc0e9d06fd0fd3d050253a5c816f34105a4457cd8d02d03096cbf9c3d93"
+  },
+  "current_driver_sha256": {
+    "c09": "14ea825433eac6ab50ebd730a6cd20280e6b4b407b5bc3ead550c797c9667c54",
+    "c10": "dbec20ac75aa2a87580cde1526f0f2613e56ad676c5872d11c9ecb2476fd2288"
+  },
+  "behaviour": "New private reproduction only by default; optional --receipt must name a fresh aggregate JSON. Collisions fail before source verification/fitting.",
+  "validation": {
+    "test_methods_passed": 4,
+    "both_c09_and_c10_covered": true,
+    "private_and_optional_public_successful_writes": true,
+    "completed_public_and_private_collision_faults_rejected": true,
+    "source_and_fit_not_called_on_public_collision": true,
+    "generation_signatures_unchanged": true,
+    "both_cli_help_checks_pass": true
+  },
+  "new_fits": 0,
+  "new_worlds": 0,
+  "production_changed": false
+}
