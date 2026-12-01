@@ -19,11 +19,11 @@ C02/C03/C06 possession/actor challengers earn no useful gain; resource/package l
 C04/C05/C07 find conditional player skill but fail player/team/calibration qualification. MODEL owns numerical results and unresolved
 confounds. Production stays fixed. New chunks need a measured defect and admissible signal, rather than another plausible mechanism
 or supporting tool. Revisit actor learning only with convergence/information-parity evidence.
-C08 remains unfinished while its prospective cohort accumulates evidence. C09/C10 finished research, not their promised major product
-advance: no qualifying complete-game gain or release. That commitment remains unmet. C11 commits to delivering material player/team
-forecast improvement. Its first experiment, learned rotations, ended at the ceiling test: recorded rotations leave team points unchanged,
-all player headroom is minute totals, and team-score spread is 88% make/miss noise given attempts. C11 stays open. The owner chose a player-first bar; E2, dated learned minutes, passed development (player points −2.2%,
-minutes −8.0%, team +0.8%) and awaits one confirmation reading on unopened games (see HANDOFF).
+C08 remains unfinished while its prospective cohort accumulates evidence. C09/C10 finished research without their promised major product
+advance; that commitment remains unmet. C11 commits to delivering material player/team forecast improvement. Learned rotations ended at the ceiling
+test: recorded rotations leave team points unchanged, all player headroom is minute totals, and team-score spread is 88% make/miss noise given attempts.
+On the owner's player-first bar, E2's dated learned minutes passed development (player points −2.2%, minutes −8.0%, team +0.8%); they ship as a default-off
+engine option and await one confirmation reading on unopened games (see HANDOFF). C11 stays open.
 
 Follow [AGENTS](AGENTS.md): measured error → admissible signal → credible competing models → end-to-end benefit.
 MODEL owns results and limits; HANDOFF owns the executable contract. Research work cannot substitute for product acceptance.

@@ -1,0 +1,29 @@
+{
+  "team_games": 12,
+  "mean_change_in_top5_minutes_per_added_non_playing_players": {
+    "0": 0.0,
+    "2": -0.7461006667023778,
+    "4": -1.2847376698299633,
+    "6": -1.6908675849738257
+  },
+  "roster_block_minutes_per_raw_unit": {
+    "roster_n": 0.6529237174222732,
+    "healthy_sum": -0.04866098314475752,
+    "healthy_rank": -3.8236688481044863,
+    "mean10_sum": -0.004559586904470955,
+    "alloc_gap": -0.4940565369105571,
+    "alloc": -0.2936203921970239
+  },
+  "participants_per_team_game": {
+    "mean": 10.717523609653725,
+    "sd": 1.5769210452378504,
+    "p10": 9.0,
+    "p90": 13.0
+  },
+  "reading": "The law was fitted on participants only; a production roster adds players who may not play. Added bench players pull top-five minutes down by the amounts above. Rank labels in the integration receipt (deep_bench_mean_minutes) span both teams, so they are rotation players, not the deep bench.",
+  "sources": {
+    "scripts/learned_minutes.py": "19bd91bb30cb4662638ae5459f0d4995fa363f4f1e14b77f9f228118a002b8a8",
+    "analysis/c11_parity.py": "99629de6560eb5c03915d1608eef6a02d6d305166e6169b3ceea0b8df8305e24"
+  },
+  "production_changed": false
+}

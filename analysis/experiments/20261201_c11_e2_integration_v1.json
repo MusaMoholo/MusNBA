@@ -1,0 +1,247 @@
+{
+  "kind": "C11 E2 production-integration dry run (legality and runtime only; no outcome read)",
+  "folder": "data/derived/live_runs/2026-11-25-1795612751429159000/401909317",
+  "game": "401909317",
+  "day": "2026-11-25",
+  "history_through": "2026-11-25",
+  "option": {
+    "id": "learned-minutes-v1",
+    "artifacts": "data/derived/experiments/c11_rotation_process_v1/refit_20261122",
+    "through": "2026-11-22",
+    "mode": "learned"
+  },
+  "branches": [
+    {
+      "branch": "first branch",
+      "assignments": [
+        [
+          "14",
+          "3032977",
+          true
+        ],
+        [
+          "20",
+          "3059318",
+          true
+        ]
+      ],
+      "worlds": 1000,
+      "native_seconds": 67.87852787500015,
+      "learned_seconds": 75.13151954200293,
+      "runtime_ratio": 1.1068525186692224,
+      "availability_patterns_per_side": [
+        2,
+        1
+      ],
+      "legal": {
+        "team_minutes": true,
+        "unavailable_players_get_no_minutes": true,
+        "player_points_equal_team_points": true
+      },
+      "top_players_mean_minutes": [
+        {
+          "player": "5124612",
+          "native": 33.215309458314394,
+          "learned": 29.680663131161875
+        },
+        {
+          "player": "4278053",
+          "native": 32.92402993854207,
+          "learned": 29.347530969408556
+        },
+        {
+          "player": "4431678",
+          "native": 32.49591106420956,
+          "learned": 29.81141313211788
+        },
+        {
+          "player": "4066261",
+          "native": 30.770498051914448,
+          "learned": 27.81438956045603
+        },
+        {
+          "player": "3917376",
+          "native": 30.744559615862645,
+          "learned": 27.639392931808782
+        },
+        {
+          "player": "1966",
+          "native": 29.819917131970623,
+          "learned": 26.80922648620453
+        },
+        {
+          "player": "3032977",
+          "native": 27.89290774903559,
+          "learned": 26.658562664022334
+        },
+        {
+          "player": "3059318",
+          "native": 27.6149517370046,
+          "learned": 27.05819481870785
+        }
+      ],
+      "deep_bench_mean_minutes": [
+        {
+          "native_rank": 9,
+          "native": 27.31038160767811,
+          "learned": 22.87891314534449
+        },
+        {
+          "native_rank": 10,
+          "native": 24.81261648981324,
+          "learned": 21.380691098457667
+        },
+        {
+          "native_rank": 11,
+          "native": 23.65712373541018,
+          "learned": 22.15709579915942
+        },
+        {
+          "native_rank": 12,
+          "native": 22.81053745852148,
+          "learned": 19.308771466931066
+        },
+        {
+          "native_rank": 13,
+          "native": 21.568202699844868,
+          "learned": 20.512911096056023
+        },
+        {
+          "native_rank": 14,
+          "native": 21.085466913904327,
+          "learned": 19.870817020183438
+        },
+        {
+          "native_rank": 15,
+          "native": 21.002628667523194,
+          "learned": 18.589272839128373
+        },
+        {
+          "native_rank": 16,
+          "native": 18.396156301726908,
+          "learned": 16.927884409204555
+        }
+      ]
+    },
+    {
+      "branch": "last branch",
+      "assignments": [
+        [
+          "14",
+          "3032977",
+          false
+        ],
+        [
+          "20",
+          "3059318",
+          false
+        ]
+      ],
+      "worlds": 1000,
+      "native_seconds": 69.27776074998837,
+      "learned_seconds": 75.25162154099962,
+      "runtime_ratio": 1.0862305699020771,
+      "availability_patterns_per_side": [
+        2,
+        1
+      ],
+      "legal": {
+        "team_minutes": true,
+        "unavailable_players_get_no_minutes": true,
+        "player_points_equal_team_points": true
+      },
+      "top_players_mean_minutes": [
+        {
+          "player": "4278053",
+          "native": 33.94816250557751,
+          "learned": 30.725448048233964
+        },
+        {
+          "player": "5124612",
+          "native": 33.595569501118916,
+          "learned": 31.147001446415004
+        },
+        {
+          "player": "4431678",
+          "native": 33.013597882017,
+          "learned": 31.31301568991525
+        },
+        {
+          "player": "4066261",
+          "native": 31.52525682052498,
+          "learned": 29.269732787512076
+        },
+        {
+          "player": "3917376",
+          "native": 31.434180719888356,
+          "learned": 28.77072813733806
+        },
+        {
+          "player": "1966",
+          "native": 29.95231576162503,
+          "learned": 28.27793781067211
+        },
+        {
+          "player": "4601025",
+          "native": 27.99545234875195,
+          "learned": 24.574482678358713
+        },
+        {
+          "player": "3059319",
+          "native": 25.663735577847753,
+          "learned": 22.754853265382167
+        }
+      ],
+      "deep_bench_mean_minutes": [
+        {
+          "native_rank": 9,
+          "native": 23.97567650944319,
+          "learned": 23.437142360638536
+        },
+        {
+          "native_rank": 10,
+          "native": 23.449310925167985,
+          "learned": 20.731035173018476
+        },
+        {
+          "native_rank": 11,
+          "native": 22.513403664036733,
+          "learned": 21.973376386310882
+        },
+        {
+          "native_rank": 12,
+          "native": 22.163953448169174,
+          "learned": 21.25048570258332
+        },
+        {
+          "native_rank": 13,
+          "native": 21.20014006921108,
+          "learned": 20.226497738998216
+        },
+        {
+          "native_rank": 14,
+          "native": 19.781224659291418,
+          "learned": 14.75915460620728
+        },
+        {
+          "native_rank": 15,
+          "native": 18.547673313980706,
+          "learned": 18.16166020764856
+        },
+        {
+          "native_rank": 16,
+          "native": 13.04249251996649,
+          "learned": 10.972445000395426
+        }
+      ]
+    }
+  ],
+  "worlds_spent": 4000,
+  "all_legal": true,
+  "sources": {
+    "scripts/learned_minutes.py": "19bd91bb30cb4662638ae5459f0d4995fa363f4f1e14b77f9f228118a002b8a8",
+    "scripts/engine.py": "e54d87547405ad008812304cad9c75a4e2b93beb56853da79ede56ddf5ddcb7f",
+    "scripts/lineup_forecast.py": "fc92629af44c2b3b34c436300666a91805f5c5d5a3e1dc1041e6f2f4c42442a3"
+  },
+  "production_changed": false
+}

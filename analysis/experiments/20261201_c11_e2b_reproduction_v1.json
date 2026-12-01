@@ -1,0 +1,32 @@
+{
+  "kind": "C11 E2b native reproduction: option off equals the retained native worlds",
+  "games": [
+    {
+      "game_id": "401809250",
+      "identical": true,
+      "compared": [
+        "ast",
+        "fg3a",
+        "fg3m",
+        "fga",
+        "final_period",
+        "fta",
+        "minutes",
+        "player_ids",
+        "pts",
+        "reb",
+        "side",
+        "team"
+      ]
+    }
+  ],
+  "all_identical": true,
+  "engine": "folds/v1.2d_F4_all, r3 runtime, F4 clock pools, seed key v1.2d_F4, one table per world, Rule 3 observer (analysis/c2_engine_runner.py reference arm)",
+  "worlds_spent": 1000,
+  "sources": {
+    "analysis/c11_single.py": "888a6adf2311b0c01c5e59335a14b457e3bb1c5ba4a56a3fe88001e96422b007",
+    "scripts/learned_minutes.py": "19bd91bb30cb4662638ae5459f0d4995fa363f4f1e14b77f9f228118a002b8a8",
+    "scripts/engine.py": "e54d87547405ad008812304cad9c75a4e2b93beb56853da79ede56ddf5ddcb7f"
+  },
+  "production_changed": false
+}

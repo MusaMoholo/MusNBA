@@ -31,6 +31,10 @@ def fingerprints(runtime=None):
               'foul_out', 'lineup_forecast', 'a1_lineup_branches', 'player_worlds', 'forecast_output', 'world_mass', 'rotation_fit', 'late_clock', 'nightly', 'world_detail', 'shot_zones', 'visible_worlds', 'court_assets', 'competitions', 'competition_rules', 'season_stats', 'master_fixtures')]
     paths.append(root / 'models/competitions_2026.json')
     paths += list((engine.MODELS / runtime['models']).glob('*'))
+    if runtime.get('minute_law') is not None:  # learned minutes: the law's code and its fitted artifacts are part of the forecast's identity
+        paths.append(root / 'scripts/learned_minutes.py')
+        folder = root / runtime['minute_law']['artifacts']
+        paths += [folder / name for name in ('model.json', 'chronological_means.json', 'fit.json')]
     if runtime.get('clock_recipe') is not None:
         recipe = root / runtime['clock_recipe']
         if not recipe.is_file():

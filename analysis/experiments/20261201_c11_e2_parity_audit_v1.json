@@ -1,0 +1,91 @@
+{
+  "kind": "C11 E2 train/serve parity audit",
+  "recipe": "serving derivation and production law against the frozen research rows and code",
+  "earlier_days": {
+    "days": 51,
+    "rows": 7561,
+    "games": 353,
+    "max_abs_difference": {
+      "n_history": 0.0,
+      "last1": 0.0,
+      "mean3": 0.0,
+      "mean10": 0.0,
+      "sd10": 0.0,
+      "ewm5": 0.0,
+      "ewm20": 0.0,
+      "start5": 0.0,
+      "start20": 0.0,
+      "days_since": 0.0,
+      "team_changed": 0.0,
+      "healthy": 0.0,
+      "cap": 0.0,
+      "priority": 0.0,
+      "start_share": 0.0,
+      "missed": 0.0,
+      "k_back": 0.0,
+      "alloc": 0.0,
+      "roster_n": 0.0,
+      "healthy_sum": 0.0,
+      "healthy_rank": 0.0,
+      "mean10_sum": 0.0,
+      "alloc_gap": 0.0
+    },
+    "seconds_per_day": 0.8466153382352215,
+    "exact": true
+  },
+  "development_window_days": {
+    "days": 33,
+    "rows": 5505,
+    "games": 246,
+    "max_abs_difference": {
+      "n_history": 0.0,
+      "last1": 0.0,
+      "mean3": 0.0,
+      "mean10": 0.0,
+      "sd10": 0.0,
+      "ewm5": 0.0,
+      "ewm20": 0.0,
+      "start5": 0.0,
+      "start20": 0.0,
+      "days_since": 0.0,
+      "team_changed": 0.0,
+      "healthy": 0.0,
+      "cap": 0.0,
+      "priority": 0.0,
+      "start_share": 0.0,
+      "missed": 0.0,
+      "k_back": 0.0,
+      "alloc": 0.0,
+      "roster_n": 0.0,
+      "healthy_sum": 0.0,
+      "healthy_rank": 0.0,
+      "mean10_sum": 0.0,
+      "alloc_gap": 0.0
+    },
+    "seconds_per_day": 1.6999752676669178,
+    "exact": true
+  },
+  "fault_check": {
+    "day": "2024-12-03",
+    "detected": true,
+    "observed_difference": 1.0000000010279564e-06
+  },
+  "law": {
+    "team_games": 40,
+    "draws_identical": 40,
+    "worlds_per_draw": 300,
+    "decoder_cases": 100,
+    "decoder_identical": 100,
+    "exact": true
+  },
+  "sources": {
+    "scripts/learned_minutes.py": "19bd91bb30cb4662638ae5459f0d4995fa363f4f1e14b77f9f228118a002b8a8",
+    "analysis/c11_parity.py": "99629de6560eb5c03915d1608eef6a02d6d305166e6169b3ceea0b8df8305e24",
+    "analysis/c05_core.py": "253e238ee1ccdd45afa309c5e9e1bbbbcca4af049830e47bb0ca0455780227ec",
+    "analysis/c05_models.py": "35b531d57cc9961fe37715b4f065c74532bf8eef650f7aa00a9da51bc7ed7932",
+    "analysis/c04_data.py": "dfe97d7392528d4feb3a26556c1bd7a63d9cd6cbbac16335e693cf42d341af62"
+  },
+  "rows_sha256": "4fcc9593d7b45fed51b8debd4e126e7176a2c6cf28a0eec29802e093a97004fd",
+  "production_changed": false,
+  "exact": true
+}

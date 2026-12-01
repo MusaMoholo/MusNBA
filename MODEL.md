@@ -158,22 +158,17 @@ The [20-game integration](analysis/experiments/20261126_c05_short_v1.json), 427 
 Expansion stops; returned minute coverage changes after fouls/substitutions/OT. Independent accounting and
 [fresh reproduction](analysis/experiments/20261126_c05_reproduction_v1.json) agree. Conditional skill earns no release.
 
-C06's [actor screen](analysis/experiments/20261126_c06_events_v1.json), 43,697 actions/200 games, finds best log-loss change
-−0.00038 nats/action (lower is better; 95% game interval −0.00123 to +0.00046), failing −0.005 useful gain. Fits use 827,097 common
-actions; trees reach their 1,500-round cap, leaving convergence unresolved. The converged linear law loses. Package/phase differences
-prevent architecture-ceiling or C05-harm attribution. [Reproduction](analysis/experiments/20261126_c06_reproduction_v1.json)
-matches fits/probabilities/three legal world replays. Completed negative search; no release.
+C06's [actor screen](analysis/experiments/20261126_c06_events_v1.json), 43,697 actions/200 games: best log-loss change −0.00038 nats/action (lower is better; 95% game −0.00123 to +0.00046)
+fails the −0.005 gain. Trees hit their 1,500-round cap (convergence unresolved), the converged linear law loses, and package/phase differences prevent architecture-ceiling or
+C05-harm attribution. [Reproduction](analysis/experiments/20261126_c06_reproduction_v1.json) matches fits/probabilities/three legal world replays. Negative search; no release.
 
-C07's [159-game comparison](analysis/experiments/20261126_c07_final_v1.json), 3,416 player-games, reduces points CRPS 3.207→3.129
-with team selection (2.43%; 95% game change −0.1035 to −0.0518 points); both halves and familywise game/week intervals improve.
-High-usage points improve 3.51% on 234 rows/131 games, with upper harm +0.36% below 2%. Fixed pooling improves 1.90%; learned benefit
-beyond pooling lacks required support. These conditional results do not reverse C05's stopped decision.
+C07's [159-game comparison](analysis/experiments/20261126_c07_final_v1.json), 3,416 player-games, reduces points CRPS 3.207→3.129 with team selection (2.43%; 95% game −0.1035 to −0.0518 points);
+both halves and familywise intervals improve; high-usage points improve 3.51% (234 rows/131 games, upper harm +0.36%). Fixed pooling improves 1.90%; learned benefit beyond pooling
+lacks support. These conditional results do not reverse C05's stop.
 
-**No C07 candidate qualifies; production unchanged.** Team-points CRPS worsens 0.0464 points (95% +0.0033 to +0.0891).
-Familywise upper bounds exceed team/total harm limits; 80% total-coverage deterioration is unresolved. Whole-game selection also
-fails safety; fixed pooling fails margin-coverage precision. These are failed safety demonstrations, not proof every permitted
-harm is exceeded. [Independent accounting](analysis/experiments/20261126_c07_final_audit_v1.json) and
-[fresh reproduction](analysis/experiments/20261126_c07_reproduction_v1.json) verify exact returned laws, fits and four worker replays.
+**No C07 candidate qualifies; production unchanged.** Team-points CRPS worsens 0.0464 points (95% +0.0033 to +0.0891); familywise upper bounds exceed team/total limits and 80% total-coverage
+deterioration is unresolved; whole-game selection fails safety and fixed pooling fails margin-coverage precision (failed safety demonstrations, not proof every harm is exceeded).
+[Accounting](analysis/experiments/20261126_c07_final_audit_v1.json) and [reproduction](analysis/experiments/20261126_c07_reproduction_v1.json) verify exact laws, fits and four worker replays.
 Total new event worlds: 604,000/806,000. Known participants/explored games establish neither fresh confirmation nor availability skill.
 
 C08 remains unfinished at 15%: [support accounting](analysis/experiments/20261130_c08_source_blocker_v1.json) finds 1,781/5,929 unknown
@@ -185,15 +180,14 @@ seven games/249 player entries, 11.9–14.9 hours before tip. These are source o
 C08's contracts/decisions remain unchanged during later research.
 
 C09 research is complete; **major product commitment unmet; none qualifies; production unchanged**. The [matched screen](analysis/experiments/20261130_c09_events_v1.json)
-scores 35,168 shots/200 exposed games; three converged families train on 668,376 shots. Best nonlinear log loss 0.729534 versus native 0.729030 nats/shot
-(lower better): change +0.000503, 95% game −0.000696 to +0.001720; needed −0.005. Native's broader origin-updated profiles limit architecture attribution.
-Independent scoring and [fresh reproduction](analysis/experiments/20261130_c09_reproduction_v1.json) agree (12,000 new worlds).
-[Closure](analysis/experiments/20261130_c09_completion_v1.json): reusable shooting capability, negative search, no major accuracy advance.
+scores 35,168 shots/200 exposed games (three converged families, 668,376 training shots): best nonlinear log loss 0.729534 versus native 0.729030 nats/shot (lower better),
+change +0.000503 (95% game −0.000696 to +0.001720; needed −0.005); native's broader profiles limit architecture attribution. Independent scoring and
+[reproduction](analysis/experiments/20261130_c09_reproduction_v1.json) agree (12,000 new worlds). [Closure](analysis/experiments/20261130_c09_completion_v1.json): reusable shooting capability, negative search.
 C10 research is complete; **major product commitment unmet; no qualifier or release**. [Matched scoring](analysis/experiments/20261130_c10_events_v1.json)
 and [independent accounting](analysis/experiments/20261130_c10_score_audit_v1.json) agree on 47,284 choices/200 exposed games; three converged models use 893,079 training choices.
-Best separate-head log loss 3.190947 versus native 3.194719 nats/choice (lower better): change −0.003772, 95% game −0.005422 to −0.002118. The frozen gate was −0.005,
-so no expansion occurs, though a true gain stays possible. Shared nonlinear loses to separate by +0.001817; coupled additive loses clearly. Capacities differ; native keeps its broader package.
-[Fresh reproduction](analysis/experiments/20261130_c10_reproduction_v1.json) matches fits, 189,136 probability vectors and four worker replays (10,000 new worlds, 22,950 fit seconds).
+Best separate-head log loss 3.190947 versus native 3.194719 nats/choice (lower better): change −0.003772, 95% game −0.005422 to −0.002118; the frozen gate was −0.005, so no expansion,
+though a true gain stays possible. Shared nonlinear loses to separate by +0.001817; coupled additive loses clearly; capacities differ and native keeps its broader package.
+[Reproduction](analysis/experiments/20261130_c10_reproduction_v1.json) matches fits, 189,136 probability vectors and four worker replays (10,000 new worlds).
 [Closure](analysis/experiments/20261130_c10_completion_v1.json): small observed-choice skill, no complete-game gain.
 C11 is unfinished; **no qualifier; production unchanged**. The [exposure ledger](analysis/experiments/20261201_c11_exposure_v1.json) shows every January–April 2026
 regular-season game and every 2026-27 game through 22 November already opened; confirmation needs games from 23 November on. The frozen
@@ -203,6 +197,9 @@ minutes −0.1%/−0.3%, intervals include zero. [Independent accounting](analys
 [Floor diagnostics](analysis/experiments/20261201_c11_team_floor_v1.json): given every attempt count, 88% of engine team-score variance is make/miss noise
 (best case −6% CRPS); engine pace RMSE 4.75 versus 4.81 for a trailing baseline; pooling the team-strength baseline worsens team CRPS 1.3%.
 Recorded schedules are incoherent with simulated flow, so state-responsive joint effects stay unresolved.
-E2 (owner's player-first bar, contracts [v2](analysis/c11_contract_v2.json)/[v3](analysis/c11_contract_v3.json)): [development](analysis/experiments/20261201_c11_e2_development_v1.json),
-56 exposed games, C05's learned-minute law versus native: player-points CRPS −2.2% (familywise game −0.137 to −0.005 points), minutes −8.0%, critical stars −0.9% (85 rows),
-team points +0.8% (−0.9% to +2.4%); [independent accounting](analysis/experiments/20261201_c11_e2_development_audit_v1.json) agrees. Confirmation is unopened.
+E2 (owner's player-first bar; contracts [v2](analysis/c11_contract_v2.json)/[v3](analysis/c11_contract_v3.json)/[v4](analysis/c11_contract_v4.json)): [development](analysis/experiments/20261201_c11_e2_development_v1.json),
+56 exposed games, learned minutes versus native: player-points CRPS −2.2% (familywise game −0.137 to −0.005 points), minutes −8.0%, critical stars −0.9% (85 rows),
+team points +0.8% (−0.9% to +2.4%); [independent accounting](analysis/experiments/20261201_c11_e2_development_audit_v1.json) agrees. The law ships as the engine's default-off `minute_law` option
+(one pass re-lays each world's own tables; a second native pass would double the nightly's 1,667 world-generation seconds). [Train/serve parity](analysis/experiments/20261201_c11_e2_parity_audit_v1.json)
+is exact and option-off [reproduction](analysis/experiments/20261201_c11_e2b_reproduction_v1.json) bit-identical; E2b re-checks development on that path (pending). Confirmation is unopened;
+its claim is actual-participant (conditional), and production rosters list non-participants the law never saw (see HANDOFF).

@@ -1,9 +1,9 @@
 """C11 E2 confirmation: freeze manifest, guarded opening, one registered reading on the unopened cohort.
 
-Frozen criteria are analysis/c11_contract_v2.json as amended by c11_contract_v3.json (team-points limit +0.10 CRPS points). Stages:
+Frozen criteria are analysis/c11_contract_v2.json as amended by v3 (team-points limit +0.10 CRPS points) and v4 (single-pass engine option, parity gate). Stages:
   freeze     hash recipe, refit artifacts, rows, harness code and production node models into a manifest (commit and push it before opening)
   open-check list every refusal that would block opening, without opening anything
-  run        replay the first 150 eligible final games (native, bridge, finalist) in ten workers; resumable, hashed receipts
+  run        replay the first 150 eligible final games (native, bridge, finalist through the production engine option) in ten workers; resumable, hashed receipts
   summarise  one reading, familywise over the 15 registered contrasts; refuses to overwrite
 `--rehearsal` wires the same code on exposed games into a separate namespace; it can never write the official receipts.
 """
@@ -14,7 +14,7 @@ from concurrent.futures import ProcessPoolExecutor,as_completed
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
 import numpy as np
 import pandas as pd
-from analysis import c11_fresh as fr,c11_refit as refit,c11_rows as rows_module,c01_metrics as metrics
+from analysis import c11_fresh as fr,c11_single as single,c11_refit as refit,c11_rows as rows_module,c01_metrics as metrics
 from analysis.c04_compare import interval,coverage
 from analysis.c01_workbench import read,create_json
 from analysis.c01_core import ContractError
@@ -23,11 +23,11 @@ WORK=ROOT/'data/derived/experiments/c11_rotation_process_v1'
 CUTOFF='2026-11-22';FIRST='2026-11-23';COHORT=150;WORLDS=1000;FAMILY=15
 FREEZE=ROOT/'analysis/experiments/c11_e2_confirmation_freeze_v1.json';READING=ROOT/'analysis/experiments/c11_e2_confirmation_v1.json'
 ELIGIBLE={'regular','group'}
-CODE=['analysis/c11_confirm.py','analysis/c11_fresh.py','analysis/c11_refit.py','analysis/c11_rows.py','analysis/c05_models.py','analysis/c05_rollout.py','analysis/c05_core.py',
+CODE=['analysis/c11_confirm.py','analysis/c11_single.py','analysis/c11_parity.py','analysis/c11_fresh.py','scripts/learned_minutes.py','analysis/c02_runtime.py','analysis/c11_refit.py','analysis/c11_rows.py','analysis/c05_models.py','analysis/c05_rollout.py','analysis/c05_core.py',
       'analysis/c05_screen.py','analysis/c04_core.py','analysis/c04_data.py','analysis/c04_models.py','analysis/c04_rollout.py','analysis/c04_compare.py','analysis/c02_rollout.py',
       'analysis/c01_contexts.py','analysis/c01_metrics.py','analysis/rule3_confirmation.py','scripts/engine.py','scripts/backtest.py','scripts/minutes.py','scripts/foul_out.py',
       'scripts/late_clock.py','scripts/rotations.py','scripts/features.py','scripts/nodes.py','scripts/projection.py','scripts/aggregate.py','scripts/train.py','scripts/evaluate.py',
-      'analysis/c11_contract_v2.json','analysis/c11_contract_v3.json']
+      'analysis/c11_contract_v2.json','analysis/c11_contract_v3.json','analysis/c11_contract_v4.json']
 KEYS=['player/pts','player/min','player/reb','player/ast','player/fg3m','team/points','game/total','game/margin']
 LIMITS={'player/reb':0.05,'player/ast':0.05,'player/fg3m':0.02,'team/points':0.10,'game/total':0.15,'game/margin':0.15}
 
@@ -86,11 +86,10 @@ def freeze():
 STATE={}
 
 def init_worker(first,last,rows_path,guard):
-    import pyarrow as pa
-    pa.set_cpu_count(1);fr.init(first,last,WORLDS);STATE.update(rows=pd.read_parquet(rows_path),predictor=refit.predictor(WORK/'refit_20261122',CUTOFF),guard=guard)
+    single.init_production(first,last,rows_path,WORK/'refit_20261122',CUTOFF,guard=guard,worlds=WORLDS)
 
 def job(gid,folder):
-    return fr.replay_game(gid,folder,STATE['predictor'],STATE['rows'],WORLDS,guard=STATE['guard'])
+    return single.replay_game(gid,folder)
 
 def run(rehearsal,jobs,games=None):
     namespace=WORK/('confirmation_rehearsal' if rehearsal else 'confirmation');problems=open_checks(rehearsal)
@@ -119,7 +118,7 @@ def tables(namespace):
     plan=read(namespace/'plan.json');s=[];j=[]
     for g in plan['game_ids']:
         f=namespace/'games'/g;r=read(f/'receipt.json')
-        if any(sha256_file(f/(f'{g}-control.npz' if n=='native.npz' else n))!=h for n,h in r['hashes'].items()):raise ContractError('completed confirmation game changed')
+        if any(sha256_file(f/n)!=h for n,h in r['hashes'].items()):raise ContractError('completed confirmation game changed')
         s.append(pd.read_parquet(f/'scores.parquet'));j.append(pd.read_parquet(f/'joint.parquet'))
     s=pd.concat(s,ignore_index=True);s['key']=s.entity+'/'+s.stat;return s,pd.concat(j,ignore_index=True)
 

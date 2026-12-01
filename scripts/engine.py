@@ -410,6 +410,10 @@ class Engine:
             self.clock_policy = load_recipe(ROOT / self.runtime['clock_recipe'], self.m.cfg['train_through'])
         self.world_observer = None  # optional read-only zones/selected-segment capture
         self.buzzer_policy = None  # explicit research-only end-of-period long-shot mechanism
+        self.minute_law = None  # opt-in learned regulation minutes (runtime 'minute_law'); absent = the engine is unchanged
+        if self.runtime.get('minute_law') is not None:
+            from scripts import learned_minutes
+            self.minute_law = learned_minutes.Law.from_runtime(self.runtime)
         self.rotation_policy: RotationPolicy | None = None
         if self.runtime.get('foul_policy') == 'nba-rule3-v1':
             from scripts.foul_out import Rule3Policy
@@ -532,6 +536,8 @@ class Engine:
             tables, combo = g.lineup_tables(avail_world, rng, fit_offsets=partial(independent, settings=ROTATION))
         else:
             tables, combo = g.lineup_tables(avail_world, rng)
+        if self.minute_law is not None:  # learned minutes laid onto this world's own table timing; consumes none of this stream's draws
+            tables, combo = self.minute_law.rewrite(g, tables, combo, avail_world, int(seed))
         policy = getattr(self, 'rotation_policy', None)
         if policy is not None:
             policy.begin(g, W, avail_world, int(seed))
@@ -952,10 +958,18 @@ def inputs_for(game: dict, day: str, T, lg, P, registry, Q=None, priors=None, ro
     g = Game(game, players, profiles, team_latest, stints, day, position_policy=position_policy)
     g.input_before = origin
     g.season = int(profiles['season'].max())
+    if ENGINE.get('minute_law') is not None:  # learned minutes: the per-player inputs known before tip, one history pass per origin
+        from scripts import learned_minutes
+        if origin != day:
+            raise ValueError('learned minutes need a same-day forecast origin')
+        if origin not in _LAW:
+            _LAW[origin] = learned_minutes.ServingState(origin)
+        g.law_inputs = _LAW[origin].inputs(g)
     return g
 
 
 _MINUTES: dict = {}  # one minutes build per forecast origin
+_LAW: dict = {}  # one learned-minutes history state per forecast origin (only when ENGINE sets 'minute_law')
 
 
 def main():
