@@ -1,0 +1,50 @@
+{
+  "kind": "C11 E2 replay-harness accounting; exposed games only",
+  "reproduces_c05_arms": [
+    {
+      "game_id": "401809250",
+      "bridge": {
+        "arrays": 21,
+        "identical": true,
+        "same_keys": true
+      },
+      "C": {
+        "arrays": 21,
+        "identical": true,
+        "same_keys": true
+      }
+    },
+    {
+      "game_id": "401810330",
+      "bridge": {
+        "arrays": 21,
+        "identical": true,
+        "same_keys": true
+      },
+      "C": {
+        "arrays": 21,
+        "identical": true,
+        "same_keys": true
+      }
+    }
+  ],
+  "refusals": {
+    "guard_before_cutoff": "refused: future mean/calibration input",
+    "missing_feature_rows": "refused in fr.minute_draws; exercised by tests/test_c11_fresh.py"
+  },
+  "fresh_process_determinism": {
+    "401909960-control.npz": {
+      "arrays": 52,
+      "identical": true
+    },
+    "bridge.npz": {
+      "arrays": 21,
+      "identical": true
+    },
+    "C.npz": {
+      "arrays": 21,
+      "identical": true
+    }
+  },
+  "production_changed": false
+}

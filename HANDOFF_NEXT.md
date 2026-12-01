@@ -30,32 +30,33 @@ Do not open any game dated 2026-11-23 or later in any experiment before the reci
 
 ## Checkpoint 4 build (30%): confirmation and delivery
 
-Not counted until accepted. Done and verified ([build audit](analysis/experiments/20261201_c11_e2_build_audit_v1.json), `tests/test_c11_refit.py`):
+Not counted until accepted. Done and verified ([build audit](analysis/experiments/20261201_c11_e2_build_audit_v1.json),
+[replay audit](analysis/experiments/20261201_c11_e2_replay_audit_v1.json), `tests/test_c11_*.py`):
 
-1. **Rows** (`analysis/c11_rows.py`): the unchanged C04 `features()` on 2026-27 sources reproduces all 96,632 cached rows exactly; rows through 2026-11-22 built (private).
-2. **Dated refit** (`analysis/c11_refit.py`): origins cutoff−31 days, −5 months, −12 months; at cutoff 2025-12-31 it reproduces C05's artifacts byte-for-byte;
-   fitted at 2026-11-22 (weight 0.499, 2,906 residual and 460 weight-window team-games). Refuses a cutoff on or after the first confirmation date. Production nodes (v1.3) train through 2026-06-30, so are causal for the cohort.
+1. **Rows** (`c11_rows.py`): the unchanged C04 `features()` on 2026-27 sources reproduces all 96,632 cached rows exactly; rows through 2026-11-22 built (private).
+2. **Dated refit** (`c11_refit.py`): origins cutoff−31 days, −5 months, −12 months; byte-identical to C05 at 2025-12-31; fitted at 2026-11-22 (weight 0.499).
+   Refuses a cutoff on or after the first confirmation date. Production nodes (v1.3) train through 2026-06-30, so are causal for the cohort.
+3. **Replay harness** (`c11_fresh.py`): production engine on current-season readers; its bridge and finalist arms reproduce C05's retained arrays bit-for-bit on two
+   development games; two fresh interpreters replay identically; missing rows and pre-cutoff games are refused. Three-game rehearsal: 211 seconds on three workers.
+4. **Confirmation runner** (`c11_confirm.py`): freeze manifest hashing code, nodes, refit, rows and production feature rows; opening needs a committed, pushed, unchanged
+   freeze, clean code and 150 eligible finals; ten workers; one reading over 15 contrasts. Tests cover each refusal and known-good/known-bad readings.
 
 Remaining, in order:
 
-3. **Fresh-game replay.** Follow `scripts/backtest.py run_game` (pregame rows from `data/derived/features/pregame.parquet`, D29 minute states via `minutes.build`,
-   actual participants, `Engine.simulate`) with current-season adapters: segments `data/derived/segments.parquet`, stints history/2026 plus `rotations/stints.parquet`,
-   truth `player_games.csv`/`team_games.csv`, a new fold entry. Native run must capture traces so the bridge/finalist arms reuse C05's decoder on stored-schedule-equivalent tables.
-   Acceptance: reproduces C05's native/bridge/C arrays exactly on two exposed games under the development configuration, plus worker/resume determinism.
-   Wire and test only on exposed games (January–April 2026 or 2026-10-20..11-22); scoring a game dated 2026-11-23 or later before the freeze opens it.
-4. **Confirmation runner** refusing to open without hashed recipe, fits and harness, a pushed commit, or fewer than 150 eligible finals; one reading on contract v2/v3 criteria.
-5. **Production integration after a pass:** learned law as an engine runtime option on production states and availability branches, train/serve parity audit,
-   runtime within the 3600-second nightly ceiling, fresh full nightly, bundles, data-free shell.
+5. **Production integration, default off, before the freeze** (the freeze hashes `scripts/engine.py`): learned law as an engine runtime option on production states and
+   availability branches; train/serve parity audit against the harness; runtime inside the 3600-second nightly ceiling.
+6. **Freeze, then open:** `c11_confirm.py freeze`, commit, push, `open-check`, `run` (about 55 minutes at ten workers), `summarise` once. Pass: enable the option, fresh full nightly,
+   bundles, data-free shell. Fail: record what is ruled out and stop; the evidence is consumed.
 
-Measured rate: 72,000 worlds in 513 seconds on ten workers, so 450,000 confirmation worlds take about 55 minutes. Reserves: confirmation 450,000, release 200,000,
-reproduction 10,000, contingency 78,000.
+Reserves: confirmation 450,000 worlds, release 200,000, reproduction 10,000, contingency 78,000.
 
 ```sh
 git status --short --branch
 .venv/bin/python scripts/smoke.py
 .venv/bin/python scripts/check_docs.py
-.venv/bin/python -m unittest tests.test_c11_oracle tests.test_c11_refit
+.venv/bin/python -m unittest tests.test_c11_oracle tests.test_c11_refit tests.test_c11_fresh tests.test_c11_confirm
 .venv/bin/python analysis/c11_exposure.py analysis/experiments/<fresh-name>.json   # refresh the cohort count after fixtures update
+.venv/bin/python analysis/c11_confirm.py open-check   # lists every refusal; opens nothing
 ```
 
 C08 remains unfinished at 15%; preserve `data/derived/experiments/c08_prospective_index_v3/initial/index.json`; its daily capture
