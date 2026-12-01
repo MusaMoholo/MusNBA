@@ -42,6 +42,7 @@ Remaining, in order:
    actual participants, `Engine.simulate`) with current-season adapters: segments `data/derived/segments.parquet`, stints history/2026 plus `rotations/stints.parquet`,
    truth `player_games.csv`/`team_games.csv`, a new fold entry. Native run must capture traces so the bridge/finalist arms reuse C05's decoder on stored-schedule-equivalent tables.
    Acceptance: reproduces C05's native/bridge/C arrays exactly on two exposed games under the development configuration, plus worker/resume determinism.
+   Wire and test only on exposed games (January–April 2026 or 2026-10-20..11-22); scoring a game dated 2026-11-23 or later before the freeze opens it.
 4. **Confirmation runner** refusing to open without hashed recipe, fits and harness, a pushed commit, or fewer than 150 eligible finals; one reading on contract v2/v3 criteria.
 5. **Production integration after a pass:** learned law as an engine runtime option on production states and availability branches, train/serve parity audit,
    runtime within the 3600-second nightly ceiling, fresh full nightly, bundles, data-free shell.
@@ -53,7 +54,7 @@ reproduction 10,000, contingency 78,000.
 git status --short --branch
 .venv/bin/python scripts/smoke.py
 .venv/bin/python scripts/check_docs.py
-.venv/bin/python -m unittest tests.test_c11_oracle
+.venv/bin/python -m unittest tests.test_c11_oracle tests.test_c11_refit
 .venv/bin/python analysis/c11_exposure.py analysis/experiments/<fresh-name>.json   # refresh the cohort count after fixtures update
 ```
 
