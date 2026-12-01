@@ -201,5 +201,5 @@ E2 (owner's player-first bar; contracts [v2](analysis/c11_contract_v2.json)/[v3]
 56 exposed games, learned minutes versus native: player-points CRPS −2.2% (familywise game −0.137 to −0.005 points), minutes −8.0%, critical stars −0.9% (85 rows),
 team points +0.8% (−0.9% to +2.4%); [independent accounting](analysis/experiments/20261201_c11_e2_development_audit_v1.json) agrees. The law ships as the engine's default-off `minute_law` option
 (one pass re-lays each world's own tables; a second native pass would double the nightly's 1,667 world-generation seconds). [Train/serve parity](analysis/experiments/20261201_c11_e2_parity_audit_v1.json)
-is exact and option-off [reproduction](analysis/experiments/20261201_c11_e2b_reproduction_v1.json) bit-identical; E2b re-checks development on that path (pending). Confirmation is unopened;
+is exact and option-off [reproduction](analysis/experiments/20261201_c11_e2b_reproduction_v1.json) bit-identical; [E2b](analysis/experiments/20261201_c11_e2b_development_v1.json) on that path: player points −2.3%, minutes −8.1%, team +0.3%; every frozen check passed. Confirmation is unopened;
 its claim is actual-participant (conditional), and production rosters list non-participants the law never saw (see HANDOFF).

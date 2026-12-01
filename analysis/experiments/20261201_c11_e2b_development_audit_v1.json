@@ -1,0 +1,26 @@
+{
+  "kind": "C11 E2b development independent accounting",
+  "checks": {
+    "games": 56,
+    "worlds_checked": 56000,
+    "max_abs_point_identity": 0.0,
+    "crps_cells": 168,
+    "max_crps_difference": 3.907985046680551e-14,
+    "independent_player_points_vs_native": {
+      "games": 56,
+      "relative_change_equal_game": -0.02027452573556791,
+      "ci95_game": [
+        -0.034456367768486935,
+        -0.00576154422468205
+      ]
+    },
+    "mean_rewrite_seconds_per_1000_worlds": 1.4695453013238355,
+    "mean_game_seconds_one_arm": 68.68190326103493
+  },
+  "fresh_process_replay": {
+    "game_id": "401810346",
+    "arrays": 19,
+    "all_identical": true
+  },
+  "production_changed": false
+}

@@ -1,4 +1,4 @@
-# Handoff — C11 commitment unfinished; E2 development passed; production option built; E2b, confirmation and delivery remain
+# Handoff — C11 commitment unfinished; E2 and E2b development passed; confirmation (calendar-gated) and delivery remain
 
 This is the sole executable charter. [AGENTS](AGENTS.md) owns rules, [MODEL](MODEL.md) evidence/contracts,
 [PLAN](PLAN.md) strategy, [README](README.md) commands. Production remains engine-v1.3-r3/report-bands-v1/team-pathway-v1.
@@ -6,8 +6,8 @@ No release/import; owner 8766 stays running. No C12 exists until C11 passes conf
 
 ## Status
 
-**Product acceptance: unmet. E2 work readiness 70%** (checkpoints 1–3 accepted; confirmation/delivery 30% open). Spent 156,000 of 886,000
-worlds (E1 76,000; E2 development 72,000; wiring/reproduction 8,000) and 0 of 8 fit hours; no budget reset.
+**Product acceptance: unmet. E2 work readiness 70%** (checkpoints 1–3 accepted; confirmation/delivery 30% open). Spent 224,000 of 886,000
+worlds (E1 76,000; E2 development 72,000; E2b 57,000; wiring, rehearsal and integration runs 19,000) and 0 of 8 fit hours; no budget reset.
 
 - **E1 (learned rotations) closed:** recorded rotations leave team points unchanged (+1.2%) while player points gain 22% from minute totals alone; 88% of team-score variance is make/miss noise
   ([oracle](analysis/experiments/20261201_c11_oracle_v1.json), [floor](analysis/experiments/20261201_c11_team_floor_v1.json)).
@@ -24,7 +24,9 @@ worlds (E1 76,000; E2 development 72,000; wiring/reproduction 8,000) and 0 of 8 
   **Limit:** the law was fitted on participants, but production rosters list players who may not play: two/four/six extra non-playing bench players lower top-five minutes 0.7/1.3/1.7
   ([sensitivity](analysis/experiments/20261201_c11_e2_roster_sensitivity_v1.json)). Contract v4 registers an operational diagnostic on retained pre-tip states, reported after the reading;
   a familywise player-points CRPS upper bound above +1.0% blocks enabling the option.
-- **E2b (frozen in v4, pending):** the single-pass finalist on the same 56 exposed games (56,000 worlds) must pass the unchanged v2 development rule. Fail = audited stop; the confirmation is not opened on a design that lost its development result.
+- **E2b passed** ([receipt](analysis/experiments/20261201_c11_e2b_development_v1.json), [accounting](analysis/experiments/20261201_c11_e2b_development_audit_v1.json)): the single-pass finalist on the same 56 games
+  lowers player-points CRPS 2.3% versus native (familywise 95% game −0.136 to −0.006 points) and 2.1% versus bridge, minutes 8.1%, assists 2.6%, rebounds 2.1%, 3PM 0.9%, both halves lower;
+  team points +0.3% (−1.4% to +1.9%); critical stars unchanged (85 rows); every frozen check passed and it matches the two-pass result within 0.5%. A fresh-process replay is bit-identical.
 
 ## Confirmation evidence
 
@@ -40,19 +42,19 @@ Not counted until accepted. Done and verified ([build audit](analysis/experiment
 1. **Rows** (`c11_rows.py`): the unchanged C04 `features()` reproduces all 96,632 cached rows exactly; 2026-27 rows through 2026-11-22 built (private).
 2. **Dated refit** (`c11_refit.py`): origins cutoff−31 days, −5 months, −12 months; byte-identical to C05 at 2025-12-31; fitted at 2026-11-22 (weight 0.499); refuses a cutoff on or after the
    first confirmation date. Production nodes (v1.3) train through 2026-06-30, so are causal for the cohort.
-3. **Option, harness and audits** (`learned_minutes.py`, `c11_single.py`, `c11_parity.py`, `c11_integration.py`). Rehearsal of the three-arm confirmation path on exposed game 401909960: 206 s for 3,000 worlds;
+3. **Option, harness and audits** (`learned_minutes.py`, `c11_single.py`, `c11_parity.py`, `c11_integration.py`). Three-arm rehearsal on an exposed game: 206 s;
    re-laying tables costs 1.7 s per 1,000 worlds.
 4. **Confirmation runner** (`c11_confirm.py`): freeze manifest hashing code, nodes, refit, rows and production feature rows; opening needs a committed, pushed, unchanged freeze, clean code
    and 150 eligible finals; ten workers; one reading over 15 contrasts. Tests cover each refusal and known-good/known-bad readings.
 
 Remaining, in order:
 
-5. **E2b:** `c11_single.py develop`, `summarise`, then `c11_single_audit.py` (about six minutes at ten workers); commit.
-6. **Freeze, then open** when 150 eligible finals exist: `c11_confirm.py freeze`, commit, push, `open-check`, `run` (about 55 minutes at ten workers), `c11_parity.py cohort --rows <confirmation rows>`,
-   `summarise` once. Pass: set `minute_law` in `ENGINE` (new runtime id), copy the refit artifacts to a stable `data/models` path, fresh full online nightly inside 3,600 seconds, affected views (the
-   app's minute targets must show learned means), bundles, data-free shell, fresh finalist reproduction. Fail: record what is ruled out and stop; the evidence is consumed.
+5. **Freeze, then open** when 150 eligible finals exist (the freeze may be re-made until opening, never after): `c11_confirm.py freeze`, commit, push, `open-check`, `run` (about 55 minutes at ten workers),
+   `c11_parity.py cohort --rows <confirmation rows>`, `summarise` once, then the operational diagnostic. Pass: set `minute_law` in `ENGINE` (new runtime id), copy the refit artifacts to a stable `data/models` path,
+   fresh full online nightly inside 3,600 seconds (expect about +10% world time), affected views (app minute targets must show learned means), bundles, data-free shell, fresh finalist reproduction.
+   Fail: record what is ruled out and stop; the evidence is consumed.
 
-Reserves: confirmation 450,000 worlds, release 192,000, reproduction 2,000, contingency 19,000 after E2b.
+Reserves: confirmation 450,000 worlds, release 192,000, reproduction 2,000, contingency 18,000.
 
 ```sh
 .venv/bin/python scripts/smoke.py   # 117 checks: its saved-chunk replay skips itself after any engine source change; run smoke.replay_saved_chunk by hand
@@ -63,5 +65,4 @@ Reserves: confirmation 450,000 worlds, release 192,000, reproduction 2,000, cont
 ```
 
 C08 remains unfinished at 15%; preserve `data/derived/experiments/c08_prospective_index_v3/initial/index.json`; its daily capture (`analysis/c08_prospective.py collect --day <ET today>`)
-is optional no-model evidence, uncaptured days stay lost (captured through 2026-12-01). A failed confirmation or exhausted budget leaves C11 unfinished: record what is ruled out and the next
-discriminating experiment; never relax gates or relabel opened games.
+is optional no-model evidence, uncaptured days stay lost (captured through 2026-12-01).

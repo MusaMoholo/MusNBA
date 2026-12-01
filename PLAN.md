@@ -22,8 +22,8 @@ or supporting tool. Revisit actor learning only with convergence/information-par
 C08 remains unfinished while its prospective cohort accumulates evidence. C09/C10 finished research without their promised major product
 advance; that commitment remains unmet. C11 commits to delivering material player/team forecast improvement. Learned rotations ended at the ceiling
 test: recorded rotations leave team points unchanged, all player headroom is minute totals, and team-score spread is 88% make/miss noise given attempts.
-On the owner's player-first bar, E2's dated learned minutes passed development (player points −2.2%, minutes −8.0%, team +0.8%); they ship as a default-off
-engine option and await one confirmation reading on unopened games (see HANDOFF). C11 stays open.
+On the owner's player-first bar, dated learned minutes passed development on the shipped single-pass path (player points −2.3%, minutes −8.1%, team +0.3%); a default-off engine
+option awaits one confirmation reading on unopened games (see HANDOFF). C11 stays open.
 
 Follow [AGENTS](AGENTS.md): measured error → admissible signal → credible competing models → end-to-end benefit.
 MODEL owns results and limits; HANDOFF owns the executable contract. Research work cannot substitute for product acceptance.
