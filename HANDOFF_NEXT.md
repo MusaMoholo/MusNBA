@@ -31,8 +31,8 @@ worlds (E1 76,000; E2 development 72,000; E2b 57,000; wiring, rehearsal and inte
 ## Confirmation evidence
 
 [Exposure ledger](analysis/experiments/20261201_c11_exposure_v1.json): every January–April 2026 game and all 246 games 2026-10-20..11-22 are opened; the cohort is the first 150 final 2026-27
-regular/Cup-group games dated 2026-11-23 or later (13 in stale fixtures; projected 150 by about December 21, none December 4–11: refresh first). At 150 games a true 2% player-points
-gain is detected 97%, 1% 32%; the team limit passes roughly one time in three at the development estimate. Failure consumes the single reading. Open no game dated 2026-11-23 or later before the freeze.
+regular/Cup-group games dated 2026-11-23 or later (13 in stale fixtures, about December 21 projected: refresh first with the daily nightly, keeping lineups retained for the operational diagnostic). At 150 games a true 2% player-points
+gain is detected 97%, 1% 32%; the team limit passes about two times in three at E2b's estimate (rough normal approximation). Failure consumes the single reading. Open no game dated 2026-11-23 or later before the freeze.
 The claim is actual-participant (conditional): it certifies neither availability nor DNP skill; pre-tip skill accrues only from retained forecasts after release.
 
 ## Checkpoint 4 build (30%): confirmation and delivery

@@ -52,7 +52,7 @@ node analysis/pwa_import_check.mjs --url <shell-url> --bundle <bundle.musnba.gz>
 ```
 
 The inherited smoke/fault commands remain regression checks; the C01 inventory records their protection and gaps. A passing count is not predictive validation.
-Pure docs/research checkpoints do not trigger a full production refresh.
+
 
 C01 provides separate synthetic/fault and pinned-source checks:
 
