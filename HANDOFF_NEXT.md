@@ -49,10 +49,10 @@ Not counted until accepted. Done and verified ([build audit](analysis/experiment
 
 Remaining, in order:
 
-5. **Freeze, then open** when 150 eligible finals exist (the freeze may be re-made until opening, never after): `c11_confirm.py freeze`, commit, push, `open-check`, `run` (about 55 minutes at ten workers),
-   `c11_parity.py cohort --rows <confirmation rows>`, `summarise` once, then the operational diagnostic. Pass: set `minute_law` in `ENGINE` (new runtime id), copy the refit artifacts to a stable `data/models` path,
-   fresh full online nightly inside 3,600 seconds (expect about +10% world time), affected views (app minute targets must show learned means), bundles, data-free shell, fresh finalist reproduction.
-   Fail: record what is ruled out and stop; the evidence is consumed.
+5. **Freeze, then open** when 150 eligible finals exist (re-freezing is allowed until opening): `c11_confirm.py freeze`, commit, push, `open-check`, `run` (about 55 minutes at ten workers),
+   `c11_parity.py cohort --rows data/derived/experiments/c11_rotation_process_v1/confirmation/rows_<last date>.parquet`, `summarise` once, then the operational diagnostic. Pass: set `minute_law` in `ENGINE`
+   (new runtime id), copy the refit artifacts to a stable `data/models` path, run a fresh full online nightly inside 3,600 seconds (about +10% world time), check affected views (app minute targets must
+   show learned means), bundles, data-free shell and a fresh finalist reproduction. Fail: the evidence is consumed; record what is ruled out.
 
 Reserves: confirmation 450,000 worlds, release 192,000, reproduction 2,000, contingency 18,000.
 
