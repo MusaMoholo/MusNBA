@@ -1,0 +1,55 @@
+{
+  "chunk": "C11",
+  "version": 2,
+  "experiment": "E2 dated learned minutes (player-first)",
+  "status": "Frozen 2026-12-01 after the owner chose the player-first bar and before any E2 returned-world outcome. E1 (rotations) is closed by analysis/experiments/20261201_c11_oracle_v1.json; contract v1 stays immutable.",
+  "owner_decision": "2026-12-01: keep >=1% player-points and >=3% minute CRPS gains with simultaneous bounds; replace 'team points >=1% better' by team non-inferiority (team-points CRPS upper bound <= +1.0%). C11 closes only if E2 meets these frozen criteria on unopened games and the finalist is delivered.",
+  "question": "Do dated learned-minute laws with legal exact decoding lower player-points and minute CRPS versus native and its compatible control on unopened games, while team outcomes stay non-inferior?",
+  "chain": {
+    "measured_error": "E1 ceiling test: recorded minutes alone lower player-points CRPS 19.5% and leave team points unchanged; timing adds nothing. C05 learned minutes captured about 15% of that headroom (player points -3.0%, minutes -7.7% returned, team +0.5%, 20 games).",
+    "admissible_signal": "C04/C05 dated own-history and roster features only; current labels, starters and targets are refused by the causal boundary. A pre-game team-strength gap/rest screen moves minute MAE by less than 0.3% (analysis/experiments/20261201_c11_context_signal_v1.json) and is not built.",
+    "end_to_end_benefit": "Returned player and team distributions after the shared legal decoder, Rule 3 legality, roster mapping and OT."
+  },
+  "slate": {
+    "already_compared_on_exposed_development_games": "Six distinct minute laws: C04 A (ridge + empirical residual), B (LightGBM quantile), C (analogue library); C05 A (ridge + whole-team empirical residual), B (latent logistic), C (learned mixture of A and the dated legacy-normal law). Only C05-C passed every minute gate (analysis/experiments/20261126_c05_minute_screen_v1.json); selection exposure on those 200 games is recorded and does not reset.",
+    "finalist": "C05-C lineage with the unchanged recipe (ridge lambda 100 on the 23 C04 features; one mixture weight learned on the final month before the cutoff). Dated refit for confirmation moves the three ridge origins and the weight window by the same offsets from the cutoff (cutoff-31 days; -5 months; -12 months). Code, fit artifacts and contract hashes are pinned before confirmation opens.",
+    "no_new_laws": "No new minute law is built: three further families would target the same information, and the only new admissible signal screened is immaterial."
+  },
+  "development": {
+    "reuse": "C05's first-20 retained arms (native, bridge, C) on the exposed development games, known since 2026-11-26.",
+    "expansion": "The 36 systematic games used by C11 V1b (every fifth of the other 180 in ET date/game ID order), arms C and bridge, 1,000 worlds each, same engine/seeds/decoder as C05; stored native worlds as native reference.",
+    "worlds": 72000,
+    "proceed_to_confirmation_freeze_only_if_all": [
+      "pooled 56 games: player-points CRPS relative change <= -1.0% versus native AND bridge, both 500-world halves lower versus both",
+      "player minute CRPS relative change <= -3.0% versus native",
+      "point estimates within limits: REB/AST CRPS +0.05, 3PM +0.02, team-points CRPS +1.0% relative, total/margin +0.15, win Brier +0.01, 80%-coverage distance +3 points for MIN/PTS/team points/total/margin",
+      "critical (usage >=0.25) PTS and 3PM relative point change <= +2%; rows and games reported, below 200 rows it is a caution that still blocks one-shot confirmation spending when exceeded"
+    ],
+    "otherwise": "Audited stop; unspent worlds retained; no relaxed rule."
+  },
+  "confirmation": {
+    "cohort": "The first 150 final 2026-27 regular-season and Cup-group games with ET date >= 2026-11-23, in ET date/game ID order, from analysis/experiments/20261201_c11_exposure_v1.json's rule. Exactly 150; later games stay unopened.",
+    "opening": "Only after the recipe, refit fits, harness code and this contract are hashed, committed and pushed. One registered reading; failure consumes the evidence and never licenses retuning against it.",
+    "claim": "Actual-participant replay (conditional diagnosis), labelled as such; it does not certify availability or pre-tip operational skill.",
+    "arms": "finalist, native control (current production engine on the same inputs), bridge (native minutes through the same decoder), 1,000 worlds each, identical seeds.",
+    "benefit": "Player-points CRPS relative change <= -1.0% versus native and bridge with familywise game and ISO-week upper bounds < 0; minute CRPS <= -3.0% versus native with upper bound < 0; both simulation halves lower.",
+    "harm_upper_bounds": "REB/AST +0.05, 3PM +0.02 CRPS; total/margin/energy +0.15; win Brier +0.01; team-points CRPS +1.0% relative; critical MIN/PTS/3PM +2% relative with >=200 rows and >=30 games; 80%-coverage distance +3 points for MIN/PTS/team points/total/margin. Bias and 50/80/95% coverage reported.",
+    "multiplicity": "Bonferroni over the 15 registered contrasts (4 benefit, 11 harm); 10,000 paired game and ISO-week block resamples, seed 20261125.",
+    "precision": "At 150 games the familywise design detects a true player-points gain of 2% with 97% power and 1% with 32% (C11 exposure receipt); a pass requires the observed bounds, not power."
+  },
+  "delivery": "Closure additionally requires fresh finalist reproduction, legal final distributions after decoders, runtime/integration on production inputs (availability branches), AGENTS' fresh full online nightly, affected forecasts/views/season/bundles, and the data-free shell. No premature publication.",
+  "budget": {
+    "worlds_remaining_before_E2": 810000,
+    "allocation_worlds": {"development_expansion": 72000, "reproduction": 10000, "confirmation_reserve": 450000, "release_generation_reserve": 200000, "contingency": 78000},
+    "note": "The unspent short-development allocation joins contingency because C05's first-20 retained arms are reused. No budget renewal.",
+    "fit_hours": {"ceiling": 8, "spent": 0},
+    "threads": "Ten heavy threads total; BLAS/Arrow 1."
+  },
+  "faults_required": [
+    "future or same-day history in minute features is refused (C04 causal boundary)",
+    "illegal minute vector, fewer than five players or a schedule that misses its targets is refused (C05 decoder)",
+    "refit cutoff on or after the first confirmation date is refused",
+    "confirmation refuses to open without hashed recipe, fit artifacts and a pushed commit, or with fewer than 150 final eligible games"
+  ],
+  "production_changed": false
+}

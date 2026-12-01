@@ -1,0 +1,52 @@
+{
+  "kind": "C11 E2 information screen on training-only windows; no development-panel outcome",
+  "context_features": [
+    "gap",
+    "absgap",
+    "absgap_x_alloc",
+    "gap_x_alloc",
+    "b2b_own",
+    "b2b_own_x_alloc",
+    "b2b_opp",
+    "rest_own",
+    "home"
+  ],
+  "ridge_lambda": 100,
+  "windows": [
+    {
+      "train_through": "2024-12-31",
+      "validate": [
+        "2025-01-01",
+        "2025-06-30"
+      ],
+      "player_games": 15696,
+      "minute_mae_base": 4.415752429262001,
+      "minute_mae_with_context": 4.419795130172153,
+      "relative_change": 0.0009155180175774991
+    },
+    {
+      "train_through": "2025-06-30",
+      "validate": [
+        "2025-07-01",
+        "2025-12-31"
+      ],
+      "player_games": 10685,
+      "minute_mae_base": 4.396884956320149,
+      "minute_mae_with_context": 4.387225493386591,
+      "relative_change": -0.002196887803414871
+    },
+    {
+      "train_through": "2025-09-30",
+      "validate": [
+        "2025-10-01",
+        "2025-11-30"
+      ],
+      "player_games": 6466,
+      "minute_mae_base": 4.40778411400303,
+      "minute_mae_with_context": 4.395001010782595,
+      "relative_change": -0.002900120080705393
+    }
+  ],
+  "reading": "Team-strength gap and rest move minute MAE by less than 0.3% in every window (one window worsens), so pre-game competitiveness is not a material recoverable-error source for minutes; no new minute law is built on it.",
+  "production_changed": false
+}
