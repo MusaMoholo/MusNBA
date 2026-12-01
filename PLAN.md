@@ -19,28 +19,28 @@ C02/C03/C06 possession/actor challengers earn no useful gain; resource/package l
 C04/C05/C07 find conditional player skill but fail player/team/calibration qualification. MODEL owns numerical results and unresolved
 confounds. Production stays fixed. New chunks need a measured defect and admissible signal, rather than another plausible mechanism
 or supporting tool. Revisit actor learning only with convergence/information-parity evidence.
-C08 remains unfinished while its authorised prospective cohort accumulates evidence. C09's full-history shooting laws converge
-but earn no useful probability gain; no accuracy improvement or release. C10's converged full-history comparison earns small separate-head choice skill below its useful threshold;
-shared models establish no useful advantage. Audits/reproduction are complete; no release. C11 now tests learned legal rotation processes
-against the learned-minute/decoder comparator: preserve individual minute/player gains while improving joint team forecasts. Its benefit remains unproven.
+C08 remains unfinished while its prospective cohort accumulates evidence. C09/C10 finished research, not their promised major product
+advance: no qualifying complete-game gain or release. That commitment remains unmet. C11 commits to delivering material player/team
+forecast improvement; learned rotations are its first proposed experiment. Before fits, establish recoverable error, fair competing models,
+and an affordable independent confirmation/release route. Rotation timing is a hypothesis, not the definition of success.
 
 Follow [AGENTS](AGENTS.md): measured error → admissible signal → credible competing models → end-to-end benefit.
-MODEL owns results and limits; HANDOFF owns the executable contract. Research completion and production qualification remain separate.
+MODEL owns results and limits; HANDOFF owns the executable contract. Research work cannot substitute for product acceptance.
 
 ## Medium term — spend effort where it can change results
 
 Select each next bottleneck by measured headroom, support, uncertainty, end-to-end value and cost. Cheap diagnostics precede
 expensive complete-game confirmation.
 
-|Finding|Possible next chunk|Substantial deliverable even if a challenger fails|
+|Finding|Possible experiment|Required predictive evidence|
 |---|---|---|
-|Knowing participation/minutes removes much error|Better dated roster/absence inputs and joint role/minute forecasts|Reusable causal input coverage and validated availability/minutes training/evaluation pipeline|
-|Timing/opportunity counts dominate|Possession/restart/clock state and opportunity modelling|Audited state-transition representation and independently checked event/opportunity model|
-|Opponent or zone effects are too weak or inaccurate|Shared team defence, lineup/likely-defender effects and zone-specific opportunity/conversion models|Reusable opponent/zone features and response tests, with honest source limits and end-to-end comparison|
-|Observed-context event probabilities are weak|Player/team/context strength, shrinkage and event-rate modelling|Shared causal feature/training interface with measured component skill and reusable baselines|
-|One-step predictions look sound but full games drift|Joint dynamics, shared game/team factors or an alternative coherent generator|A swappable coherent challenger and rollout diagnostics, rather than more isolated patches|
-|Simple baselines beat the engine broadly|Challenge the architecture immediately|A fair, reproducible alternative modelling path; no obligation to preserve the sixteen-node design|
-|Marginals are reasonable but wins/tails are wrong|Dependence and probability calibration|A learned, validated joint uncertainty layer; no arbitrary spread multiplier|
+|Participation/minutes dominate|Dated availability and joint role/minute laws|Real pre-tip support; retained player gains and safe joint team forecasts|
+|Timing/opportunity counts dominate|Possession/clock/opportunity models|Predictable dated signal improves returned player/team distributions|
+|Opponent/zone effects are inaccurate|Team defence and zone opportunity/conversion laws|Incremental probability skill transfers to complete games|
+|Observed-context probabilities are weak|Shared player/team/context strength|Strong-baseline gains survive free-running generation|
+|One-step skill disappears in games|Rotation/dependence or replacement generator|A coherent challenger improves final distributions, not just its component scores|
+|Simple baselines win broadly|Architecture replacement|Fair information/history, held-out joint gains and feasible runtime|
+|Marginals hold but wins/tails fail|Learned dependence/calibration|Joint gains without unacceptable player/team harms|
 
 These are options, not a queue; findings can split, combine or eliminate them. Source limits remain explicit. Causal team/context
 information is allowed: player-first means accurate coherent individuals and sums, not a ban on team information. A team-only
@@ -58,7 +58,9 @@ paths. Season tuning/interface polish remain maintenance until game accuracy imp
 
 ## How chunks make progress
 
-AGENTS owns checkpoint, validation and delivery rules. Select one measured bottleneck, compare distinct credible models and report
-capability separately from forecast gains. After two chunks without meaningful end-to-end gains, prioritise a data/architecture
-challenge over another local tweak. A failed decision stays failed; the next charter changes. Production qualification remains
-independent of research completion.
+AGENTS owns acceptance and delivery. Work one bottleneck at a time and compare credible MVPs cheaply before integration.
+Repeated losses trigger a data/representation review, not another numbered completed chunk. Register changed approaches prospectively;
+preserve all attempts, exposure and cumulative costs. An exhausted experiment ends; the product commitment remains unfinished.
+No automatic budget renewal, threshold relaxation, confirmation reuse or replacement of forecast benefit with tooling/UI.
+Close only after material player/team gains are independently confirmed and delivered. This cannot guarantee a scientific win within
+a finite budget; it prevents reporting research completion as fulfilment of the product commitment.

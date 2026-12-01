@@ -75,7 +75,7 @@ The separate browser/release commands above cover UI/delivery; research commands
 Research is isolated from serving/release. Completed stages refuse overwrite; expansion requires the frozen survivors. Private
 fits, draws and worlds remain ignored. MODEL links numerical decisions; contracts/receipts retain exact recipes and namespaces.
 
-|Completed research|Fresh reproduction command after `.venv/bin/python`|
+|Closed research experiments; product acceptance separate|Fresh reproduction command after `.venv/bin/python`|
 |---|---|
 |C02/C03 possession learners; C04 joint minutes|`analysis/c02_reproduce.py`, `analysis/c03_reproduce.py`, `analysis/c04_reproduce.py`: each has `source` and `run --output <new-private-directory>`|
 |C05 minute uncertainty and exact rotations|`analysis/c05_reproduce.py --output data/derived/experiments/c05_reproduction_v1`|

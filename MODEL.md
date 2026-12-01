@@ -119,6 +119,8 @@ For multiple MVPs, freeze the initial family/configuration slate, equal training
 finalists and total compute/stopping budget before outcomes. Log every attempted recipe, including failures. Include all development
 comparisons in multiplicity/selection-aware uncertainty; selecting a finalist does not reset exposure. Short complete-game tests can
 inform the shortlist, but their games remain selection data. A best development score is not independently confirmed improvement.
+Product-chunk acceptance additionally requires the frozen material benefit and delivery; negative experiments cannot close it. Establish an adequate independent confirmation/release route before
+large fits; unavailable evidence leaves the commitment unfinished. Historical research-completion receipts keep their original meaning.
 
 The measurement basis is [proper probability scoring](https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jasa.pdf)
 and [chronological forecast evaluation](https://otexts.com/fpp3/toolbox.html#time-series-cross-validation). The specific architecture,
@@ -182,7 +184,7 @@ The authorised [prospective capture](analysis/experiments/20261130_c08_prospecti
 seven games/249 player entries, 11.9–14.9 hours before tip. These are source observations with zero labels/certified forecasts.
 C08's contracts/decisions remain unchanged during later research.
 
-C09 is complete at 100% deliverables; **none qualifies; production unchanged**. The [matched screen](analysis/experiments/20261130_c09_events_v1.json)
+C09 research is complete; **major product commitment unmet; none qualifies; production unchanged**. The [matched screen](analysis/experiments/20261130_c09_events_v1.json)
 scores 35,168 shots/200 exposed games after seven scoring-identity exclusions. Three families train on 668,376 shots and converge.
 Best nonlinear log loss is 0.729534 versus native 0.729030 nats/shot (lower better): change +0.000503, 95% game −0.000696 to +0.001720;
 six-contrast game/week upper bounds +0.002111/+0.002839. Required useful change: −0.005. It beats league-zone by 0.016794 but cannot
@@ -190,7 +192,7 @@ expand beyond two-game wiring. Independent probability/decision accounting and 3
 origin-updated profiles differ from C09's frozen Dec-31 histories, limiting architecture attribution. [Fresh reproduction](analysis/experiments/20261130_c09_reproduction_v1.json)
 exactly matches six selections, three fits, all shot probabilities and four worker replays: 12,000 new worlds, 217.8 fitting seconds.
 [Closure](analysis/experiments/20261130_c09_completion_v1.json): reusable shooting capability, completed negative search, no major accuracy advance.
-C10 is complete at 100% deliverables; **no qualifier or release**. [Matched scoring](analysis/experiments/20261130_c10_events_v1.json)
+C10 research is complete; **major product commitment unmet; no qualifier or release**. [Matched scoring](analysis/experiments/20261130_c10_events_v1.json)
 and [independent accounting](analysis/experiments/20261130_c10_score_audit_v1.json) agree on 47,284 choices/200 exposed games.
 Three converged models use 893,079 common training choices. Best separate-head log loss is 3.190947 versus native 3.194719 nats/choice
 (lower better): change −0.003772, 95% game −0.005422 to −0.002118; eight-contrast game/week upper bounds −0.001483/−0.001472.
@@ -201,4 +203,5 @@ All three two-game adapters pass; independent 3,270 scalar/half and 30 joint sco
 [Fresh reproduction](analysis/experiments/20261130_c10_reproduction_v1.json) matches all selections/refits/curves/files, 189,136 probability
 vectors and four worker replays. Total: 10,000 new worlds; 22,950.3 fitting seconds (upper accounting), below 28,800.
 [Closure](analysis/experiments/20261130_c10_completion_v1.json): small observed-choice skill, no qualifying complete-game gain or major accuracy advance.
-C11 tests legal rotation processes against learned-minute decoding; existing minute skill does not prove the new mechanism will work.
+C11's product commitment is material delivered player/team improvement; rotations are its first proposed experiment. Existing minute
+skill does not prove the mechanism or establish a viable confirmation/release route.

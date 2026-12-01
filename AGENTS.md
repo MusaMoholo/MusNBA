@@ -27,12 +27,13 @@ Historical receipts, configurations and qualification contracts are evidence, ne
 - Architecture, data preparation, learners, labels, metrics, tests, gates and workflow are all reviewable.
   The existing architecture is an incumbent, not a requirement. Simple baselines and alternative coherent models must compete fairly.
   Do not spend chunks on a plausible mechanism without evidence of material recoverable error.
-- Accuracy gains cannot be guaranteed. Every charter must precommit a substantial reusable accuracy capability as well as a bounded
-  modelling decision. Capability delivery alone is not major product progress. If forecasts do not improve, say so plainly.
+- A product chunk commits to material, confirmed forecast benefit delivered to the product. Precommit that outcome and a reusable
+  accuracy capability. Individual models can fail; finished experiments, tools or knowledge cannot satisfy product acceptance.
+  If forecasts do not improve, the product commitment remains unfinished.
 - Model chunks compare several credible, distinct working MVPs for one bottleneck before developing one or two finalists.
   Reuse accepted infrastructure; freeze the slate, fair inputs, selection/multiplicity and total budget before outcomes. Minor
   parameter changes do not count as alternatives. Reject losers cheaply; do not fully build a favourite before comparing options.
-  Cosmetic UI, more tests or knowledge alone cannot fulfil a promised working capability.
+  Reserve costly integrations/fresh refits for qualifiers; audit rejected MVPs proportionately. Cosmetic UI/tests/knowledge cannot substitute for benefit.
 - Write the chain from measured error to admissible predictive signal to end-to-end benefit. Oracle headroom alone is insufficient.
   Every experiment names its decisive contrast and remaining confounds. Prefer a plain supervised task before complex integration.
 - Give challengers a credible chance: common supported history, strong baselines and training-only convergence/learning evidence.
@@ -40,7 +41,7 @@ Historical receipts, configurations and qualification contracts are evidence, ne
 - Validate the final returned distribution after constraints, roster mapping and decoders.
 - Reuse infrastructure; new tools must directly enable the modelling decision. They are supporting cost, never fallback product success.
   After a loss, state what was ruled out, what remains unresolved and which next experiment would distinguish those explanations.
-- Keep one main bottleneck in progress. Evidence determines the next chunk; later directions stay provisional.
+- Work one bottleneck at a time. Evidence selects the next registered experiment within the open chunk; later directions stay provisional.
   Make routine choices independently. Ask only for genuine product/source decisions unavailable in connected evidence.
 - Explain results in high-level English: what was measured, units, sample size, whether higher/lower is better, change and uncertainty.
   Explain unfamiliar metrics/parameters; distinguish test passes, diagnostic responses and forecast accuracy. Label illustrative numbers.
@@ -50,16 +51,17 @@ Historical receipts, configurations and qualification contracts are evidence, ne
 
 Only the next chunk is executable and detailed. HANDOFF must specify its question, committed deliverables, evidence boundaries,
 3–5 modular checkpoints, dependencies, acceptance, failure route, compute limits and exact first actions.
-Checkpoint weights total 100%; report accepted deliverables separately from accuracy gains. No inherited overall percentage,
-artificial ten-rung ladders or acceptance credit for launching jobs. Print progress at accepted checkpoints and long-job milestones.
-Estimate time only from measured logs.
+Checkpoint weights total 100%; report work readiness separately from product acceptance. Never mark the product chunk complete from
+research percentages. No inherited overall percentage or credit for launching jobs. Print accepted checkpoints/long-job milestones;
+estimate time only from measured logs.
 
 Each checkpoint: relevant tests/accounting, refresh affected canonical docs, inspect staged changes, commit and push before dependent work.
 Session stops checkpoint resumable commands, log/session/namespace, completed counts, blockers and the exact next action.
-At chunk closure: state skill change, capability delivered, limitations and model/release status; replace HANDOFF with the next
-concrete 0% charter. PLAN keeps only conditional future directions. Missing committed deliverables leave the chunk unfinished.
-A completed negative search is reported as such, never relabelled a major product advance because engineering checkpoints passed.
-Lead closure reports with forecast effect and model/release status; give deliverable completion separately.
+Close a product chunk only after precommitted material benefit is independently confirmed and delivered. Then report effect, capability,
+limitations/release status and replace HANDOFF with the next 0% charter. PLAN keeps conditional directions. Missing deliverables,
+negative experiments or exhausted budgets leave the commitment unfinished; no automatic renumbering, budget renewal or substitute success.
+Freeze each new experiment prospectively; never relax gates or repeatedly probe confirmation to obtain a win. Historical receipts stay
+immutable research records, not proof of product acceptance. Lead reports with forecast/release effect; give work completion separately.
 
 ## Evidence and safety
 
