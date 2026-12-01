@@ -1,0 +1,57 @@
+{
+  "chunk": "C11",
+  "version": 1,
+  "status": "Frozen 2026-12-01 before any C11 oracle, model or candidate outcome. Development games are the exposed B1 200; no confirmation outcome is read.",
+  "question": "Can a learned, legal, state-aware rotation process lower player-points AND team-points CRPS by at least 1% (rotation candidates also minute CRPS by 3%) versus native and compatible control, and keep that benefit on never-opened games?",
+  "commitment": "Material, independently confirmed player and team forecast benefit delivered to the product. Research completion, a negative experiment, exhausted budget or missing confirmation games leave it unfinished.",
+  "chain": {
+    "measured_error": "C05 learned minutes cut minute CRPS 9.1% planned (7.7% returned) and player-points CRPS 3.0%, but left team-points CRPS unchanged (+0.5%, 20 games) and worsened critical stars 2.49%. S06 recorded exits in close games 15.31% vs 11.91% simulated and foul-trouble exits 26.98% vs 20.15%.",
+    "admissible_signal": "Dated rotation histories, roles, current five/bench, stint and rest time, period/clock, margin and fouls before each decision. No future stint length, tracking or outcome-conditioned replacement.",
+    "end_to_end_benefit": "Returned player and team distributions after legal constraints, roster mapping and decoders."
+  },
+  "populations": {
+    "development": "B1 200 exposed games, ET date/game ID order (analysis/experiments/20261201_c11_exposure_v1.json). Development only; never confirmation.",
+    "confirmation": "Unopened 2026-27 regular-season and Cup-group games with ET date >= 2026-11-23. Opens only when >=150 are final after the recipe, fits and hashes are frozen; one reading.",
+    "claim_type": "Actual-participant replay (conditional model diagnosis). It does not certify availability or pre-tip operational skill; the release path additionally needs serving-input support.",
+    "history": "Retained December 2022-December 2025 training history for development fits; confirmation refit uses history through 2026-11-22 with the unchanged selected recipe."
+  },
+  "viability_v1": {
+    "name": "Rotation-knowledge ceiling",
+    "question": "How much player/team CRPS could perfect rotation knowledge ever buy under the fixed event engine?",
+    "design": "Replay recorded regulation fives per second (rotation oracle) and, separately, recorded regulation minutes decoded by C05's exact decoder (minutes oracle) through the unchanged engine with the engine's per-game seeds. V1a: the 20 C05 games, both oracles, compared with C05's retained native, bridge (compatible control) and learned-minute (C) arms. V1b: every fifth of the other 180 exposed development games in ET date/game ID order, rotation oracle only, compared with stored native worlds. Games with unmappable recorded players or any second without exactly five players are excluded and listed, never repaired. A first launch used a retained-control reference that does not exist for most games; it produced zero outcomes (every game stopped at that check) and its namespace is preserved at ~/Basketball_archive_ops/c11_oracle_missing_control_fault_20261201 before this pre-outcome redesign.",
+    "decisive_contrast": "rotation oracle vs native on team-points CRPS (product reference), plus rotation oracle vs minutes oracle (V1a) to separate timing/lineup structure from minute knowledge.",
+    "confounds": "Recorded rotations leak realised-game information (blowouts, fouls), so ceilings overstate any forecast. Oracle arms use recorded minutes as foul-out replacement tie-break. OT keeps the last regulation five (as native).",
+    "primary": "Relative change in team-points CRPS, rotation oracle vs stored native worlds (negative = better), pooled over team-games of all included V1a+V1b games, 95% paired game bootstrap (10,000 resamples). Harness offset is reported as C05 bridge vs native on V1a.",
+    "go_rule": "Proceed to the model slate only if BOTH (A) the primary point estimate is <= -2.5% (a learned law capturing about 40% of the ceiling could then reach the 1% acceptance) AND (B) on V1a the rotation oracle beats the minutes oracle on team-points CRPS by >= 1.0% (timing/lineup structure adds beyond minute knowledge, the only way rotations can beat learned-minute decoding). Otherwise rotations are ruled out as the team-points lever for this engine and the next experiment is registered inside C11.",
+    "reported": "Team points, total, margin, win Brier; player MIN/PTS/REB/AST/3PM CRPS pooled and by prior role; both simulation halves; intervals.",
+    "no_extension": "No sample extension or alternative threshold after seeing results."
+  },
+  "budget": {
+    "worlds_ceiling": 886000,
+    "fit_hours_ceiling": 8,
+    "allocation_worlds": {
+      "v1_oracle": 76000,
+      "short_development": 40000,
+      "larger_development": 80000,
+      "reproduction": 10000,
+      "confirmation_reserve": 450000,
+      "release_generation_reserve": 200000,
+      "contingency": 30000
+    },
+    "allocation_fit_hours": {
+      "component_stage": 3.0,
+      "finalist_refits": 1.0,
+      "reproduction": 1.5,
+      "contingency": 2.5
+    },
+    "notes": "Confirmation reserve = 150 games x three arms (finalist, native control, learned-minute control). Reserves are not spendable on development. A stage that would exceed its allocation stops, never borrows silently.",
+    "threads": "Ten heavy threads total; BLAS/Arrow 1; jobs 10 x one OMP thread."
+  },
+  "acceptance_carried_from_handoff": {
+    "benefit": "1% lower player-points AND team-points CRPS vs native and compatible control; simultaneous game/week bounds below zero; both simulation halves improving; rotation candidates also 3% lower minute CRPS.",
+    "harm": "player REB/AST +0.05, 3PM +0.02 CRPS; total/margin/energy +0.15; win Brier +0.01; critical MIN/PTS/3PM +2% (dated usage >=0.25); 80% coverage-distance +3 points for MIN/PTS/team points/total/margin.",
+    "versus_learned_minutes": "0.5% better team-points CRPS and player-points harm <= 0.05.",
+    "support": ">=150 confirmation games (this freeze), >=200 critical rows/30 games, bias and 50/80/95% coverage reported."
+  },
+  "production_changed": false
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "C11 V1 independent accounting",
+  "checks": {
+    "identity_games": 76,
+    "worlds_checked": 76000,
+    "max_abs_point_identity": 0.0,
+    "crps_cells": 228,
+    "max_crps_difference": 4.884981308350689e-14,
+    "rotation_regulation_cells": 1148858,
+    "rotation_abs_minute_difference_sum": 406034.5475503513,
+    "rotation_cells_over_1_minute": 43798,
+    "rotation_cells_over_3_minutes": 21812,
+    "primary_relative_matches_stored": true,
+    "independent_primary": {
+      "games": 56,
+      "relative_change": 0.01217104331707712,
+      "ci95_game": [
+        -0.01811775165522538,
+        0.04619913019530202
+      ],
+      "native_crps": 6.2376204107143085,
+      "rotation_crps": 6.313538758928597
+    },
+    "rotation_mean_abs_minute_difference": 0.35342448548937405,
+    "rotation_share_over_1_minute": 0.03812307526256509,
+    "rotation_share_over_3_minutes": 0.018985810256794137,
+    "note": "Differences are segment-boundary discretisation (changes apply at the next segment) plus legal Rule 3 replacement when a simulated player fouls out; recorded rotations are otherwise replayed."
+  },
+  "fresh_process_replays": [
+    {
+      "game_id": "401809250",
+      "arm": "rotation",
+      "arrays": 20,
+      "all_identical": true
+    },
+    {
+      "game_id": "401810346",
+      "arm": "rotation",
+      "arrays": 20,
+      "all_identical": true
+    }
+  ],
+  "production_changed": false
+}

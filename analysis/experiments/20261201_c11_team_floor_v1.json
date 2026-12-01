@@ -1,0 +1,42 @@
+{
+  "kind": "C11 team-level floor diagnostics; exposed development games only",
+  "variance_decomposition": {
+    "team_games": 400,
+    "within_game_r2_on_fga_3pa_fta": 0.11649334266981523,
+    "within_game_r2_on_possessions": 0.07621935065282817,
+    "make_miss_variance_share_given_attempts": 0.8835066573301847,
+    "mean_sd_team_points": 11.30143268888541,
+    "mean_sd_given_attempts": 10.622376375488807,
+    "best_case_crps_cut_if_attempts_known": 0.06008586097800073,
+    "reading": "Even an oracle for every attempt count (pace, minutes, rotations, allocation) removes at most about this share of team-score spread; conversion noise remains."
+  },
+  "pooling": {
+    "games": 200,
+    "incumbent_team_points_crps": 6.414921292500001,
+    "team_strength_team_points_crps": 6.7892346576012805,
+    "pool_50_50": {
+      "crps": 6.496884937110094,
+      "relative_change": 0.012777030437758028,
+      "ci95_game": [
+        -0.0028210516964135646,
+        0.0290723877711006
+      ]
+    },
+    "mean_shift_toward_baseline": {
+      "0.1": 6.41699435488295,
+      "0.2": 6.424296730446696,
+      "0.3": 6.4400400470290196,
+      "0.5": 6.496493320683126
+    },
+    "reading": "Neither pooling nor shifting toward the team-strength baseline improves the engine, so the engine does not lack that baseline's team-level information on these games."
+  },
+  "pace": {
+    "games": 200,
+    "engine_rmse": 4.747515862796038,
+    "trailing_10_pace_rmse": 4.808829769288991,
+    "engine_bias": 0.4381300000000002,
+    "reading": "The engine forecasts game pace about as well as a trailing average of both teams' recent pace; no separate pace error is recoverable from this baseline."
+  },
+  "production_changed": false,
+  "protected_or_reserved_outcomes_opened": false
+}

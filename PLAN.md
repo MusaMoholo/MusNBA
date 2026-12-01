@@ -21,8 +21,9 @@ confounds. Production stays fixed. New chunks need a measured defect and admissi
 or supporting tool. Revisit actor learning only with convergence/information-parity evidence.
 C08 remains unfinished while its prospective cohort accumulates evidence. C09/C10 finished research, not their promised major product
 advance: no qualifying complete-game gain or release. That commitment remains unmet. C11 commits to delivering material player/team
-forecast improvement; learned rotations are its first proposed experiment. Before fits, establish recoverable error, fair competing models,
-and an affordable independent confirmation/release route. Rotation timing is a hypothesis, not the definition of success.
+forecast improvement. Its first experiment, learned rotations, ended at the ceiling test: recorded rotations leave team points unchanged,
+all player headroom is minute totals, and team-score spread is 88% make/miss noise given attempts. C11 stays open; closing it needs an owner
+decision on the bar or a new admissible information source (see HANDOFF), then confirmation on unopened games.
 
 Follow [AGENTS](AGENTS.md): measured error → admissible signal → credible competing models → end-to-end benefit.
 MODEL owns results and limits; HANDOFF owns the executable contract. Research work cannot substitute for product acceptance.
@@ -34,11 +35,11 @@ expensive complete-game confirmation.
 
 |Finding|Possible experiment|Required predictive evidence|
 |---|---|---|
-|Participation/minutes dominate|Dated availability and joint role/minute laws|Real pre-tip support; retained player gains and safe joint team forecasts|
+|Participation/minutes dominate (player headroom is minute totals; timing adds none)|Dated availability and joint role/minute laws|Real pre-tip support; retained player gains and safe joint team forecasts|
 |Timing/opportunity counts dominate|Possession/clock/opportunity models|Predictable dated signal improves returned player/team distributions|
 |Opponent/zone effects are inaccurate|Team defence and zone opportunity/conversion laws|Incremental probability skill transfers to complete games|
 |Observed-context probabilities are weak|Shared player/team/context strength|Strong-baseline gains survive free-running generation|
-|One-step skill disappears in games|Rotation/dependence or replacement generator|A coherent challenger improves final distributions, not just its component scores|
+|One-step skill disappears in games|Coherent dependence generator (recorded rotations leave team points unchanged)|A coherent challenger improves final distributions, not just its component scores|
 |Simple baselines win broadly|Architecture replacement|Fair information/history, held-out joint gains and feasible runtime|
 |Marginals hold but wins/tails fail|Learned dependence/calibration|Joint gains without unacceptable player/team harms|
 
@@ -59,6 +60,7 @@ paths. Season tuning/interface polish remain maintenance until game accuracy imp
 ## How chunks make progress
 
 AGENTS owns acceptance and delivery. Work one bottleneck at a time and compare credible MVPs cheaply before integration.
+Charters count unopened-game supply and outcome-blind precision before promising closure; confirmation needing future games is calendar-gated.
 Repeated losses trigger a data/representation review, not another numbered completed chunk. Register changed approaches prospectively;
 preserve all attempts, exposure and cumulative costs. An exhausted experiment ends; the product commitment remains unfinished.
 No automatic budget renewal, threshold relaxation, confirmation reuse or replacement of forecast benefit with tooling/UI.

@@ -1,0 +1,2115 @@
+{
+  "games_included": {
+    "v1a": 20,
+    "v1b": 36
+  },
+  "excluded": {},
+  "contrasts": {
+    "rotation_vs_native_all": {
+      "team/points": {
+        "games": 56,
+        "rows": 112,
+        "supported_for_overall_ranking": false,
+        "change": 0.07591834821428711,
+        "ci95_game": [
+          -0.10842267745535536,
+          0.2966206140625013
+        ],
+        "ci95_calendar_week": [
+          -0.09040291590277515,
+          0.36623110559659144
+        ],
+        "calendar_blocks": 16,
+        "relative": 0.01217104331707694,
+        "relative_ci95_game": [
+          -0.01738205763036151,
+          0.04755348907621863
+        ],
+        "base_crps": 6.237620410714309,
+        "candidate_crps": 6.313538758928595,
+        "halves": {
+          "crps_half1": 0.08735621428571427,
+          "crps_half2": 0.0650226071428559
+        }
+      },
+      "game/total": {
+        "games": 56,
+        "rows": 56,
+        "supported_for_overall_ranking": false,
+        "change": 0.19340308928571778,
+        "ci95_game": [
+          -0.2111129941964255,
+          0.6937153058035765
+        ],
+        "ci95_calendar_week": [
+          -0.1907674054392395,
+          0.8080211327380948
+        ],
+        "calendar_blocks": 16,
+        "relative": 0.020121801466091913,
+        "relative_ci95_game": [
+          -0.02196435316427176,
+          0.0721746571314961
+        ],
+        "base_crps": 9.611619000000044,
+        "candidate_crps": 9.80502208928576,
+        "halves": {
+          "crps_half1": 0.16931499999999922,
+          "crps_half2": 0.2185893571428572
+        }
+      },
+      "game/margin": {
+        "games": 56,
+        "rows": 56,
+        "supported_for_overall_ranking": false,
+        "change": 0.0067254821428575405,
+        "ci95_game": [
+          -0.2364912950892859,
+          0.22729933035714317
+        ],
+        "ci95_calendar_week": [
+          -0.13673657486841895,
+          0.23119650600775085
+        ],
+        "calendar_blocks": 16,
+        "relative": 0.0008503720840447802,
+        "relative_ci95_game": [
+          -0.0299020339645239,
+          0.028739799043710147
+        ],
+        "base_crps": 7.9088698571428875,
+        "candidate_crps": 7.915595339285745,
+        "halves": {
+          "crps_half1": 0.032872714285714366,
+          "crps_half2": -0.020907357142855965
+        }
+      },
+      "player/pts": {
+        "games": 56,
+        "rows": 1193,
+        "supported_for_overall_ranking": false,
+        "change": -0.6988201869237244,
+        "ci95_game": [
+          -0.834340160780921,
+          -0.5737138543557598
+        ],
+        "ci95_calendar_week": [
+          -0.8401407944656284,
+          -0.6007725045977945
+        ],
+        "calendar_blocks": 16,
+        "relative": -0.22060093415370216,
+        "relative_ci95_game": [
+          -0.26338137093671393,
+          -0.18110783657372473
+        ],
+        "base_crps": 3.1678024828164433,
+        "candidate_crps": 2.468982295892719,
+        "halves": {
+          "crps_half1": -0.7011214082145858,
+          "crps_half2": -0.697350903604359
+        }
+      },
+      "player/min": {
+        "games": 56,
+        "rows": 1193,
+        "supported_for_overall_ranking": false,
+        "change": -3.4943532875077667,
+        "ci95_game": [
+          -3.7913805848064226,
+          -3.2307034364201646
+        ],
+        "ci95_calendar_week": [
+          -3.7946812320949905,
+          -3.2642410023490633
+        ],
+        "calendar_blocks": 16,
+        "relative": -0.9486407219776328,
+        "relative_ci95_game": [
+          -1.029277156411378,
+          -0.8770655363834423
+        ],
+        "base_crps": 3.6835370931822142,
+        "candidate_crps": 0.1891838056744479,
+        "halves": {
+          "crps_half1": -3.496062388019823,
+          "crps_half2": -3.498254661229495
+        }
+      },
+      "player/reb": {
+        "games": 56,
+        "rows": 1193,
+        "supported_for_overall_ranking": false,
+        "change": -0.19937257585917956,
+        "ci95_game": [
+          -0.24960104944464465,
+          -0.15362256137258523
+        ],
+        "ci95_calendar_week": [
+          -0.26272482842375555,
+          -0.14473057016283541
+        ],
+        "calendar_blocks": 16,
+        "relative": -0.1493805022883143,
+        "relative_ci95_game": [
+          -0.18701433723797012,
+          -0.11510216629223323
+        ],
+        "base_crps": 1.3346626420787986,
+        "candidate_crps": 1.135290066219619,
+        "halves": {
+          "crps_half1": -0.19920165632858344,
+          "crps_half2": -0.1998473931265714
+        }
+      },
+      "player/ast": {
+        "games": 56,
+        "rows": 1193,
+        "supported_for_overall_ranking": false,
+        "change": -0.12302746018440974,
+        "ci95_game": [
+          -0.1591360645660403,
+          -0.09076240812326226
+        ],
+        "ci95_calendar_week": [
+          -0.16118165019921074,
+          -0.09285823051018673
+        ],
+        "calendar_blocks": 16,
+        "relative": -0.1327486496993606,
+        "relative_ci95_game": [
+          -0.17171042674494813,
+          -0.0979341287202494
+        ],
+        "base_crps": 0.9267699555741872,
+        "candidate_crps": 0.8037424953897774,
+        "halves": {
+          "crps_half1": -0.12353491366303437,
+          "crps_half2": -0.12260284995808912
+        }
+      },
+      "player/fg3m": {
+        "games": 56,
+        "rows": 1193,
+        "supported_for_overall_ranking": false,
+        "change": -0.056789762782900585,
+        "ci95_game": [
+          -0.07219897546217593,
+          -0.041938576383533495
+        ],
+        "ci95_calendar_week": [
+          -0.07400743687637924,
+          -0.042226046501961614
+        ],
+        "calendar_blocks": 16,
+        "relative": -0.09585962930211633,
+        "relative_ci95_game": [
+          -0.12186997593659052,
+          -0.07079121638441672
+        ],
+        "base_crps": 0.5924262715842447,
+        "candidate_crps": 0.5356365088013441,
+        "halves": {
+          "crps_half1": -0.05607580553227154,
+          "crps_half2": -0.057514367141659806
+        }
+      }
+    },
+    "rotation_vs_native_v1a": {
+      "team/points": {
+        "games": 20,
+        "rows": 40,
+        "supported_for_overall_ranking": false,
+        "change": -0.01060642499999782,
+        "ci95_game": [
+          -0.2884790656249963,
+          0.29113017312500383
+        ],
+        "ci95_calendar_week": [
+          -0.1469687187499984,
+          0.9508536666666707
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.0016396696913718782,
+        "relative_ci95_game": [
+          -0.04459658937867214,
+          0.045006429698698155
+        ],
+        "base_crps": 6.468635150000023,
+        "candidate_crps": 6.458028725000025,
+        "halves": {
+          "crps_half1": -0.06472100000000047,
+          "crps_half2": 0.04455389999999948
+        }
+      },
+      "game/total": {
+        "games": 20,
+        "rows": 20,
+        "supported_for_overall_ranking": false,
+        "change": 0.16603195000000498,
+        "ci95_game": [
+          -0.345455121249996,
+          0.7892433562500056
+        ],
+        "ci95_calendar_week": [
+          -0.10703644999999566,
+          2.2085786666666753
+        ],
+        "calendar_blocks": 4,
+        "relative": 0.015820804333472025,
+        "relative_ci95_game": [
+          -0.0329176274764699,
+          0.07520519219778916
+        ],
+        "base_crps": 10.494532800000043,
+        "candidate_crps": 10.660564750000047,
+        "halves": {
+          "crps_half1": 0.0832979999999992,
+          "crps_half2": 0.25162379999999906
+        }
+      },
+      "game/margin": {
+        "games": 20,
+        "rows": 20,
+        "supported_for_overall_ranking": false,
+        "change": -0.15756704999999646,
+        "ci95_game": [
+          -0.6332515724999963,
+          0.23544080000000203
+        ],
+        "ci95_calendar_week": [
+          -0.2562763333333289,
+          0.13856080000000084
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.021292409538874804,
+        "relative_ci95_game": [
+          -0.08557278836410717,
+          0.03181567425271001
+        ],
+        "base_crps": 7.40015120000003,
+        "candidate_crps": 7.2425841500000345,
+        "halves": {
+          "crps_half1": -0.20753240000000073,
+          "crps_half2": -0.10784100000000052
+        }
+      },
+      "player/pts": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.5752536182669816,
+        "ci95_game": [
+          -0.7827023876443118,
+          -0.40075609397383627
+        ],
+        "ci95_calendar_week": [
+          -0.5963075327102835,
+          -0.48641193650793974
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.19553078471384125,
+        "relative_ci95_game": [
+          -0.2660433714690009,
+          -0.13621844530005248
+        ],
+        "base_crps": 2.942010482435611,
+        "candidate_crps": 2.366756864168629,
+        "halves": {
+          "crps_half1": -0.5833415831381741,
+          "crps_half2": -0.5681537330210773
+        }
+      },
+      "player/min": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -3.25026858209197,
+        "ci95_game": [
+          -3.538301513693783,
+          -2.977084561952478
+        ],
+        "ci95_calendar_week": [
+          -3.3722518098464733,
+          -2.871147374090141
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.937617967484579,
+        "relative_ci95_game": [
+          -1.0207079783794004,
+          -0.8588114814225577
+        ],
+        "base_crps": 3.4665169555269073,
+        "candidate_crps": 0.216248373434936,
+        "halves": {
+          "crps_half1": -3.253340890297151,
+          "crps_half2": -3.2530731262250616
+        }
+      },
+      "player/reb": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.1936455714285725,
+        "ci95_game": [
+          -0.2558946005160561,
+          -0.12943758478342254
+        ],
+        "ci95_calendar_week": [
+          -0.26959501869158986,
+          -0.1571529502762442
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.14496469226397188,
+        "relative_ci95_game": [
+          -0.1915648353957069,
+          -0.09689805714168787
+        ],
+        "base_crps": 1.3358119718969617,
+        "candidate_crps": 1.1421664004683887,
+        "halves": {
+          "crps_half1": -0.19799697423887608,
+          "crps_half2": -0.18968174238875868
+        }
+      },
+      "player/ast": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.0990927283372372,
+        "ci95_game": [
+          -0.13118381034751697,
+          -0.06888398078387359
+        ],
+        "ci95_calendar_week": [
+          -0.11323961904761969,
+          -0.06279656410256464
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.11909304099964328,
+        "relative_ci95_game": [
+          -0.15766120447342055,
+          -0.08278713166311857
+        ],
+        "base_crps": 0.8320614496487163,
+        "candidate_crps": 0.732968721311479,
+        "halves": {
+          "crps_half1": -0.10094546135831395,
+          "crps_half2": -0.09716662295081979
+        }
+      },
+      "player/fg3m": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.027768571428571726,
+        "ci95_game": [
+          -0.05433088592762958,
+          -0.0022155227543920954
+        ],
+        "ci95_calendar_week": [
+          -0.05456229761904795,
+          -0.013314538461538667
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.0483881454377436,
+        "relative_ci95_game": [
+          -0.09467432693792048,
+          -0.0038606608746840055
+        ],
+        "base_crps": 0.5738713723653429,
+        "candidate_crps": 0.5461028009367712,
+        "halves": {
+          "crps_half1": -0.029238173302107873,
+          "crps_half2": -0.026315644028103047
+        }
+      }
+    },
+    "rotation_vs_native_v1b": {
+      "team/points": {
+        "games": 36,
+        "rows": 72,
+        "supported_for_overall_ranking": false,
+        "change": 0.12398766666666765,
+        "ci95_game": [
+          -0.11829818923610995,
+          0.41498105520833417
+        ],
+        "ci95_calendar_week": [
+          -0.09972142236048034,
+          0.4296833169537813
+        ],
+        "calendar_blocks": 15,
+        "relative": 0.02029497571180895,
+        "relative_ci95_game": [
+          -0.01936369109802167,
+          0.06792635640894867
+        ],
+        "base_crps": 6.1092788888889125,
+        "candidate_crps": 6.23326655555558,
+        "halves": {
+          "crps_half1": 0.1718435555555553,
+          "crps_half2": 0.07639411111111194
+        }
+      },
+      "game/total": {
+        "games": 36,
+        "rows": 36,
+        "supported_for_overall_ranking": false,
+        "change": 0.2086092777777805,
+        "ci95_game": [
+          -0.35857552430555134,
+          0.9064004687500051
+        ],
+        "ci95_calendar_week": [
+          -0.3089962419703029,
+          0.9423642775490216
+        ],
+        "calendar_blocks": 15,
+        "relative": 0.022871037328029493,
+        "relative_ci95_game": [
+          -0.03931270118314709,
+          0.09937390693144346
+        ],
+        "base_crps": 9.121111333333376,
+        "candidate_crps": 9.329720611111158,
+        "halves": {
+          "crps_half1": 0.21710222222222342,
+          "crps_half2": 0.2002368888888899
+        }
+      },
+      "game/margin": {
+        "games": 36,
+        "rows": 36,
+        "supported_for_overall_ranking": false,
+        "change": 0.09799911111110976,
+        "ci95_game": [
+          -0.16656655000000262,
+          0.3511323541666664
+        ],
+        "ci95_calendar_week": [
+          -0.09896800136852685,
+          0.3021090699614889
+        ],
+        "calendar_blocks": 15,
+        "relative": 0.011963524970395224,
+        "relative_ci95_game": [
+          -0.020334093417421914,
+          0.04286549785358561
+        ],
+        "base_crps": 8.191491333333364,
+        "candidate_crps": 8.289490444444475,
+        "halves": {
+          "crps_half1": 0.16643111111110898,
+          "crps_half2": 0.027389111111110864
+        }
+      },
+      "player/pts": {
+        "games": 36,
+        "rows": 766,
+        "supported_for_overall_ranking": false,
+        "change": -0.7677012898172352,
+        "ci95_game": [
+          -0.9406888031438043,
+          -0.6059725754238131
+        ],
+        "ci95_calendar_week": [
+          -0.9596823884308525,
+          -0.6152174972436038
+        ],
+        "calendar_blocks": 15,
+        "relative": -0.23308397493869193,
+        "relative_ci95_game": [
+          -0.28560520651108606,
+          -0.18398105937433545
+        ],
+        "base_crps": 3.2936682584856536,
+        "candidate_crps": 2.5259669686684183,
+        "halves": {
+          "crps_half1": -0.7667767415143598,
+          "crps_half2": -0.7693707362924278
+        }
+      },
+      "player/min": {
+        "games": 36,
+        "rows": 766,
+        "supported_for_overall_ranking": false,
+        "change": -3.6304161715972505,
+        "ci95_game": [
+          -4.057991792133971,
+          -3.2467919509248238
+        ],
+        "ci95_calendar_week": [
+          -4.097316362456374,
+          -3.252546207528762
+        ],
+        "calendar_blocks": 15,
+        "relative": -0.9542393741675443,
+        "relative_ci95_game": [
+          -1.0666257985511574,
+          -0.8534053873883065
+        ],
+        "base_crps": 3.8045130707002515,
+        "candidate_crps": 0.17409689910300089,
+        "halves": {
+          "crps_half1": -3.631365363904394,
+          "crps_half2": -3.634928963379485
+        }
+      },
+      "player/reb": {
+        "games": 36,
+        "rows": 766,
+        "supported_for_overall_ranking": false,
+        "change": -0.202565044386424,
+        "ci95_game": [
+          -0.27329553047728444,
+          -0.14048127668284768
+        ],
+        "ci95_calendar_week": [
+          -0.2864500637879666,
+          -0.1329386432009814
+        ],
+        "calendar_blocks": 15,
+        "relative": -0.15184535991897619,
+        "relative_ci95_game": [
+          -0.204865841069823,
+          -0.10530656996816931
+        ],
+        "base_crps": 1.3340219582245487,
+        "candidate_crps": 1.1314569138381247,
+        "halves": {
+          "crps_half1": -0.19987319582245422,
+          "crps_half2": -0.20551414621409947
+        }
+      },
+      "player/ast": {
+        "games": 36,
+        "rows": 766,
+        "supported_for_overall_ranking": false,
+        "change": -0.13636966710182838,
+        "ci95_game": [
+          -0.18885059961365208,
+          -0.09001672958481113
+        ],
+        "ci95_calendar_week": [
+          -0.19497958536660154,
+          -0.08917351730716036
+        ],
+        "calendar_blocks": 15,
+        "relative": -0.13921460330268468,
+        "relative_ci95_game": [
+          -0.19279039002901707,
+          -0.09189465345249423
+        ],
+        "base_crps": 0.9795643838120147,
+        "candidate_crps": 0.8431947167101865,
+        "halves": {
+          "crps_half1": -0.13612720626631847,
+          "crps_half2": -0.13678205221932138
+        }
+      },
+      "player/fg3m": {
+        "games": 36,
+        "rows": 766,
+        "supported_for_overall_ranking": false,
+        "change": -0.07296737206266356,
+        "ci95_game": [
+          -0.09021360750136372,
+          -0.05663608183449198
+        ],
+        "ci95_calendar_week": [
+          -0.08533284419858582,
+          -0.06099856678726749
+        ],
+        "calendar_blocks": 15,
+        "relative": -0.1210535162772787,
+        "relative_ci95_game": [
+          -0.14966517356168194,
+          -0.09395976119771876
+        ],
+        "base_crps": 0.6027695378590111,
+        "candidate_crps": 0.5298021657963475,
+        "halves": {
+          "crps_half1": -0.07103620887728468,
+          "crps_half2": -0.07490582245430799
+        }
+      }
+    },
+    "minutes_vs_native_v1a": {
+      "team/points": {
+        "games": 20,
+        "rows": 40,
+        "supported_for_overall_ranking": false,
+        "change": 0.006396424999999417,
+        "ci95_game": [
+          -0.19667693812500103,
+          0.24097887937499765
+        ],
+        "ci95_calendar_week": [
+          -0.09927710000000083,
+          0.7182994166666701
+        ],
+        "calendar_blocks": 4,
+        "relative": 0.0009888368800641653,
+        "relative_ci95_game": [
+          -0.030404704170863668,
+          0.03725343504262979
+        ],
+        "base_crps": 6.468635150000023,
+        "candidate_crps": 6.475031575000022,
+        "halves": {
+          "crps_half1": -0.032907000000000686,
+          "crps_half2": 0.04427290000000017
+        }
+      },
+      "game/total": {
+        "games": 20,
+        "rows": 20,
+        "supported_for_overall_ranking": false,
+        "change": 0.1611190500000017,
+        "ci95_game": [
+          -0.2652739862499962,
+          0.6744222399999992
+        ],
+        "ci95_calendar_week": [
+          -0.32683259999999736,
+          1.646483166666683
+        ],
+        "calendar_blocks": 4,
+        "relative": 0.015352665342091365,
+        "relative_ci95_game": [
+          -0.02527735072208218,
+          0.06426415094914911
+        ],
+        "base_crps": 10.494532800000043,
+        "candidate_crps": 10.655651850000044,
+        "halves": {
+          "crps_half1": 0.08208400000000005,
+          "crps_half2": 0.23837299999999928
+        }
+      },
+      "game/margin": {
+        "games": 20,
+        "rows": 20,
+        "supported_for_overall_ranking": false,
+        "change": -0.19832535000000012,
+        "ci95_game": [
+          -0.5256937775000015,
+          0.0900008312499992
+        ],
+        "ci95_calendar_week": [
+          -0.2331587441860469,
+          -0.07768224999999918
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.02680017538020025,
+        "relative_ci95_game": [
+          -0.07103824817795605,
+          0.012162025993468734
+        ],
+        "base_crps": 7.40015120000003,
+        "candidate_crps": 7.20182585000003,
+        "halves": {
+          "crps_half1": -0.2052296,
+          "crps_half2": -0.19388339999999982
+        }
+      },
+      "player/pts": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.5724642927400495,
+        "ci95_game": [
+          -0.7500646560190591,
+          -0.4156219127568521
+        ],
+        "ci95_calendar_week": [
+          -0.6434230686695309,
+          -0.5202650769230794
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.19458268288225875,
+        "relative_ci95_game": [
+          -0.25494968848584826,
+          -0.14127139085268317
+        ],
+        "base_crps": 2.942010482435611,
+        "candidate_crps": 2.369546189695561,
+        "halves": {
+          "crps_half1": -0.5823383981264643,
+          "crps_half2": -0.5641778454332549
+        }
+      },
+      "player/min": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -3.319283680872984,
+        "ci95_game": [
+          -3.6055082621407393,
+          -3.047548925081724
+        ],
+        "ci95_calendar_week": [
+          -3.4398429543869837,
+          -2.9282421850721403
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.9575270288468721,
+        "relative_ci95_game": [
+          -1.0400953776938056,
+          -0.87913861786333
+        ],
+        "base_crps": 3.4665169555269073,
+        "candidate_crps": 0.14723327465392258,
+        "halves": {
+          "crps_half1": -3.320255120477276,
+          "crps_half2": -3.324194407640527
+        }
+      },
+      "player/reb": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.19413436299765918,
+        "ci95_game": [
+          -0.2543481211860281,
+          -0.1297031719871045
+        ],
+        "ci95_calendar_week": [
+          -0.28494237383177695,
+          -0.16377043437500097
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.14533060571539316,
+        "relative_ci95_game": [
+          -0.190407128051737,
+          -0.09709687794077443
+        ],
+        "base_crps": 1.3358119718969617,
+        "candidate_crps": 1.1416776088993024,
+        "halves": {
+          "crps_half1": -0.19420377517564424,
+          "crps_half2": -0.19426793442622947
+        }
+      },
+      "player/ast": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.09633241686182724,
+        "ci95_game": [
+          -0.1254769668208501,
+          -0.0694386271014878
+        ],
+        "ci95_calendar_week": [
+          -0.10670652762431006,
+          -0.06601647692307736
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.1157756039562911,
+        "relative_ci95_game": [
+          -0.15080252410903613,
+          -0.08345372463873157
+        ],
+        "base_crps": 0.8320614496487163,
+        "candidate_crps": 0.7357290327868891,
+        "halves": {
+          "crps_half1": -0.10059976580796248,
+          "crps_half2": -0.09204306323185019
+        }
+      },
+      "player/fg3m": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.03183978454332582,
+        "ci95_game": [
+          -0.05670233262250188,
+          -0.007724638874306196
+        ],
+        "ci95_calendar_week": [
+          -0.06263522619047644,
+          -0.021688447795823938
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.05548244097294977,
+        "relative_ci95_game": [
+          -0.09880669319466166,
+          -0.01346057539421651
+        ],
+        "base_crps": 0.5738713723653429,
+        "candidate_crps": 0.542031587822017,
+        "halves": {
+          "crps_half1": -0.03477787353629991,
+          "crps_half2": -0.028981583138173228
+        }
+      }
+    },
+    "rotation_vs_bridge_v1a": {
+      "team/points": {
+        "games": 20,
+        "rows": 40,
+        "supported_for_overall_ranking": false,
+        "change": -0.0025661499999973135,
+        "ci95_game": [
+          -0.27038149249999754,
+          0.2807867768750054
+        ],
+        "ci95_calendar_week": [
+          -0.14628021111110887,
+          0.9675629166666688
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.0003972002655556242,
+        "relative_ci95_game": [
+          -0.04185086632598931,
+          0.04346144315000164
+        ],
+        "base_crps": 6.460594875000022,
+        "candidate_crps": 6.458028725000025,
+        "halves": {
+          "crps_half1": -0.05373329999999932,
+          "crps_half2": 0.050805899999998516
+        }
+      },
+      "game/total": {
+        "games": 20,
+        "rows": 20,
+        "supported_for_overall_ranking": false,
+        "change": 0.09870750000000639,
+        "ci95_game": [
+          -0.3462317099999963,
+          0.6898626575000055
+        ],
+        "ci95_calendar_week": [
+          -0.18534656249999426,
+          2.287025500000001
+        ],
+        "calendar_blocks": 4,
+        "relative": 0.00934565746000837,
+        "relative_ci95_game": [
+          -0.032781328302841334,
+          0.06531641558590491
+        ],
+        "base_crps": 10.561857250000042,
+        "candidate_crps": 10.660564750000047,
+        "halves": {
+          "crps_half1": 0.10442859999999854,
+          "crps_half2": 0.09773539999999947
+        }
+      },
+      "game/margin": {
+        "games": 20,
+        "rows": 20,
+        "supported_for_overall_ranking": false,
+        "change": -0.05670399999999667,
+        "ci95_game": [
+          -0.5390316424999975,
+          0.3074720362500027
+        ],
+        "ci95_calendar_week": [
+          -0.21373199999999556,
+          0.5743773333333331
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.007768428761097264,
+        "relative_ci95_game": [
+          -0.07384715213633473,
+          0.042123564645136176
+        ],
+        "base_crps": 7.299288150000029,
+        "candidate_crps": 7.2425841500000345,
+        "halves": {
+          "crps_half1": -0.1558113999999975,
+          "crps_half2": 0.04003099999999904
+        }
+      },
+      "player/pts": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.5497500702576138,
+        "ci95_game": [
+          -0.7656306024464492,
+          -0.36987158719572083
+        ],
+        "ci95_calendar_week": [
+          -0.5623099530386765,
+          -0.439055722222225
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.18849606142485123,
+        "relative_ci95_game": [
+          -0.2625162976329661,
+          -0.1268200609536643
+        ],
+        "base_crps": 2.9165069344262435,
+        "candidate_crps": 2.366756864168629,
+        "halves": {
+          "crps_half1": -0.5566961967213118,
+          "crps_half2": -0.5433416112412179
+        }
+      },
+      "player/min": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -3.2460565730844446,
+        "ci95_game": [
+          -3.5335904554197586,
+          -2.9739687146230858
+        ],
+        "ci95_calendar_week": [
+          -3.3668183678312618,
+          -2.856327491870553
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.9375420776692915,
+        "relative_ci95_game": [
+          -1.0205890324513562,
+          -0.8589563197235952
+        ],
+        "base_crps": 3.46230494651938,
+        "candidate_crps": 0.216248373434936,
+        "halves": {
+          "crps_half1": -3.24854601733444,
+          "crps_half2": -3.2494488180850256
+        }
+      },
+      "player/reb": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.19704947775175746,
+        "ci95_game": [
+          -0.2618728566853912,
+          -0.13057866203431484
+        ],
+        "ci95_calendar_week": [
+          -0.2771566261682251,
+          -0.15532634806629936
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.14713794912112413,
+        "relative_ci95_game": [
+          -0.19554192938141324,
+          -0.09750381858364565
+        ],
+        "base_crps": 1.3392158782201464,
+        "candidate_crps": 1.1421664004683887,
+        "halves": {
+          "crps_half1": -0.19881007025761122,
+          "crps_half2": -0.19566870257611235
+        }
+      },
+      "player/ast": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.09185085714285784,
+        "ci95_game": [
+          -0.12270018044894256,
+          -0.06214783983786099
+        ],
+        "ci95_calendar_week": [
+          -0.10554360714285795,
+          -0.0514603538461545
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.11135872564395345,
+        "relative_ci95_game": [
+          -0.1487600241968982,
+          -0.07534719284224844
+        ],
+        "base_crps": 0.824819578454337,
+        "candidate_crps": 0.732968721311479,
+        "halves": {
+          "crps_half1": -0.09356324121779869,
+          "crps_half2": -0.09017453864168634
+        }
+      },
+      "player/fg3m": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.021438070257611592,
+        "ci95_game": [
+          -0.0472011711726524,
+          0.003444055120043022
+        ],
+        "ci95_calendar_week": [
+          -0.04890060714285751,
+          -0.007904538461538848
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.037773614810322716,
+        "relative_ci95_game": [
+          -0.08316788017983291,
+          0.006068382551542149
+        ],
+        "base_crps": 0.5675408711943827,
+        "candidate_crps": 0.5461028009367712,
+        "halves": {
+          "crps_half1": -0.022172983606557506,
+          "crps_half2": -0.020751381733021046
+        }
+      }
+    },
+    "minutes_vs_bridge_v1a": {
+      "team/points": {
+        "games": 20,
+        "rows": 40,
+        "supported_for_overall_ranking": false,
+        "change": 0.014436699999999924,
+        "ci95_game": [
+          -0.1906121325000004,
+          0.24214667875000068
+        ],
+        "ci95_calendar_week": [
+          -0.08168195000000004,
+          0.7350086666666682
+        ],
+        "calendar_blocks": 4,
+        "relative": 0.0022345775086229772,
+        "relative_ci95_game": [
+          -0.029503805173977844,
+          0.037480554567353185
+        ],
+        "base_crps": 6.460594875000022,
+        "candidate_crps": 6.475031575000022,
+        "halves": {
+          "crps_half1": -0.02191929999999953,
+          "crps_half2": 0.05052489999999921
+        }
+      },
+      "game/total": {
+        "games": 20,
+        "rows": 20,
+        "supported_for_overall_ranking": false,
+        "change": 0.09379460000000313,
+        "ci95_game": [
+          -0.3152234337499966,
+          0.5828674737500018
+        ],
+        "ci95_calendar_week": [
+          -0.30367379999999533,
+          1.715321400000008
+        ],
+        "calendar_blocks": 4,
+        "relative": 0.008880502527148126,
+        "relative_ci95_game": [
+          -0.029845454855962513,
+          0.05518607759539635
+        ],
+        "base_crps": 10.561857250000042,
+        "candidate_crps": 10.655651850000044,
+        "halves": {
+          "crps_half1": 0.10321459999999938,
+          "crps_half2": 0.08448459999999969
+        }
+      },
+      "game/margin": {
+        "games": 20,
+        "rows": 20,
+        "supported_for_overall_ranking": false,
+        "change": -0.09746230000000033,
+        "ci95_game": [
+          -0.42547455000000056,
+          0.17646783250000111
+        ],
+        "ci95_calendar_week": [
+          -0.18778348888888927,
+          0.3337883333333336
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.013352302032356395,
+        "relative_ci95_game": [
+          -0.05828986899222479,
+          0.024176033179345087
+        ],
+        "base_crps": 7.299288150000029,
+        "candidate_crps": 7.20182585000003,
+        "halves": {
+          "crps_half1": -0.15350859999999678,
+          "crps_half2": -0.04601140000000026
+        }
+      },
+      "player/pts": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.5469607447306816,
+        "ci95_game": [
+          -0.7339677847332908,
+          -0.3840370775777501
+        ],
+        "ci95_calendar_week": [
+          -0.6002983238095265,
+          -0.4880740461538487
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.18753966886702558,
+        "relative_ci95_game": [
+          -0.25165987986162025,
+          -0.13167706650877573
+        ],
+        "base_crps": 2.9165069344262435,
+        "candidate_crps": 2.369546189695561,
+        "halves": {
+          "crps_half1": -0.555693011709602,
+          "crps_half2": -0.5393657236533955
+        }
+      },
+      "player/min": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -3.3150716718654576,
+        "ci95_game": [
+          -3.59929165172239,
+          -3.0441507400039947
+        ],
+        "ci95_calendar_week": [
+          -3.434409512371772,
+          -2.913422302852552
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.9574753590662387,
+        "relative_ci95_game": [
+          -1.0395651761814688,
+          -0.8792266386195268
+        ],
+        "base_crps": 3.46230494651938,
+        "candidate_crps": 0.14723327465392258,
+        "halves": {
+          "crps_half1": -3.315460247514565,
+          "crps_half2": -3.320570099500491
+        }
+      },
+      "player/reb": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.19753826932084403,
+        "ci95_game": [
+          -0.25909275669746046,
+          -0.13086525661819273
+        ],
+        "ci95_calendar_week": [
+          -0.2925039813084122,
+          -0.15330466022099545
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.1475029325244991,
+        "relative_ci95_game": [
+          -0.19346601314330414,
+          -0.0977178203652395
+        ],
+        "base_crps": 1.3392158782201464,
+        "candidate_crps": 1.1416776088993024,
+        "halves": {
+          "crps_half1": -0.19501687119437938,
+          "crps_half2": -0.20025489461358315
+        }
+      },
+      "player/ast": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.08909054566744787,
+        "ci95_game": [
+          -0.11556948570872635,
+          -0.06481416039411157
+        ],
+        "ci95_calendar_week": [
+          -0.0982191933701663,
+          -0.056890169230769866
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.1080121616831626,
+        "relative_ci95_game": [
+          -0.1401148672116837,
+          -0.07857980349541346
+        ],
+        "base_crps": 0.824819578454337,
+        "candidate_crps": 0.7357290327868891,
+        "halves": {
+          "crps_half1": -0.09321754566744722,
+          "crps_half2": -0.08505097892271674
+        }
+      },
+      "player/fg3m": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.02550928337236569,
+        "ci95_game": [
+          -0.04938094149295104,
+          -0.002104230026368678
+        ],
+        "ci95_calendar_week": [
+          -0.056973535714286,
+          -0.014302257540603625
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.0449470419966085,
+        "relative_ci95_game": [
+          -0.08700860854131873,
+          -0.003707627297291122
+        ],
+        "base_crps": 0.5675408711943827,
+        "candidate_crps": 0.542031587822017,
+        "halves": {
+          "crps_half1": -0.02771268384074954,
+          "crps_half2": -0.023417320843091227
+        }
+      }
+    },
+    "rotation_vs_minutes_v1a": {
+      "team/points": {
+        "games": 20,
+        "rows": 40,
+        "supported_for_overall_ranking": false,
+        "change": -0.017002849999997238,
+        "ci95_game": [
+          -0.14200132937499513,
+          0.10128413062500058
+        ],
+        "ci95_calendar_week": [
+          -0.08776207954545225,
+          0.23255425000000063
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.002625909974809224,
+        "relative_ci95_game": [
+          -0.02193060029595217,
+          0.015642260497393826
+        ],
+        "base_crps": 6.475031575000022,
+        "candidate_crps": 6.458028725000025,
+        "halves": {
+          "crps_half1": -0.03181399999999979,
+          "crps_half2": 0.0002809999999993096
+        }
+      },
+      "game/total": {
+        "games": 20,
+        "rows": 20,
+        "supported_for_overall_ranking": false,
+        "change": 0.004912900000003262,
+        "ci95_game": [
+          -0.26801369124999636,
+          0.2675901100000044
+        ],
+        "ci95_calendar_week": [
+          -0.14388709302325337,
+          0.6891366666666627
+        ],
+        "calendar_blocks": 4,
+        "relative": 0.00046106048406632593,
+        "relative_ci95_game": [
+          -0.025152256757524905,
+          0.02511250496608551
+        ],
+        "base_crps": 10.655651850000044,
+        "candidate_crps": 10.660564750000047,
+        "halves": {
+          "crps_half1": 0.0012139999999991602,
+          "crps_half2": 0.013250799999999785
+        }
+      },
+      "game/margin": {
+        "games": 20,
+        "rows": 20,
+        "supported_for_overall_ranking": false,
+        "change": 0.04075830000000367,
+        "ci95_game": [
+          -0.17339679124999796,
+          0.24487905250000527
+        ],
+        "ci95_calendar_week": [
+          -0.03135326666666197,
+          0.25709300000000057
+        ],
+        "calendar_blocks": 4,
+        "relative": 0.005659439821084191,
+        "relative_ci95_game": [
+          -0.024076782035766284,
+          0.03400235684677161
+        ],
+        "base_crps": 7.20182585000003,
+        "candidate_crps": 7.2425841500000345,
+        "halves": {
+          "crps_half1": -0.0023028000000007154,
+          "crps_half2": 0.0860423999999993
+        }
+      },
+      "player/pts": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.0027893255269321082,
+        "ci95_game": [
+          -0.04134134635025059,
+          0.031977952534702675
+        ],
+        "ci95_calendar_week": [
+          -0.020044790087463512,
+          0.06767048809523779
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.0011771560052562134,
+        "relative_ci95_game": [
+          -0.017446946816243376,
+          0.013495391089553395
+        ],
+        "base_crps": 2.369546189695561,
+        "candidate_crps": 2.366756864168629,
+        "halves": {
+          "crps_half1": -0.0010031850117098173,
+          "crps_half2": -0.003975887587822413
+        }
+      },
+      "player/min": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": 0.06901509878101343,
+        "ci95_game": [
+          0.0549118534858183,
+          0.0813079118955824
+        ],
+        "ci95_calendar_week": [
+          0.05292296732683044,
+          0.07795147260870752
+        ],
+        "calendar_blocks": 4,
+        "relative": 0.46874661276967483,
+        "relative_ci95_game": [
+          0.3729581754864225,
+          0.5522386979892945
+        ],
+        "base_crps": 0.14723327465392258,
+        "candidate_crps": 0.216248373434936,
+        "halves": {
+          "crps_half1": 0.06691423018012527,
+          "crps_half2": 0.07112128141546531
+        }
+      },
+      "player/reb": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": 0.0004887915690866177,
+        "ci95_game": [
+          -0.011285381542874348,
+          0.013371605937095625
+        ],
+        "ci95_calendar_week": [
+          -0.00525215208333342,
+          0.02588110769230777
+        ],
+        "calendar_blocks": 4,
+        "relative": 0.0004281344972315471,
+        "relative_ci95_game": [
+          -0.009884910989674789,
+          0.011712243310077057
+        ],
+        "base_crps": 1.1416776088993024,
+        "candidate_crps": 1.1421664004683887,
+        "halves": {
+          "crps_half1": -0.0037931990632318335,
+          "crps_half2": 0.004586192037470793
+        }
+      },
+      "player/ast": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.002760311475409962,
+        "ci95_game": [
+          -0.01666650106386818,
+          0.011008561585867336
+        ],
+        "ci95_calendar_week": [
+          -0.011216785407725485,
+          0.014749399999999944
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.0037518044720270165,
+        "relative_ci95_game": [
+          -0.022653042521288934,
+          0.0149627934950014
+        ],
+        "base_crps": 0.7357290327868891,
+        "candidate_crps": 0.732968721311479,
+        "halves": {
+          "crps_half1": -0.0003456955503514658,
+          "crps_half2": -0.005123559718969606
+        }
+      },
+      "player/fg3m": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": 0.004071213114754095,
+        "ci95_game": [
+          -0.00043071349348658606,
+          0.008404635938090481
+        ],
+        "ci95_calendar_week": [
+          0.002374960416666677,
+          0.010805661538461532
+        ],
+        "calendar_blocks": 4,
+        "relative": 0.00751102556792489,
+        "relative_ci95_game": [
+          -0.0007946280312135911,
+          0.015505804692788958
+        ],
+        "base_crps": 0.542031587822017,
+        "candidate_crps": 0.5461028009367712,
+        "halves": {
+          "crps_half1": 0.005539700234192035,
+          "crps_half2": 0.0026659391100701813
+        }
+      }
+    },
+    "rotation_vs_learned_minutes_C_v1a": {
+      "team/points": {
+        "games": 20,
+        "rows": 40,
+        "supported_for_overall_ranking": false,
+        "change": -0.04169722499999786,
+        "ci95_game": [
+          -0.32137111624999903,
+          0.26395092812500204
+        ],
+        "ci95_calendar_week": [
+          -0.18155603124999878,
+          0.9576141666666714
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.006415228168196493,
+        "relative_ci95_game": [
+          -0.0494437948187643,
+          0.040609547257142595
+        ],
+        "base_crps": 6.499725950000024,
+        "candidate_crps": 6.458028725000025,
+        "halves": {
+          "crps_half1": -0.09319860000000002,
+          "crps_half2": 0.011026500000001604
+        }
+      },
+      "game/total": {
+        "games": 20,
+        "rows": 20,
+        "supported_for_overall_ranking": false,
+        "change": 0.0996483500000056,
+        "ci95_game": [
+          -0.4306222087499939,
+          0.7633925212500091
+        ],
+        "ci95_calendar_week": [
+          -0.20426933333332264,
+          2.3952870000000055
+        ],
+        "calendar_blocks": 4,
+        "relative": 0.009435577957989065,
+        "relative_ci95_game": [
+          -0.04077507977906087,
+          0.07228468556478738
+        ],
+        "base_crps": 10.560916400000039,
+        "candidate_crps": 10.660564750000047,
+        "halves": {
+          "crps_half1": 0.0052064000000004995,
+          "crps_half2": 0.19604619999999784
+        }
+      },
+      "game/margin": {
+        "games": 20,
+        "rows": 20,
+        "supported_for_overall_ranking": false,
+        "change": -0.12831584999999818,
+        "ci95_game": [
+          -0.6157865574999982,
+          0.2650414300000017
+        ],
+        "ci95_calendar_week": [
+          -0.22135273333333114,
+          0.1912515555555568
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.017408437232902037,
+        "relative_ci95_game": [
+          -0.08354292657612986,
+          0.03595781112211542
+        ],
+        "base_crps": 7.370900000000032,
+        "candidate_crps": 7.2425841500000345,
+        "halves": {
+          "crps_half1": -0.18531480000000045,
+          "crps_half2": -0.06698500000000074
+        }
+      },
+      "player/pts": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.48667261124122,
+        "ci95_game": [
+          -0.6960214153545426,
+          -0.3059089193786421
+        ],
+        "ci95_calendar_week": [
+          -0.5246682095238121,
+          -0.3519313538461559
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.17055708418071808,
+        "relative_ci95_game": [
+          -0.2439245200740664,
+          -0.10720745755761255
+        ],
+        "base_crps": 2.85342947540985,
+        "candidate_crps": 2.366756864168629,
+        "halves": {
+          "crps_half1": -0.4897203747072596,
+          "crps_half2": -0.4844848430913351
+        }
+      },
+      "player/min": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -2.9845877701213532,
+        "ci95_game": [
+          -3.230965829275968,
+          -2.7571683943856033
+        ],
+        "ci95_calendar_week": [
+          -3.1085197905872075,
+          -2.6391943701479232
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.9324400363729106,
+        "relative_ci95_game": [
+          -1.0094130672013104,
+          -0.8613900464527532
+        ],
+        "base_crps": 3.2008361435562893,
+        "candidate_crps": 0.216248373434936,
+        "halves": {
+          "crps_half1": -2.988715771811914,
+          "crps_half2": -2.9859179893181294
+        }
+      },
+      "player/reb": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.16534378688524692,
+        "ci95_game": [
+          -0.21950733775017361,
+          -0.10856428980507273
+        ],
+        "ci95_calendar_week": [
+          -0.28539139523809626,
+          -0.12848651562500102
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.1264569779145646,
+        "relative_ci95_game": [
+          -0.16788193306122562,
+          -0.08303131467358112
+        ],
+        "base_crps": 1.3075101873536357,
+        "candidate_crps": 1.1421664004683887,
+        "halves": {
+          "crps_half1": -0.16676135831381744,
+          "crps_half2": -0.16429854800936772
+        }
+      },
+      "player/ast": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.07465817096018806,
+        "ci95_game": [
+          -0.11147225233225182,
+          -0.03871161158477488
+        ],
+        "ci95_calendar_week": [
+          -0.0987246785714294,
+          -0.037666871794872575
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.09244141282887687,
+        "relative_ci95_game": [
+          -0.13802444346387005,
+          -0.04793254404380727
+        ],
+        "base_crps": 0.8076268922716673,
+        "candidate_crps": 0.732968721311479,
+        "halves": {
+          "crps_half1": -0.07531379859484788,
+          "crps_half2": -0.07405233723653404
+        }
+      },
+      "player/fg3m": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.021338400468384356,
+        "ci95_game": [
+          -0.04691244143481612,
+          0.004136583630602975
+        ],
+        "ci95_calendar_week": [
+          -0.0491101785714289,
+          0.0007707076923073632
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.03760460187865111,
+        "relative_ci95_game": [
+          -0.08267366084564669,
+          0.0072898894552590595
+        ],
+        "base_crps": 0.5674412014051555,
+        "candidate_crps": 0.5461028009367712,
+        "halves": {
+          "crps_half1": -0.020210641686182806,
+          "crps_half2": -0.02259809836065574
+        }
+      }
+    },
+    "learned_minutes_C_vs_native_v1a": {
+      "team/points": {
+        "games": 20,
+        "rows": 40,
+        "supported_for_overall_ranking": false,
+        "change": 0.03109080000000004,
+        "ci95_game": [
+          -0.06517491937499822,
+          0.1199092324999971
+        ],
+        "ci95_calendar_week": [
+          0.008063882352941545,
+          0.0979359999999997
+        ],
+        "calendar_blocks": 4,
+        "relative": 0.004806392581903453,
+        "relative_ci95_game": [
+          -0.010075528741947672,
+          0.018537022064074316
+        ],
+        "base_crps": 6.468635150000023,
+        "candidate_crps": 6.499725950000024,
+        "halves": {
+          "crps_half1": 0.028477599999999548,
+          "crps_half2": 0.033527399999997876
+        }
+      },
+      "game/total": {
+        "games": 20,
+        "rows": 20,
+        "supported_for_overall_ranking": false,
+        "change": 0.06638359999999936,
+        "ci95_game": [
+          -0.12755996750000229,
+          0.2694114149999984
+        ],
+        "ci95_calendar_week": [
+          -0.14988949999999912,
+          0.13429200000000133
+        ],
+        "calendar_blocks": 4,
+        "relative": 0.006325541238005287,
+        "relative_ci95_game": [
+          -0.012154897214671792,
+          0.02567159683373397
+        ],
+        "base_crps": 10.494532800000043,
+        "candidate_crps": 10.560916400000039,
+        "halves": {
+          "crps_half1": 0.0780915999999987,
+          "crps_half2": 0.055577600000001226
+        }
+      },
+      "game/margin": {
+        "games": 20,
+        "rows": 20,
+        "supported_for_overall_ranking": false,
+        "change": -0.0292511999999983,
+        "ci95_game": [
+          -0.21014088749999515,
+          0.13790925875000015
+        ],
+        "ci95_calendar_week": [
+          -0.11397133333333305,
+          0.029118727272728198
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.003952784099870579,
+        "relative_ci95_game": [
+          -0.028396837013275392,
+          0.018636005538643533
+        ],
+        "base_crps": 7.40015120000003,
+        "candidate_crps": 7.370900000000032,
+        "halves": {
+          "crps_half1": -0.02221760000000028,
+          "crps_half2": -0.04085599999999978
+        }
+      },
+      "player/pts": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.08858100702576151,
+        "ci95_game": [
+          -0.14137273926645458,
+          -0.03083468259478688
+        ],
+        "ci95_calendar_week": [
+          -0.16006086153846222,
+          -0.06514624892703928
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.03010900455814409,
+        "relative_ci95_game": [
+          -0.04805310521851571,
+          -0.010480820098662491
+        ],
+        "base_crps": 2.942010482435611,
+        "candidate_crps": 2.85342947540985,
+        "halves": {
+          "crps_half1": -0.09362120843091448,
+          "crps_half2": -0.0836688899297422
+        }
+      },
+      "player/min": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.26568081197061755,
+        "ci95_game": [
+          -0.42394198636716207,
+          -0.11603104203758798
+        ],
+        "ci95_calendar_week": [
+          -0.3176943279303512,
+          -0.06686764273997489
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.07664200561518221,
+        "relative_ci95_game": [
+          -0.12229623907976048,
+          -0.033471938411433894
+        ],
+        "base_crps": 3.4665169555269073,
+        "candidate_crps": 3.2008361435562893,
+        "halves": {
+          "crps_half1": -0.26462511848523684,
+          "crps_half2": -0.26715513690693227
+        }
+      },
+      "player/reb": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.028301784543325617,
+        "ci95_game": [
+          -0.06409468142276567,
+          0.0054152193774444895
+        ],
+        "ci95_calendar_week": [
+          -0.042226283740701455,
+          0.018663940476190303
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.021186952309713753,
+        "relative_ci95_game": [
+          -0.047981813886385526,
+          0.0040538784584737905
+        ],
+        "base_crps": 1.3358119718969617,
+        "candidate_crps": 1.3075101873536357,
+        "halves": {
+          "crps_half1": -0.031235615925058635,
+          "crps_half2": -0.02538319437939096
+        }
+      },
+      "player/ast": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.024434557377049138,
+        "ci95_game": [
+          -0.040916822540983507,
+          -0.00837814762576278
+        ],
+        "ci95_calendar_week": [
+          -0.0275513201856148,
+          -0.014514940476190306
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.029366289457785882,
+        "relative_ci95_game": [
+          -0.04917524127365589,
+          -0.010069145288848447
+        ],
+        "base_crps": 0.8320614496487163,
+        "candidate_crps": 0.8076268922716673,
+        "halves": {
+          "crps_half1": -0.025631662763466068,
+          "crps_half2": -0.023114285714285754
+        }
+      },
+      "player/fg3m": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.006430170960187365,
+        "ci95_game": [
+          -0.013693354459325362,
+          0.0010473866745814892
+        ],
+        "ci95_calendar_week": [
+          -0.014085246153846027,
+          -0.0016537238095237956
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.01120489933778006,
+        "relative_ci95_game": [
+          -0.023861365314120916,
+          0.0018251244530014521
+        ],
+        "base_crps": 0.5738713723653429,
+        "candidate_crps": 0.5674412014051555,
+        "halves": {
+          "crps_half1": -0.009027531615925066,
+          "crps_half2": -0.0037175456674473084
+        }
+      }
+    },
+    "bridge_vs_native_v1a": {
+      "team/points": {
+        "games": 20,
+        "rows": 40,
+        "supported_for_overall_ranking": false,
+        "change": -0.008040275000000508,
+        "ci95_game": [
+          -0.09168341999999957,
+          0.07324126124999837
+        ],
+        "ci95_calendar_week": [
+          -0.04855883333333244,
+          -0.0007621046511635713
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.0012429631311020037,
+        "relative_ci95_game": [
+          -0.014173533964115945,
+          0.011322521606431631
+        ],
+        "base_crps": 6.468635150000023,
+        "candidate_crps": 6.460594875000022,
+        "halves": {
+          "crps_half1": -0.010987700000001155,
+          "crps_half2": -0.006251999999999036
+        }
+      },
+      "game/total": {
+        "games": 20,
+        "rows": 20,
+        "supported_for_overall_ranking": false,
+        "change": 0.06732444999999858,
+        "ci95_game": [
+          -0.14159261750000135,
+          0.28809945250000096
+        ],
+        "ci95_calendar_week": [
+          -0.08154524999999735,
+          0.10538020930232349
+        ],
+        "calendar_blocks": 4,
+        "relative": 0.006415192680135156,
+        "relative_ci95_game": [
+          -0.013492036301034837,
+          0.02745233713500803
+        ],
+        "base_crps": 10.494532800000043,
+        "candidate_crps": 10.561857250000042,
+        "halves": {
+          "crps_half1": -0.021130599999999333,
+          "crps_half2": 0.1538883999999996
+        }
+      },
+      "game/margin": {
+        "games": 20,
+        "rows": 20,
+        "supported_for_overall_ranking": false,
+        "change": -0.1008630499999998,
+        "ci95_game": [
+          -0.22944723499999894,
+          0.0215869287500023
+        ],
+        "ci95_calendar_week": [
+          -0.45966966666666603,
+          -0.031020749999998598
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.013629863400628814,
+        "relative_ci95_game": [
+          -0.031005749585224424,
+          0.002917092930479882
+        ],
+        "base_crps": 7.40015120000003,
+        "candidate_crps": 7.299288150000029,
+        "halves": {
+          "crps_half1": -0.05172100000000324,
+          "crps_half2": -0.14787199999999956
+        }
+      },
+      "player/pts": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.025503548009367893,
+        "ci95_game": [
+          -0.04998533253999851,
+          -0.00013030111136825068
+        ],
+        "ci95_calendar_week": [
+          -0.04565736904761951,
+          -0.020567918367347088
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.00866874817803307,
+        "relative_ci95_game": [
+          -0.01699019525539454,
+          -4.4289818865763495e-05
+        ],
+        "base_crps": 2.942010482435611,
+        "candidate_crps": 2.9165069344262435,
+        "halves": {
+          "crps_half1": -0.026645386416862316,
+          "crps_half2": -0.024812121779859364
+        }
+      },
+      "player/min": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.004212009007527433,
+        "ci95_game": [
+          -0.014683153166617256,
+          0.005964841994590709
+        ],
+        "ci95_calendar_week": [
+          -0.021923528157738934,
+          0.0007156994481350395
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.0012150550715789622,
+        "relative_ci95_game": [
+          -0.0042357078747896765,
+          0.0017207018085056672
+        ],
+        "base_crps": 3.4665169555269073,
+        "candidate_crps": 3.46230494651938,
+        "halves": {
+          "crps_half1": -0.004794872962710972,
+          "crps_half2": -0.0036243081400360033
+        }
+      },
+      "player/reb": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": 0.003403906323184939,
+        "ci95_game": [
+          -0.005550286363036828,
+          0.012178474178403757
+        ],
+        "ci95_calendar_week": [
+          -0.0123090307692312,
+          0.010553928571428416
+        ],
+        "calendar_blocks": 4,
+        "relative": 0.002548192705857483,
+        "relative_ci95_game": [
+          -0.004154990732082578,
+          0.009116907494929345
+        ],
+        "base_crps": 1.3358119718969617,
+        "candidate_crps": 1.3392158782201464,
+        "halves": {
+          "crps_half1": 0.0008130960187351377,
+          "crps_half2": 0.005986960187353674
+        }
+      },
+      "player/ast": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.007241871194379364,
+        "ci95_game": [
+          -0.016694502402364194,
+          0.0017608894290567798
+        ],
+        "ci95_calendar_week": [
+          -0.013536661538461612,
+          -0.005639516393442494
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.008703529285531461,
+        "relative_ci95_game": [
+          -0.02006402581132963,
+          0.0021162973357318746
+        ],
+        "base_crps": 0.8320614496487163,
+        "candidate_crps": 0.824819578454337,
+        "halves": {
+          "crps_half1": -0.007382220140515261,
+          "crps_half2": -0.006992084309133451
+        }
+      },
+      "player/fg3m": {
+        "games": 20,
+        "rows": 427,
+        "supported_for_overall_ranking": false,
+        "change": -0.006330501170960132,
+        "ci95_game": [
+          -0.010731131290478868,
+          -0.0013380670828702526
+        ],
+        "ci95_calendar_week": [
+          -0.01009194392523352,
+          -0.001769650793650762
+        ],
+        "calendar_blocks": 4,
+        "relative": -0.011031219670128368,
+        "relative_ci95_game": [
+          -0.018699541059607208,
+          -0.002331649821379138
+        ],
+        "base_crps": 0.5738713723653429,
+        "candidate_crps": 0.5675408711943827,
+        "halves": {
+          "crps_half1": -0.007065189695550367,
+          "crps_half2": -0.005564262295082001
+        }
+      }
+    }
+  },
+  "decision": {
+    "primary_rotation_vs_native_team_points_relative": 0.01217104331707694,
+    "timing_beyond_minutes_team_points_relative_v1a": -0.002625909974809224,
+    "rule": "GO iff primary <= -0.025 AND timing beyond minutes <= -0.010",
+    "go": false
+  }
+}

@@ -1,103 +1,68 @@
-# Handoff — C11 product commitment unfinished; work 0%
+# Handoff — C11 commitment unfinished; E1 rotations closed; E2 awaits one owner decision
 
 This is the sole executable charter. [AGENTS](AGENTS.md) owns rules, [MODEL](MODEL.md) evidence/contracts,
-[PLAN](PLAN.md) strategy, [README](README.md) commands.
-C09/C10 finished research, not the promised major product advance. Preserve their receipts/decisions; research percentages do not
-establish product acceptance. C11 carries the unmet commitment forward; its label counts no prior product advances.
-Production remains engine-v1.3-r3/report-bands-v1/team-pathway-v1. No release/import; owner 8766 stays running.
+[PLAN](PLAN.md) strategy, [README](README.md) commands. Production remains engine-v1.3-r3/report-bands-v1/team-pathway-v1.
+No release/import; owner 8766 stays running. No C12 exists until C11 passes confirmation and delivery.
 
-## Product outcome and first experiment
+## Status
 
-**Product acceptance: unmet. Work readiness: 0%.** Deliver material, independently confirmed improvement in coherent player AND team
-forecasts, integrated into the product with tested laptop/phone bundles. A negative study cannot finish C11.
-No model fits until checkpoint 1 establishes a feasible evidence-to-release path.
+**Product acceptance: unmet. E1 (learned rotations): viability checkpoint accepted at 15%, then audited stop.**
+Spent 76,000 of 886,000 worlds and 0 of 8 fit hours; 810,000 worlds remain, no budget reset.
 
-- **Measured opportunity:** C05 predicts minutes better; C07 retains player-points gains but fails team/calibration qualification.
-  MODEL owns magnitudes/uncertainty. Recoverable minute skill does not prove substitution timing is the cause.
-- **First proposed experiment:** learned legal rotations versus C05 learned-minute/exact decoding. Quantify retained planned/returned
-  minute and lineup error before committing to integration. Rotations are a hypothesis, not the definition of success.
-- **Signal:** dated player/team rotation histories, roles, current five/bench, stint/rest time, period/clock, margin and fouls before
-  the decision. No future stint length, invented tracking or truth-conditioned replacement mask.
-- **Intended benefit:** retain predictable minutes/player performance while improving joint team scores/calibration. If rotations fail,
-  the product commitment stays open while the next evidence-led experiment is registered within C11.
+- **Measured (E1 ceiling test, [receipt](analysis/experiments/20261201_c11_oracle_v1.json), [audit](analysis/experiments/20261201_c11_oracle_audit_v1.json),
+  [contract](analysis/c11_contract_v1.json)):** replaying each game's recorded fives every second through the fixed engine (56 exposed
+  development games) lowers player-points CRPS 22.1% (95% game interval −26.3% to −18.1%) but team-points CRPS rises 1.2% (−1.7% to +4.8%).
+  CRPS measures forecast error in outcome units; lower is better. Recorded minutes alone, 20 games: player points −19.5%, team points +0.1%.
+  Timing beyond minutes: −0.1% and −0.3% (intervals include zero). The frozen rule needed team ≤ −2.5% and timing ≤ −1%: **no-go.**
+- **Why ([floor diagnostics](analysis/experiments/20261201_c11_team_floor_v1.json)):** given every attempt count, 88% of the engine's
+  team-score variance is make/miss noise, so perfect pace, minutes, rotation and attempt knowledge could cut team CRPS at most about 6%.
+  Engine pace error (4.75 possessions RMSE) equals a trailing-pace baseline (4.81); pooling in the team-strength baseline worsens team CRPS 1.3%.
+- **Ruled out:** timing/rotation learning as the team-points lever and as a gain beyond learned minutes. **Unresolved:** whether a
+  state-coherent process changes joint win/margin outputs (recorded schedules are incoherent with simulated flow; no acceptance metric rewards it).
+- **Consequence:** all measured player headroom is minute totals (C05 learned minutes captured about 15% of it, player points −3.0%, team +0.5%,
+  20 games). No dated, serving-supported mechanism has measured headroom for team points ≥1%, so the frozen AND bar cannot currently be met.
 
-## Acceptance before spending
+## Owner decision requested (blocks E2 freeze)
 
-Freeze the product/release contract before candidate outcomes. Minimum useful benefit: 1% lower player-points AND team-points CRPS
-versus native and compatible control, simultaneous game/week bounds below zero, both simulation halves improving. CRPS measures
-forecast-distribution error in outcome units; lower is better. Rotation candidates additionally need 3% lower minute CRPS.
+1. **Player-first re-baseline (recommended):** keep 1% player-points and 3% minute CRPS gains with simultaneous bounds; replace "team ≥1% better"
+   with team non-inferiority (team-points upper bound ≤ +1.0%, existing total/margin/energy/win harms). E2 below runs; C11 closes only if met.
+2. **Keep AND bar, source new pre-tip team information:** needs owner sign-off for a provider; evidence capture first, no model spend now.
+3. **Availability first:** daily [C08](analysis/c08_prospective_contract_v2.json) captures (300 games, about end of January); no model spend now.
 
-Practical harms: player REB/AST +0.05, 3PM +0.02; total/margin/energy +0.15; win Brier +0.01; critical MIN/PTS/3PM +2%
-(dated usage ≥0.25); 80% coverage-distance +3 percentage points for MIN/PTS/team points/total/margin. Against learned-minute decoding,
-require 0.5% better team-points CRPS and player-points harm ≤0.05. Freeze exact population, precision, support/calibration rules;
-at least 100 independent confirmation games, 200 critical rows/30 games, and more if outcome-blind precision requires it.
-Report bias and 50/80/95% coverage. Never waive support/precision to fit the compute cap.
+Until decided, no candidate fits. Do not open any game dated 2026-11-23 or later in any experiment before a recipe is frozen.
 
-Before fits, audit exposure metadata and reserve adequate independent chronological confirmation: exact IDs, admissible information,
-immutable manifests and outcome-opening rule. Establish serving-input support; actual-participant replay cannot certify operational forecasts.
-Do not assume eligible untouched games exist. Missing evidence requires a concrete source/capture plan and a stop before fitting.
-C08's protected cohort is not implicitly repurposed. New providers require owner sign-off.
+## Confirmation evidence
 
-Lock the selected recipe, fits, benefits, harms, multiplicity and stopping before confirmation opens. One registered confirmation
-reading; failure consumes that evidence, never repeated tuning against it. Closure additionally requires finalist reproduction,
-legal final distributions, runtime/integration acceptance, AGENTS' fresh full online nightly and affected forecasts/views/season/bundles.
-No premature publication or unrelated UI work.
+[Exposure ledger](analysis/experiments/20261201_c11_exposure_v1.json): all 655 regular-season games January–April 2026 and all 246 games
+2026-10-20..11-22 are opened. Unopened: 2026-27 regular/Cup-group games from 2026-11-23 (13 final in stale fixtures; the 2026 postseason's 91
+games are a different population). Fixtures project 100/150/200 by December 14/21/28, but show no games December 4–11: refresh first.
+Precision (C07's committed spread, familywise z 2.8) at 150 games: team points detects a true 1% gain 52%, 1.5% 93%; player points 32% and 76%.
+Confirmation opens once at least 150 eligible games are final after recipe, fits and hashes are frozen; one reading, no tuning against it.
 
-## Bounded first experiment
+## E2 (provisional on decision 1): dated learned minutes for the player half
 
-If viability supports rotations, build three working supervised MVPs on common uncapped history:
+Question: do dated learned-minute laws (C05 lineage, uncapped history, legal exact decoding) beat native on player points and minutes while keeping
+team outcomes non-inferior, on unopened games? C05's critical-star harm (+2.49%, 34 rows) must be re-measured at 200 critical rows/30 games.
+Worlds: short development 40,000; larger 80,000; reproduction 10,000; confirmation 450,000 (150 games × finalist, native, learned-minute control);
+release 200,000; contingency 30,000. Fit hours: 8.
 
-1. Hierarchical semi-Markov stay/leave/enter hazards with a normalised legal transition law.
-2. Boosted competing risks for state-dependent exits/replacements and timing.
-3. Prior-team template mixtures with learned phase/stint variation and supported roster backoff.
-
-Reuse source/scoring/Rule3 infrastructure. Include profile-hazard and learned-minute baselines; declare unequal capacities/costs.
-Use retained December 2022–December 2025 history: train through September, select October–November, refit through December 31.
-Independently audit clock ordering, pre-window state, censoring, fives and seconds; freeze common support/exclusions before predictions.
-Keep missingness explicit. Precommit opening-five treatment; only rotation processes change, with other heads/profiles fixed.
-Legal windows, mandatory fouls/Rule3 and OT remain authoritative. No quotas, offsets or unsupported variance inflation.
-
-At most two training-only configurations/family. Freeze recipes, convergence/calibration limits before outcomes; capped fits stay unresolved.
-Component expansion needs 0.005 nats/window lower transition log loss and 1% lower timing CRPS than profile, with simultaneous game/week
-support. Timing error is in seconds. Use 10,000 paired resamples, twelve-contrast limits and equal-game sensitivity.
-Deliver three working MVPs; reject losers before costly adapters/fresh reproduction refits. Integrate at most two qualifiers for 20 development games,
-then at most one finalist for larger development. Reproduce finalists/baselines and affected worker boundaries before confirmation.
-
-B1's 200 exposed games are development only, ordered ET date/game ID. Short development needs 0.5% player/team-points gains,
-both halves and point harm limits; larger development uses full benefit/harm rules. Neither establishes independent confirmation.
-Freeze exact cohorts/counts, controls and reserved confirmation/release compute before fitting. Reuse audited unchanged controls honestly.
-
-## Four checkpoints
-
-|Checkpoint|Work weight|Acceptance|
+|Checkpoint|Weight|Acceptance|
 |---|---:|---|
-|1. Viability/freeze|15%|Recoverable error/signal; source/phase audit; viable independent confirmation/delivery route; exact slate/gates/budget; meaningful faults.|
-|2. Cheap MVP competition|30%|Three working comparable laws, learning/convergence evidence, independent scores and registered shortlist; no costly loser integration.|
-|3. Returned forecasts|25%|Qualified finalists integrated; development distributions audited; confirmation recipe frozen.|
-|4. Product acceptance|30%|Material independent player/team gains, reproduction, legal/runtime/full-nightly/delivery checks; improvement available in product.|
+|1. Decision/freeze|15%|Decision recorded; contract v2 freezes slate, gates, cohort, budget, faults.|
+|2. Minute-law competition|30%|Distinct comparable laws, convergence, independent scores, shortlist; no costly loser integration.|
+|3. Returned forecasts|25%|At most two integrated, then one finalist; legal final distributions audited.|
+|4. Confirmation/delivery|30%|One reading on ≥150 unopened games; reproduction; nightly, bundles, release.|
 
-Weights describe work readiness, not accuracy. Refresh docs, inspect staged changes, commit/push each accepted checkpoint before
-its dependents. No next-number charter before product acceptance. Negative experiments get audited stops, not C11 completion.
-
-## Limits, failure route and next actions
-
-First-experiment ceiling: eight hours of all fitting and 886,000 new worlds, including baselines, failures, reproduction, confirmation
-and required release generation. Freeze their allocation first. Ten heavy threads total; BLAS/Arrow 1. Benchmark before time estimates.
-Private `data/derived/experiments/c11_rotation_process_v1`; aggregates `analysis/experiments/`. Preserve immutable outputs/faults.
-
-A failed mechanism leaves C11 unfinished. Record what was ruled out and the next discriminating experiment; refresh this charter
-prospectively, one bottleneck at a time. No automatic budget reset, relaxed gates, relabelled old tests or tools/UI fallback success.
-Exhausted resources/missing evidence stop work with an explicit unfinished commitment and concrete next requirement.
+Weights describe work readiness, not accuracy; all stand at 0% pending the decision. A failed confirmation consumes that evidence.
 
 ```sh
 git status --short --branch
-git --no-pager log --oneline -5
 .venv/bin/python scripts/smoke.py
 .venv/bin/python scripts/check_docs.py
-rg -n 'exposure|reserved|protected|confirmation' analysis/c01_contract_v1.json MODEL.md
-rg -n 'def walk|period_starters|lineup_tables|before_segment' scripts/rotations.py scripts/lineup_forecast.py scripts/engine.py
+.venv/bin/python -m unittest tests.test_c11_oracle
+.venv/bin/python analysis/c11_exposure.py analysis/experiments/<fresh-name>.json   # refresh the cohort count after fixtures update
 ```
 
-Then audit exposure/support metadata and retained errors; freeze a feasible product/release contract before model work.
-This correction launches no experiment/collector. C08 remains unfinished at 15%: seven source games, zero labels/certified forecasts;
-preserve its cohort/index `data/derived/experiments/c08_prospective_index_v3/initial/index.json`. No collection is scheduled.
+Optional no-model evidence: `.venv/bin/python analysis/c08_prospective.py collect --day <ET today>` about 13 hours before tip; uncaptured days stay lost.
+C08 remains unfinished at 15%; preserve `data/derived/experiments/c08_prospective_index_v3/initial/index.json`. A failed mechanism or exhausted
+budget leaves C11 unfinished: record what is ruled out and the next discriminating experiment; never relax gates or relabel opened games.

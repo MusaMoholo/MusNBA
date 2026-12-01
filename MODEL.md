@@ -185,23 +185,21 @@ seven games/249 player entries, 11.9–14.9 hours before tip. These are source o
 C08's contracts/decisions remain unchanged during later research.
 
 C09 research is complete; **major product commitment unmet; none qualifies; production unchanged**. The [matched screen](analysis/experiments/20261130_c09_events_v1.json)
-scores 35,168 shots/200 exposed games after seven scoring-identity exclusions. Three families train on 668,376 shots and converge.
-Best nonlinear log loss is 0.729534 versus native 0.729030 nats/shot (lower better): change +0.000503, 95% game −0.000696 to +0.001720;
-six-contrast game/week upper bounds +0.002111/+0.002839. Required useful change: −0.005. It beats league-zone by 0.016794 but cannot
-expand beyond two-game wiring. Independent probability/decision accounting and 3,924 returned-world scores agree. Native's broader,
-origin-updated profiles differ from C09's frozen Dec-31 histories, limiting architecture attribution. [Fresh reproduction](analysis/experiments/20261130_c09_reproduction_v1.json)
-exactly matches six selections, three fits, all shot probabilities and four worker replays: 12,000 new worlds, 217.8 fitting seconds.
-[Closure](analysis/experiments/20261130_c09_completion_v1.json): reusable shooting capability, completed negative search, no major accuracy advance.
+scores 35,168 shots/200 exposed games; three converged families train on 668,376 shots. Best nonlinear log loss 0.729534 versus native 0.729030 nats/shot
+(lower better): change +0.000503, 95% game −0.000696 to +0.001720; needed −0.005. Native's broader origin-updated profiles limit architecture attribution.
+Independent scoring and [fresh reproduction](analysis/experiments/20261130_c09_reproduction_v1.json) agree (12,000 new worlds).
+[Closure](analysis/experiments/20261130_c09_completion_v1.json): reusable shooting capability, negative search, no major accuracy advance.
 C10 research is complete; **major product commitment unmet; no qualifier or release**. [Matched scoring](analysis/experiments/20261130_c10_events_v1.json)
-and [independent accounting](analysis/experiments/20261130_c10_score_audit_v1.json) agree on 47,284 choices/200 exposed games.
-Three converged models use 893,079 common training choices. Best separate-head log loss is 3.190947 versus native 3.194719 nats/choice
-(lower better): change −0.003772, 95% game −0.005422 to −0.002118; eight-contrast game/week upper bounds −0.001483/−0.001472.
-This misses the frozen −0.005 point gate, although that true gain remains statistically possible. Shared nonlinear changes −0.001955
-versus native and +0.001817 versus separate; its familywise separate-comparison interval includes zero. Coupled additive loses clearly.
-No 20/200-game expansion occurs. [Capacities/costs](analysis/experiments/20261130_c10_fits_v1.json) differ; native retains its broader package.
-All three two-game adapters pass; independent 3,270 scalar/half and 30 joint scores agree, with a broken identity rejected.
-[Fresh reproduction](analysis/experiments/20261130_c10_reproduction_v1.json) matches all selections/refits/curves/files, 189,136 probability
-vectors and four worker replays. Total: 10,000 new worlds; 22,950.3 fitting seconds (upper accounting), below 28,800.
-[Closure](analysis/experiments/20261130_c10_completion_v1.json): small observed-choice skill, no qualifying complete-game gain or major accuracy advance.
-C11's product commitment is material delivered player/team improvement; rotations are its first proposed experiment. Existing minute
-skill does not prove the mechanism or establish a viable confirmation/release route.
+and [independent accounting](analysis/experiments/20261130_c10_score_audit_v1.json) agree on 47,284 choices/200 exposed games; three converged models use 893,079 training choices.
+Best separate-head log loss 3.190947 versus native 3.194719 nats/choice (lower better): change −0.003772, 95% game −0.005422 to −0.002118. The frozen gate was −0.005,
+so no expansion occurs, though a true gain stays possible. Shared nonlinear loses to separate by +0.001817; coupled additive loses clearly. Capacities differ; native keeps its broader package.
+[Fresh reproduction](analysis/experiments/20261130_c10_reproduction_v1.json) matches fits, 189,136 probability vectors and four worker replays (10,000 new worlds, 22,950 fit seconds).
+[Closure](analysis/experiments/20261130_c10_completion_v1.json): small observed-choice skill, no complete-game gain.
+C11 is unfinished; **no qualifier; production unchanged**. The [exposure ledger](analysis/experiments/20261201_c11_exposure_v1.json) shows every January–April 2026
+regular-season game and every 2026-27 game through 22 November already opened; confirmation needs games from 23 November on. The frozen
+[ceiling test](analysis/experiments/20261201_c11_oracle_v1.json) replays recorded fives through the fixed engine on 56 exposed games (76,000 worlds): player-points
+CRPS −22.1% (95% game −26.3% to −18.1%) but team-points CRPS +1.2% (−1.7% to +4.8%). Recorded minutes alone, 20 games: −19.5% player, +0.1% team; timing beyond
+minutes −0.1%/−0.3%, intervals include zero. [Independent accounting](analysis/experiments/20261201_c11_oracle_audit_v1.json) agrees.
+[Floor diagnostics](analysis/experiments/20261201_c11_team_floor_v1.json): given every attempt count, 88% of engine team-score variance is make/miss noise
+(best case −6% CRPS); engine pace RMSE 4.75 versus 4.81 for a trailing baseline; pooling the team-strength baseline worsens team CRPS 1.3%.
+Recorded schedules are incoherent with simulated flow, so state-responsive joint effects stay unresolved.
