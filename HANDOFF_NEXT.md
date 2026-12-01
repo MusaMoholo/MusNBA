@@ -1,4 +1,4 @@
-# Handoff — C11 commitment unfinished; E1 rotations closed; E2 awaits one owner decision
+# Handoff — C11 commitment unfinished; E2 development passed; confirmation and delivery build remain
 
 This is the sole executable charter. [AGENTS](AGENTS.md) owns rules, [MODEL](MODEL.md) evidence/contracts,
 [PLAN](PLAN.md) strategy, [README](README.md) commands. Production remains engine-v1.3-r3/report-bands-v1/team-pathway-v1.
@@ -6,54 +6,41 @@ No release/import; owner 8766 stays running. No C12 exists until C11 passes conf
 
 ## Status
 
-**Product acceptance: unmet. E1 (learned rotations): viability checkpoint accepted at 15%, then audited stop.**
-Spent 76,000 of 886,000 worlds and 0 of 8 fit hours; 810,000 worlds remain, no budget reset.
+**Product acceptance: unmet. E2 work readiness 70%** (checkpoints 1–3 accepted; confirmation/delivery 30% open). Spent 148,000 of 886,000
+worlds (E1 76,000; E2 development 72,000) and 0 of 8 fit hours; 738,000 worlds remain, no budget reset.
 
-- **Measured (E1 ceiling test, [receipt](analysis/experiments/20261201_c11_oracle_v1.json), [audit](analysis/experiments/20261201_c11_oracle_audit_v1.json),
-  [contract](analysis/c11_contract_v1.json)):** replaying each game's recorded fives every second through the fixed engine (56 exposed
-  development games) lowers player-points CRPS 22.1% (95% game interval −26.3% to −18.1%) but team-points CRPS rises 1.2% (−1.7% to +4.8%).
-  CRPS measures forecast error in outcome units; lower is better. Recorded minutes alone, 20 games: player points −19.5%, team points +0.1%.
-  Timing beyond minutes: −0.1% and −0.3% (intervals include zero). The frozen rule needed team ≤ −2.5% and timing ≤ −1%: **no-go.**
-- **Why ([floor diagnostics](analysis/experiments/20261201_c11_team_floor_v1.json)):** given every attempt count, 88% of the engine's
-  team-score variance is make/miss noise, so perfect pace, minutes, rotation and attempt knowledge could cut team CRPS at most about 6%.
-  Engine pace error (4.75 possessions RMSE) equals a trailing-pace baseline (4.81); pooling in the team-strength baseline worsens team CRPS 1.3%.
-- **Ruled out:** timing/rotation learning as the team-points lever and as a gain beyond learned minutes. **Unresolved:** whether a
-  state-coherent process changes joint win/margin outputs (recorded schedules are incoherent with simulated flow; no acceptance metric rewards it).
-- **Consequence:** all measured player headroom is minute totals (C05 learned minutes captured about 15% of it, player points −3.0%, team +0.5%,
-  20 games). No dated, serving-supported mechanism has measured headroom for team points ≥1%, so the frozen AND bar cannot currently be met.
-
-## Owner decision requested (blocks E2 freeze)
-
-1. **Player-first re-baseline (recommended):** keep 1% player-points and 3% minute CRPS gains with simultaneous bounds; replace "team ≥1% better"
-   with team non-inferiority (team-points upper bound ≤ +1.0%, existing total/margin/energy/win harms). E2 below runs; C11 closes only if met.
-2. **Keep AND bar, source new pre-tip team information:** needs owner sign-off for a provider; evidence capture first, no model spend now.
-3. **Availability first:** daily [C08](analysis/c08_prospective_contract_v2.json) captures (300 games, about end of January); no model spend now.
-
-Until decided, no candidate fits. Do not open any game dated 2026-11-23 or later in any experiment before a recipe is frozen.
+- **E1 (learned rotations) closed.** Replaying every recorded substitution through the fixed engine ([receipt](analysis/experiments/20261201_c11_oracle_v1.json))
+  lowers player-points CRPS 22.1% but team points rise 1.2% (95% −1.7% to +4.8%); recorded minutes alone give the same player gain, so
+  timing adds nothing. Given every attempt count, 88% of team-score variance is make/miss noise ([floor](analysis/experiments/20261201_c11_team_floor_v1.json)).
+- **Owner decisions (2026-12-01):** player-first bar (1% player-points and 3% minute gains; team non-inferiority instead of a team gain), then team limit
+  +0.10 CRPS points (about 1.6%), restored from C01/C05 because +1.0% sat at the sampling half-width. See [contract v2](analysis/c11_contract_v2.json), [v3](analysis/c11_contract_v3.json).
+- **E2 development, 56 exposed games ([receipt](analysis/experiments/20261201_c11_e2_development_v1.json), [audit](analysis/experiments/20261201_c11_e2_development_audit_v1.json)):**
+  C05's learned-minute law lowers player-points CRPS 2.2% versus native (familywise 95% game interval −0.137 to −0.005 points) and 2.1% versus its
+  bridge control, minutes 8.0%, assists 2.5%, rebounds 1.8%; both simulation halves lower. Critical stars (usage ≥0.25, 85 rows) −0.9%: C05's
+  earlier +2.5% on 34 rows was noise. Team points +0.8% (−0.9% to +2.4%): a +0.12-point shift on the engine's existing +1.7 over-prediction of totals.
+  Every frozen development check passed; accounting and a fresh-process replay agree. A pre-game team-strength/rest signal was screened and is immaterial (≤0.3% minute error).
 
 ## Confirmation evidence
 
-[Exposure ledger](analysis/experiments/20261201_c11_exposure_v1.json): all 655 regular-season games January–April 2026 and all 246 games
-2026-10-20..11-22 are opened. Unopened: 2026-27 regular/Cup-group games from 2026-11-23 (13 final in stale fixtures; the 2026 postseason's 91
-games are a different population). Fixtures project 100/150/200 by December 14/21/28, but show no games December 4–11: refresh first.
-Precision (C07's committed spread, familywise z 2.8) at 150 games: team points detects a true 1% gain 52%, 1.5% 93%; player points 32% and 76%.
-Confirmation opens once at least 150 eligible games are final after recipe, fits and hashes are frozen; one reading, no tuning against it.
+[Exposure ledger](analysis/experiments/20261201_c11_exposure_v1.json): all January–April 2026 regular-season games and all 246 games 2026-10-20..11-22
+are opened; the primary cohort is the first 150 final 2026-27 regular/Cup-group games dated 2026-11-23 or later (13 in stale fixtures).
+Fixtures project 100/150/200 by December 14/21/28 but show no games December 4–11: refresh first. At 150 games a true 2% player-points gain is
+detected 97%, 1% 32%; the team limit passes roughly one time in three at the development estimate. Failure consumes the single reading and leaves C11 unfinished.
+Do not open any game dated 2026-11-23 or later in any experiment before the recipe is frozen.
 
-## E2 (provisional on decision 1): dated learned minutes for the player half
+## Checkpoint 4 build (30%): confirmation and delivery
 
-Question: do dated learned-minute laws (C05 lineage, uncapped history, legal exact decoding) beat native on player points and minutes while keeping
-team outcomes non-inferior, on unopened games? C05's critical-star harm (+2.49%, 34 rows) must be re-measured at 200 critical rows/30 games.
-Worlds: short development 40,000; larger 80,000; reproduction 10,000; confirmation 450,000 (150 games × finalist, native, learned-minute control);
-release 200,000; contingency 30,000. Fit hours: 8.
+1. Extend the C04 feature rows to 2026-27 with the same `features()` code; must reproduce existing rows exactly for games to 2026-04-12 and refuse future history.
+2. Dated refit script parameterised by cutoff (origins cutoff−31 days, −5 months, −12 months; mixture weight on the last month); must reproduce C05's
+   artifacts exactly at cutoff 2025-12-31 and refuse a cutoff on or after the first confirmation date. Production nodes (v1.3) are trained through 2026-06-30, so are causal for the cohort.
+3. Fresh-game actual-participant replay from production features: native, bridge and finalist arms via the engine's `rotation_diag` tables, shared decoder/seeds,
+   scored against box truth; must reproduce C05's bridge/C arrays exactly on two exposed games under the development configuration, plus worker/resume determinism.
+4. Confirmation runner refusing to open without hashed recipe/fits/harness and a pushed commit, or with fewer than 150 eligible finals; one reading on contract v2/v3 criteria.
+5. Production integration after a pass: learned law as an engine runtime option on production states and availability branches, train/serve parity audit,
+   runtime within the 3600-second nightly ceiling, fresh full nightly, bundles, data-free shell.
 
-|Checkpoint|Weight|Acceptance|
-|---|---:|---|
-|1. Decision/freeze|15%|Decision recorded; contract v2 freezes slate, gates, cohort, budget, faults.|
-|2. Minute-law competition|30%|Distinct comparable laws, convergence, independent scores, shortlist; no costly loser integration.|
-|3. Returned forecasts|25%|At most two integrated, then one finalist; legal final distributions audited.|
-|4. Confirmation/delivery|30%|One reading on ≥150 unopened games; reproduction; nightly, bundles, release.|
-
-Weights describe work readiness, not accuracy; all stand at 0% pending the decision. A failed confirmation consumes that evidence.
+Measured rate: 72,000 worlds in 513 seconds on ten workers, so 450,000 confirmation worlds take about 55 minutes. Reserves: confirmation 450,000, release 200,000,
+reproduction 10,000, contingency 78,000.
 
 ```sh
 git status --short --branch
@@ -63,6 +50,6 @@ git status --short --branch
 .venv/bin/python analysis/c11_exposure.py analysis/experiments/<fresh-name>.json   # refresh the cohort count after fixtures update
 ```
 
-Optional no-model evidence: `.venv/bin/python analysis/c08_prospective.py collect --day <ET today>` about 13 hours before tip; uncaptured days stay lost.
-C08 remains unfinished at 15%; preserve `data/derived/experiments/c08_prospective_index_v3/initial/index.json`. A failed mechanism or exhausted
+C08 remains unfinished at 15%; preserve `data/derived/experiments/c08_prospective_index_v3/initial/index.json`; its daily capture
+(`analysis/c08_prospective.py collect --day <ET today>`) is optional no-model evidence, uncaptured days stay lost. A failed confirmation or exhausted
 budget leaves C11 unfinished: record what is ruled out and the next discriminating experiment; never relax gates or relabel opened games.

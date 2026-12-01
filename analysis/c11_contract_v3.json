@@ -1,0 +1,14 @@
+{
+  "chunk": "C11",
+  "version": 3,
+  "amends": "analysis/c11_contract_v2.json (immutable); only the fields below change",
+  "status": "Frozen 2026-12-01 after E2 development and its independent accounting, before any confirmation outcome, on the owner's decision.",
+  "owner_decision": "2026-12-01: restore the long-standing team-points practical-harm limit of +0.10 CRPS points (about 1.6%) instead of +1.0% relative. Reason recorded: +1.0% sits at the familywise half-width (about 1.0% at 150 games), so it would pass only if the observed team effect were 0% or better; development estimated +0.77% (familywise interval -0.9% to +2.4%) and the limit used since C01/C05 is +0.10 points.",
+  "changes": {
+    "confirmation.harm_upper_bounds.team_points": "familywise game and ISO-week upper bound of the team-points CRPS change <= +0.10 points versus native and versus bridge (replaces +1.0% relative)",
+    "development.proceed_to_confirmation_freeze_only_if_all": "unchanged and already evaluated: see analysis/experiments/20261201_c11_e2_development_v1.json (all checks passed on 56 games)"
+  },
+  "expected_pass_chance": "At 150 games the team-points familywise half-width is about 0.063 points; a pass needs the observed team change <= about +0.037 points. If the true change is +0.049 points (the development estimate) the chance is about one in three; if +0.032 about three in five. Failure consumes the single confirmation reading and leaves C11 unfinished.",
+  "unchanged": "Everything else in contract v2: benefit criteria, other harm limits, cohort, one reading, arms, multiplicity, delivery requirements, budget and faults.",
+  "production_changed": false
+}

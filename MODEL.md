@@ -203,3 +203,6 @@ minutes −0.1%/−0.3%, intervals include zero. [Independent accounting](analys
 [Floor diagnostics](analysis/experiments/20261201_c11_team_floor_v1.json): given every attempt count, 88% of engine team-score variance is make/miss noise
 (best case −6% CRPS); engine pace RMSE 4.75 versus 4.81 for a trailing baseline; pooling the team-strength baseline worsens team CRPS 1.3%.
 Recorded schedules are incoherent with simulated flow, so state-responsive joint effects stay unresolved.
+E2 (owner's player-first bar, contracts [v2](analysis/c11_contract_v2.json)/[v3](analysis/c11_contract_v3.json)): [development](analysis/experiments/20261201_c11_e2_development_v1.json),
+56 exposed games, C05's learned-minute law versus native: player-points CRPS −2.2% (familywise game −0.137 to −0.005 points), minutes −8.0%, critical stars −0.9% (85 rows),
+team points +0.8% (−0.9% to +2.4%); [independent accounting](analysis/experiments/20261201_c11_e2_development_audit_v1.json) agrees. Confirmation is unopened.
