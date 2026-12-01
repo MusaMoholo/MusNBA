@@ -30,13 +30,20 @@ Do not open any game dated 2026-11-23 or later in any experiment before the reci
 
 ## Checkpoint 4 build (30%): confirmation and delivery
 
-1. Extend the C04 feature rows to 2026-27 with the same `features()` code; must reproduce existing rows exactly for games to 2026-04-12 and refuse future history.
-2. Dated refit script parameterised by cutoff (origins cutoff−31 days, −5 months, −12 months; mixture weight on the last month); must reproduce C05's
-   artifacts exactly at cutoff 2025-12-31 and refuse a cutoff on or after the first confirmation date. Production nodes (v1.3) are trained through 2026-06-30, so are causal for the cohort.
-3. Fresh-game actual-participant replay from production features: native, bridge and finalist arms via the engine's `rotation_diag` tables, shared decoder/seeds,
-   scored against box truth; must reproduce C05's bridge/C arrays exactly on two exposed games under the development configuration, plus worker/resume determinism.
-4. Confirmation runner refusing to open without hashed recipe/fits/harness and a pushed commit, or with fewer than 150 eligible finals; one reading on contract v2/v3 criteria.
-5. Production integration after a pass: learned law as an engine runtime option on production states and availability branches, train/serve parity audit,
+Not counted until accepted. Done and verified ([build audit](analysis/experiments/20261201_c11_e2_build_audit_v1.json), `tests/test_c11_refit.py`):
+
+1. **Rows** (`analysis/c11_rows.py`): the unchanged C04 `features()` on 2026-27 sources reproduces all 96,632 cached rows exactly; rows through 2026-11-22 built (private).
+2. **Dated refit** (`analysis/c11_refit.py`): origins cutoff−31 days, −5 months, −12 months; at cutoff 2025-12-31 it reproduces C05's artifacts byte-for-byte;
+   fitted at 2026-11-22 (weight 0.499, 2,906 residual and 460 weight-window team-games). Refuses a cutoff on or after the first confirmation date. Production nodes (v1.3) train through 2026-06-30, so are causal for the cohort.
+
+Remaining, in order:
+
+3. **Fresh-game replay.** Follow `scripts/backtest.py run_game` (pregame rows from `data/derived/features/pregame.parquet`, D29 minute states via `minutes.build`,
+   actual participants, `Engine.simulate`) with current-season adapters: segments `data/derived/segments.parquet`, stints history/2026 plus `rotations/stints.parquet`,
+   truth `player_games.csv`/`team_games.csv`, a new fold entry. Native run must capture traces so the bridge/finalist arms reuse C05's decoder on stored-schedule-equivalent tables.
+   Acceptance: reproduces C05's native/bridge/C arrays exactly on two exposed games under the development configuration, plus worker/resume determinism.
+4. **Confirmation runner** refusing to open without hashed recipe, fits and harness, a pushed commit, or fewer than 150 eligible finals; one reading on contract v2/v3 criteria.
+5. **Production integration after a pass:** learned law as an engine runtime option on production states and availability branches, train/serve parity audit,
    runtime within the 3600-second nightly ceiling, fresh full nightly, bundles, data-free shell.
 
 Measured rate: 72,000 worlds in 513 seconds on ten workers, so 450,000 confirmation worlds take about 55 minutes. Reserves: confirmation 450,000, release 200,000,

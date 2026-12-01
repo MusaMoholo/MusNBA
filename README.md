@@ -83,7 +83,7 @@ fits, draws and worlds remain ignored. MODEL links numerical decisions; contract
 |C07 coherent expert selection|`analysis/c07_reproduce.py --output data/derived/experiments/c07_reproduction_v1`|
 |C09 shot conversion|`analysis/c09_reproduce.py --output data/derived/experiments/<fresh-name>`|
 |C10 full-history possession architectures|`analysis/c10_reproduce.py --output data/derived/experiments/<fresh-name>`|
-|C11 rotation ceiling (unfinished)|Each refuses overwrite: `analysis/c11_exposure.py [receipt]`, `analysis/c11_oracle.py run`/`summarise`, `analysis/c11_oracle_audit.py`, `analysis/c11_team_floor.py`, `analysis/c11_context.py`, `analysis/c11_minutes_dev.py run`/`summarise`, `analysis/c11_minutes_audit.py`; tests `-m unittest tests.test_c11_oracle`|
+|C11 rotation ceiling (unfinished)|Each refuses overwrite: `analysis/c11_exposure.py [receipt]`, `analysis/c11_oracle.py run`/`summarise`, `analysis/c11_oracle_audit.py`, `analysis/c11_team_floor.py`, `analysis/c11_context.py`, `analysis/c11_minutes_dev.py run`/`summarise`, `analysis/c11_minutes_audit.py`, `analysis/c11_rows.py equivalence`, `analysis/c11_refit.py equivalence`, `analysis/c11_build_audit.py`; tests `-m unittest tests.test_c11_oracle tests.test_c11_refit`|
 
 Use the thread caps above and a fresh output directory. Source hashes guard retained inputs; preserve partial faults before technical
 resumption. C06/C10 support provenance-checked `--resume`; other stages need their recorded exclusive namespace. Reproduction does not

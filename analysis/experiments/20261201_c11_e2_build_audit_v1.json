@@ -1,0 +1,64 @@
+{
+  "kind": "C11 E2 build accounting",
+  "rows_equivalence_through_2026_04_12": {
+    "rows_cached": 96632,
+    "rows_rebuilt": 96632,
+    "same_keys": true,
+    "max_abs_difference": 0.0,
+    "differing_columns": [],
+    "exact": true
+  },
+  "refit_equivalence_at_2025_12_31": {
+    "cutoff": "2025-12-31",
+    "origins": [
+      "2024-06-30",
+      "2025-06-30",
+      "2025-11-30"
+    ],
+    "identical_to_c05": {
+      "model.json": true,
+      "chronological_means.json": true
+    },
+    "exact": true,
+    "weight_refit": 0.5497719295009981,
+    "weight_c05": 0.5497719295009981,
+    "seconds": 14.148906624992378
+  },
+  "cutoff_refit": {
+    "cutoff": "2026-11-22",
+    "origins": [
+      "2025-05-22",
+      "2026-05-22",
+      "2026-10-22"
+    ],
+    "weight_window": [
+      "2026-10-23",
+      "2026-11-22"
+    ],
+    "training_rows_by_origin": {
+      "2025-05-22": 70479,
+      "2026-05-22": 96633,
+      "2026-10-22": 97000
+    },
+    "residual_team_games": 2906,
+    "selection_team_games": 460,
+    "training_only_mixture_weight_A": 0.49920977746105927,
+    "training_minute_mae": 4.442696749871061,
+    "hashes": {
+      "model.json": "de18cda537e68af7a68b51a6f656a811271d52b13f47c211bf6b6a7949111e08",
+      "chronological_means.json": "810709d84e337e3419ade21ae3d4c38d9a57b4256f8d5a16eba01bbefed8691b"
+    }
+  },
+  "rows_through_2026_11_22": {
+    "sha256": "4fcc9593d7b45fed51b8debd4e126e7176a2c6cf28a0eec29802e093a97004fd"
+  },
+  "sources": {
+    "analysis/c11_rows.py": "8d7e2dcece547ad500e77928ffdb06bfc65758cebc1bb45d7883bd3c64b19974",
+    "analysis/c11_refit.py": "fda0f7f86568f9cb5ed130c196fb4de29611086ccbfc5f079b6e3cd83d2f53d6",
+    "analysis/c05_models.py": "35b531d57cc9961fe37715b4f065c74532bf8eef650f7aa00a9da51bc7ed7932",
+    "analysis/c04_data.py": "dfe97d7392528d4feb3a26556c1bd7a63d9cd6cbbac16335e693cf42d341af62"
+  },
+  "tests": "tests/test_c11_refit.py: origins, refused cutoff, post-cutoff rows cannot change the fit, pre-cutoff rows do",
+  "confirmation_games_opened": false,
+  "production_changed": false
+}
